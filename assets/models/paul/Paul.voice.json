@@ -1,0 +1,7 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Paul-Reference.wav",
+    "referenceText": "无论问题是大是小，我都会为你解决的。"
+  }
+}

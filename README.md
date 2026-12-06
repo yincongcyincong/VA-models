@@ -18,6 +18,11 @@ Optional avatars for [VA Desktop](https://github.com/yincongcyincong/VA). Open *
 - [DeepSeek泳装混元 V3](assets/optional-models/deepseek-hunyuan-v3/DeepSeek-Swimwear-Hunyuan-V3.vrm?raw=true)
 - [DeepSeek珍珠白蕾丝内衣混元 V3](assets/optional-models/deepseek-hunyuan-v3/DeepSeek-Pearl-Lace-Hunyuan-V3.vrm?raw=true)
 
+## Voice reference audio
+
+- [AI Girls shared voice sample](assets/audio/AI-Girls-Reference.wav?raw=true) is one reusable reference recording from Cici Fyre’s [Free Voice Clips Pack (Bright Female)](https://cicifyre.itch.io/free-voice-clips-pack-bright-female), published under CC0. Reference transcript: “Good morning. How are you? I’m good, thank you.” Choose this WAV as a reference recording in VA’s voice settings.
+- [Paul voice sample](assets/models/paul/Paul-Reference.wav?raw=true) is a short Mandarin excerpt starting around 0:47 of the [Bai Wenxian (白文显) voice feature](https://www.bilibili.com/video/BV1pTHLzJEbZ/). The source performance and recording retain their original rights. For local import with ZipVoice, keep [Paul.voice.json](assets/models/paul/Paul.voice.json?raw=true) and the WAV next to `Paul.vrm`.
+
 ## Credits and licenses
 
 The AI Girls and DeepSeek V3 models use CC BY-NC-SA 4.0. Paul is a fan model based on the Super Wings character. See the [model credits and source links](assets/models/ATTRIBUTION.md), [AI Girls license](assets/models/ai-girls/LICENSE.md), and [DeepSeek V3 notes](assets/optional-models/README.md) for details.
