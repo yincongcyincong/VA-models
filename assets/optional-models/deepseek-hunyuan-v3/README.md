@@ -59,3 +59,5 @@ build/hunyuan3d-runtime/venv/Scripts/python.exe scripts/hunyuan-deepseek-assembl
 ```
 
 原角色设计、头部与尾巴的署名及许可保留在 VRM 元数据中。身体生成所用混元权重和代码的许可见其官方仓库及下载目录中的 `LICENSE`、`NOTICE`。
+
+两套 VRM 的腕部网格已局部加厚，沿前臂和掌根渐变。现有蒙皮权重、骨骼、贴图、UV 与拓扑沿用原资产。可在 [VA 源码仓库](https://github.com/yincongcyincong/VA) 运行 `python3 scripts/repair-hunyuan-wrist-volume.py <输入VRM> --out <新VRM>` 从修复前的文件重建，参数记录在 `models.json` 和 VRM 的 `extras.vaWristVolumeRepair` 中。
