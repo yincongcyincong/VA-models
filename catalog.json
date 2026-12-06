@@ -102,5 +102,21 @@
     "size": 61607372,
     "sha256": "b502b06f8cec0f292e276e7bad8fd7b51551db54c3f14566a7cd7de7f74fea81",
     "mouthSync": true
+  },
+  {
+    "id": "labrador-sheriff",
+    "label": "啦咘啦哆警长",
+    "file": "assets/models/sheriff-team/Labrador.vrm",
+    "size": 8270144,
+    "sha256": "a2629d0c60662514c064b5d36577fe96972845b14e28c4a44bfc2c3289b4d4cf",
+    "mouthSync": true
+  },
+  {
+    "id": "doberman-officer",
+    "label": "杜兵警员",
+    "file": "assets/models/sheriff-team/Doberman.vrm",
+    "size": 7068476,
+    "sha256": "ae1f453be00be6eac83275d31741e82d8f6e75db5e30a21cef25092be817c62f",
+    "mouthSync": true
   }
 ]

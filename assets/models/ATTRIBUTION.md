@@ -10,6 +10,10 @@
 
 包警长的角色原型来自《超级飞侠》，角色设计及相关标识的权利归原权利人。VA 使用本机 Hunyuan3D-2mv 重建三维网格，制作内嵌贴图，并加入人形骨骼、机械关节蒙皮和眨眼表情。这是同人模型，角色素材的权利独立于 VA 源码的 Apache-2.0 许可。[官方角色介绍](https://www.superwings.es/personaje/paul) · [VRM](paul/Paul.vrm) · [模型预览](paul/Preview.png)
 
+## 啦咘啦哆警长与杜兵警员
+
+角色设计及相关标识来自宝宝巴士动画《安全警长啦咘啦哆》，相关权利归原权利人。两款同人模型由 VA 使用本机 Hunyuan3D-2mv 重建。网格、贴图、骨骼、蒙皮、眨眼和口型随 VRM 提供。参考音频用 Kokoro 配合原创台词合成。[宝宝巴士角色页](https://www.babybus.com/global/zh-hant/character) · [模型与参考音频](sheriff-team/)
+
 ## 原包署名说明
 
 ## 作者：
