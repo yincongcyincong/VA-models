@@ -1,8 +1,8 @@
 [
   {
     "file": "DeepSeek-Swimwear-Hunyuan-V3.vrm",
-    "bytes": 76965268,
-    "sha256": "b31f8fb96ae1e924989526956059b6243cb8bcba31411dee049b0ba3bcd65680",
+    "bytes": 76965476,
+    "sha256": "848b2e06ae96a5b7502e1f3388e926c9a26dff6e45a1e662dbba40fba10e611a",
     "sourceIdentity": "assets/optional-models/deepseek-reference-v2/DeepSeek-Swimwear-Reference-V2.vrm",
     "bodyGenerator": {
       "model": "Tencent-Hunyuan/Hunyuan3D-2mv",
@@ -142,12 +142,22 @@
       "textureSha256": "fea6ca09bbd26db5b936d67324d4b9e126fd7ab72fdb416f975f4758e0ea1217",
       "geometryUvsSkinningAndExpressionsUnchanged": true,
       "swimsuitArtworkPreserved": true
+    },
+    "wristVolumeRepair": {
+      "version": 1,
+      "originalSha256": "b31f8fb96ae1e924989526956059b6243cb8bcba31411dee049b0ba3bcd65680",
+      "peakWidthScale": 1.44,
+      "peakDepthScale": 1.42,
+      "changedVertices": {
+        "left": 2340,
+        "right": 2450
+      }
     }
   },
   {
     "file": "DeepSeek-Pearl-Lace-Hunyuan-V3.vrm",
-    "bytes": 61607372,
-    "sha256": "b502b06f8cec0f292e276e7bad8fd7b51551db54c3f14566a7cd7de7f74fea81",
+    "bytes": 61607584,
+    "sha256": "b009d32ae660df36c9ba70c6ce8d2d307dafa1ecf9e7d8b8b2651a7832b379a5",
     "sourceIdentity": "assets/optional-models/deepseek-reference-v2/DeepSeek-Pearl-Lace-Reference-V2.vrm",
     "bodyGenerator": {
       "model": "Tencent-Hunyuan/Hunyuan3D-2mv",
@@ -248,6 +258,16 @@
       "originalTextureSha256": "fad09846cd520bea78664fc3ef61584b8a72a63bff8ed88e1c435dfd6fb4403a",
       "textureSha256": "5cca3706fdd9a5535bafec44c7766c49b3abccc97dfd10ab910a2feea874d919",
       "geometryUvsSkinningAndExpressionsUnchanged": true
+    },
+    "wristVolumeRepair": {
+      "version": 1,
+      "originalSha256": "b502b06f8cec0f292e276e7bad8fd7b51551db54c3f14566a7cd7de7f74fea81",
+      "peakWidthScale": 1.44,
+      "peakDepthScale": 1.42,
+      "changedVertices": {
+        "left": 2931,
+        "right": 2938
+      }
     }
   }
 ]
