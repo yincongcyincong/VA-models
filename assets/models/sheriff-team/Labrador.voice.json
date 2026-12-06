@@ -1,0 +1,7 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Labrador-Reference.wav",
+    "referenceText": "先别着急。我们一起看看，有没有什么需要帮忙的地方。"
+  }
+}

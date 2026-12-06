@@ -1,0 +1,7 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Doberman-Reference.wav",
+    "referenceText": "收到！我马上出发，发现新线索就回来跟你汇报。"
+  }
+}
