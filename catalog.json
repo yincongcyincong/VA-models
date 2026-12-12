@@ -126,5 +126,21 @@
     "size": 15910716,
     "sha256": "74d957b4835eda2ca0d2e1daa0a1e2cace310ebca0b889c33ef82e48b6af1b50",
     "mouthSync": true
+  },
+  {
+    "id": "yin-yue",
+    "label": "银月",
+    "file": "assets/models/yin-yue/Yin-Yue.vrm",
+    "size": 18333992,
+    "sha256": "6b90d1dcecd96cdcc2189eadc4164bd65bf21446fed30152d3953f8c090cc9e5",
+    "mouthSync": true
+  },
+  {
+    "id": "song-yu",
+    "label": "宋玉",
+    "file": "assets/models/song-yu/Song-Yu.vrm",
+    "size": 16423368,
+    "sha256": "b3c9fff708cd9f2ea4df75b531461052d2371ac76d33b733933eff014683a456",
+    "mouthSync": true
   }
 ]
