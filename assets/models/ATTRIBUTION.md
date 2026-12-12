@@ -14,6 +14,10 @@
 
 角色设计及相关标识来自宝宝巴士动画《安全警长啦咘啦哆》，相关权利归原权利人。两款同人模型由 VA 使用本机 Hunyuan3D-2mv 重建。网格、贴图、骨骼、蒙皮、眨眼和口型随 VRM 提供。参考音频用 Kokoro 配合原创台词合成。[宝宝巴士角色页](https://www.babybus.com/global/zh-hant/character) · [模型与参考音频](sheriff-team/)
 
+## 紫灵（发束版）
+
+角色原型来自《凡人修仙传》，角色设计及原作权利归原权利人。此 VRM 是 VA 使用本机 Hunyuan3D-2mv 制作的同人模型。根据建模参考图检查了肤色和紫色服装，并校正了背部发束高光、发根过渡和耳侧串色。VRM 内置人形骨骼、眨眼和口型。模型按内嵌的个人非营利、署名和再分发条款使用。 [《凡人修仙传》动画](https://www.bilibili.com/bangumi/media/md28223043/) · [VRM](zi-ling/Ziling.vrm) · [模型预览](zi-ling/Preview.jpg)
+
 ## 原包署名说明
 
 ## 作者：
