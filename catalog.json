@@ -118,5 +118,13 @@
     "size": 7068476,
     "sha256": "ae1f453be00be6eac83275d31741e82d8f6e75db5e30a21cef25092be817c62f",
     "mouthSync": true
+  },
+  {
+    "id": "zi-ling",
+    "label": "紫灵",
+    "file": "assets/models/zi-ling/Ziling.vrm",
+    "size": 15910716,
+    "sha256": "74d957b4835eda2ca0d2e1daa0a1e2cace310ebca0b889c33ef82e48b6af1b50",
+    "mouthSync": true
   }
 ]
