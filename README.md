@@ -4,23 +4,126 @@ Optional avatars for [VA Desktop](https://github.com/yincongcyincong/VA). Open *
 
 ## Downloads
 
-- [DeepSeek](assets/models/ai-girls/01_DeepSeek_V7/model.vrm?raw=true)
-- [Claude](assets/models/ai-girls/02_Claude_V3/model.vrm?raw=true)
-- [GPT](assets/models/ai-girls/03_GPT_V2/model.vrm?raw=true)
-- [Gemini](assets/models/ai-girls/04_Gemini_V2/model.vrm?raw=true)
-- [GLM](assets/models/ai-girls/05_GLM_V1/model.vrm?raw=true)
-- [Grok](assets/models/ai-girls/06_Grok_V1/model.vrm?raw=true)
-- [Qwen](assets/models/ai-girls/07_Qwen_V1/model.vrm?raw=true)
-- [Kimi](assets/models/ai-girls/08_Kimi_V1/model.vrm?raw=true)
-- [MiniMax](assets/models/ai-girls/09_MiniMax_V2/model.vrm?raw=true)
-- [豆包](assets/models/ai-girls/10_%E8%B1%86%E5%8C%85_V2/model.vrm?raw=true)
-- [包警长](assets/models/paul/Paul.vrm?raw=true)
-- [啦咘啦哆警长](assets/models/sheriff-team/Labrador.vrm?raw=true) and [杜兵警员](assets/models/sheriff-team/Doberman.vrm?raw=true). [Preview and matching voice samples](assets/models/sheriff-team/)
-- [DeepSeek泳装混元 V3](assets/optional-models/deepseek-hunyuan-v3/DeepSeek-Swimwear-Hunyuan-V3.vrm?raw=true)
-- [DeepSeek珍珠白蕾丝内衣混元 V3](assets/optional-models/deepseek-hunyuan-v3/DeepSeek-Pearl-Lace-Hunyuan-V3.vrm?raw=true)
-- [紫灵（发束版）](assets/models/zi-ling/Ziling.vrm?raw=true) · [Preview](assets/models/zi-ling/Preview.jpg)
-- [银月（发束版）](assets/models/yin-yue/Yin-Yue.vrm?raw=true) · [Preview](assets/models/yin-yue/Preview.jpg)
-- [宋玉（白凤仙子）](assets/models/song-yu/Song-Yu.vrm?raw=true) · [Preview](assets/models/song-yu/Preview.jpg)
+Select a front view to see the full-size render from VA. Choose **Download VRM** below it to save the model.
+
+### AI Girls and DeepSeek outfits
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="assets/fronts/deepseek.jpg"><img src="assets/fronts/deepseek.jpg" alt="DeepSeek · front view" width="280"></a><br>
+      <strong>DeepSeek</strong><br>
+      <a href="assets/models/ai-girls/01_DeepSeek_V7/model.vrm?raw=true">Download VRM</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/fronts/claude.jpg"><img src="assets/fronts/claude.jpg" alt="Claude · front view" width="280"></a><br>
+      <strong>Claude</strong><br>
+      <a href="assets/models/ai-girls/02_Claude_V3/model.vrm?raw=true">Download VRM</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/fronts/gpt.jpg"><img src="assets/fronts/gpt.jpg" alt="GPT · front view" width="280"></a><br>
+      <strong>GPT</strong><br>
+      <a href="assets/models/ai-girls/03_GPT_V2/model.vrm?raw=true">Download VRM</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="assets/fronts/gemini.jpg"><img src="assets/fronts/gemini.jpg" alt="Gemini · front view" width="280"></a><br>
+      <strong>Gemini</strong><br>
+      <a href="assets/models/ai-girls/04_Gemini_V2/model.vrm?raw=true">Download VRM</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/fronts/glm.jpg"><img src="assets/fronts/glm.jpg" alt="GLM · front view" width="280"></a><br>
+      <strong>GLM</strong><br>
+      <a href="assets/models/ai-girls/05_GLM_V1/model.vrm?raw=true">Download VRM</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/fronts/grok.jpg"><img src="assets/fronts/grok.jpg" alt="Grok · front view" width="280"></a><br>
+      <strong>Grok</strong><br>
+      <a href="assets/models/ai-girls/06_Grok_V1/model.vrm?raw=true">Download VRM</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="assets/fronts/qwen.jpg"><img src="assets/fronts/qwen.jpg" alt="Qwen · front view" width="280"></a><br>
+      <strong>Qwen</strong><br>
+      <a href="assets/models/ai-girls/07_Qwen_V1/model.vrm?raw=true">Download VRM</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/fronts/kimi.jpg"><img src="assets/fronts/kimi.jpg" alt="Kimi · front view" width="280"></a><br>
+      <strong>Kimi</strong><br>
+      <a href="assets/models/ai-girls/08_Kimi_V1/model.vrm?raw=true">Download VRM</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/fronts/minimax.jpg"><img src="assets/fronts/minimax.jpg" alt="MiniMax · front view" width="280"></a><br>
+      <strong>MiniMax</strong><br>
+      <a href="assets/models/ai-girls/09_MiniMax_V2/model.vrm?raw=true">Download VRM</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="assets/fronts/doubao.jpg"><img src="assets/fronts/doubao.jpg" alt="豆包 · front view" width="280"></a><br>
+      <strong>豆包</strong><br>
+      <a href="assets/models/ai-girls/10_%E8%B1%86%E5%8C%85_V2/model.vrm?raw=true">Download VRM</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/fronts/deepseek-swimwear.jpg"><img src="assets/fronts/deepseek-swimwear.jpg" alt="DeepSeek · 泳装 V3 · front view" width="280"></a><br>
+      <strong>DeepSeek · 泳装 V3</strong><br>
+      <a href="assets/optional-models/deepseek-hunyuan-v3/DeepSeek-Swimwear-Hunyuan-V3.vrm?raw=true">Download VRM</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/fronts/deepseek-lace.jpg"><img src="assets/fronts/deepseek-lace.jpg" alt="DeepSeek · 珍珠白蕾丝 V3 · front view" width="280"></a><br>
+      <strong>DeepSeek · 珍珠白蕾丝 V3</strong><br>
+      <a href="assets/optional-models/deepseek-hunyuan-v3/DeepSeek-Pearl-Lace-Hunyuan-V3.vrm?raw=true">Download VRM</a>
+    </td>
+  </tr>
+</table>
+
+### Paul, Labrador and Doberman
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="assets/fronts/paul.jpg"><img src="assets/fronts/paul.jpg" alt="包警长 · front view" width="280"></a><br>
+      <strong>包警长</strong><br>
+      <a href="assets/models/paul/Paul.vrm?raw=true">Download VRM</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/fronts/labrador.jpg"><img src="assets/fronts/labrador.jpg" alt="啦咘啦哆警长 · front view" width="280"></a><br>
+      <strong>啦咘啦哆警长</strong><br>
+      <a href="assets/models/sheriff-team/Labrador.vrm?raw=true">Download VRM</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/fronts/doberman.jpg"><img src="assets/fronts/doberman.jpg" alt="杜兵警员 · front view" width="280"></a><br>
+      <strong>杜兵警员</strong><br>
+      <a href="assets/models/sheriff-team/Doberman.vrm?raw=true">Download VRM</a>
+    </td>
+  </tr>
+</table>
+
+[Paul preview](assets/models/paul/Preview.png) · [Labrador and Doberman previews and voice samples](assets/models/sheriff-team/)
+
+### A Record of a Mortal’s Journey to Immortality · 凡人修仙传
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="assets/fronts/zi-ling.jpg"><img src="assets/fronts/zi-ling.jpg" alt="紫灵 · front view" width="280"></a><br>
+      <strong>紫灵</strong><br>
+      <a href="assets/models/zi-ling/Ziling.vrm?raw=true">Download VRM</a> · <a href="assets/models/zi-ling/Preview.jpg">More views</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/fronts/yin-yue.jpg"><img src="assets/fronts/yin-yue.jpg" alt="银月 · front view" width="280"></a><br>
+      <strong>银月</strong><br>
+      <a href="assets/models/yin-yue/Yin-Yue.vrm?raw=true">Download VRM</a> · <a href="assets/models/yin-yue/Preview.jpg">More views</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/fronts/song-yu.jpg"><img src="assets/fronts/song-yu.jpg" alt="宋玉 · front view" width="280"></a><br>
+      <strong>宋玉</strong><br>
+      <a href="assets/models/song-yu/Song-Yu.vrm?raw=true">Download VRM</a> · <a href="assets/models/song-yu/Preview.jpg">More views</a>
+    </td>
+  </tr>
+</table>
 
 ## Voice reference audio
 
