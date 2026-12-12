@@ -18,6 +18,15 @@
 
 角色原型来自《凡人修仙传》，角色设计及原作权利归原权利人。此 VRM 是 VA 使用本机 Hunyuan3D-2mv 制作的同人模型。根据建模参考图检查了肤色和紫色服装，并校正了背部发束高光、发根过渡和耳侧串色。VRM 内置人形骨骼、眨眼和口型。模型按内嵌的个人非营利、署名和再分发条款使用。 [《凡人修仙传》动画](https://www.bilibili.com/bangumi/media/md28223043/) · [VRM](zi-ling/Ziling.vrm) · [模型预览](zi-ling/Preview.jpg)
 
+## 银月与宋玉（白凤仙子）
+
+角色原型来自[《凡人修仙传》动画](https://www.bilibili.com/bangumi/media/md28223043/)，角色设计及原作权利归原权利人。两款同人模型使用本机 Hunyuan3D-2mv 重建，VRM 内嵌贴图、人形骨骼、眨眼和口型。预览图由 VA 渲染。
+
+- 银月 · [VRM](yin-yue/Yin-Yue.vrm) · [预览](yin-yue/Preview.jpg) · [造型参考一](https://www.sohu.com/a/910947884_504412) · [造型参考二](https://www.sohu.com/a/911020562_100235981)
+- 宋玉 · [VRM](song-yu/Song-Yu.vrm) · [预览](song-yu/Preview.jpg) · [造型参考](https://www.sina.cn/news/detail/5192250297942510.html) · [动画参考](https://www.bilibili.com/bangumi/play/ep1231553)
+
+两份 VRM 均保留原有的使用限制。化身使用权限限作者，商业使用字段为个人非营利，要求署名，允许修改，禁止再分发。具体条款见各文件内嵌的 VRM 元数据。
+
 ## 原包署名说明
 
 ## 作者：

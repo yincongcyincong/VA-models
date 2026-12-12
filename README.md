@@ -19,6 +19,8 @@ Optional avatars for [VA Desktop](https://github.com/yincongcyincong/VA). Open *
 - [DeepSeek泳装混元 V3](assets/optional-models/deepseek-hunyuan-v3/DeepSeek-Swimwear-Hunyuan-V3.vrm?raw=true)
 - [DeepSeek珍珠白蕾丝内衣混元 V3](assets/optional-models/deepseek-hunyuan-v3/DeepSeek-Pearl-Lace-Hunyuan-V3.vrm?raw=true)
 - [紫灵（发束版）](assets/models/zi-ling/Ziling.vrm?raw=true) · [Preview](assets/models/zi-ling/Preview.jpg)
+- [银月（发束版）](assets/models/yin-yue/Yin-Yue.vrm?raw=true) · [Preview](assets/models/yin-yue/Preview.jpg)
+- [宋玉（白凤仙子）](assets/models/song-yu/Song-Yu.vrm?raw=true) · [Preview](assets/models/song-yu/Preview.jpg)
 
 ## Voice reference audio
 
@@ -29,6 +31,6 @@ Optional avatars for [VA Desktop](https://github.com/yincongcyincong/VA). Open *
 
 ## Credits and licenses
 
-The AI Girls and DeepSeek V3 models use CC BY-NC-SA 4.0. Paul is a fan model based on the Super Wings character. Labrador and Doberman are fan models based on BabyBus characters. Zi Ling is a fan model based on the character from A Record of a Mortal’s Journey to Immortality. See the [model credits and source links](assets/models/ATTRIBUTION.md), [AI Girls license](assets/models/ai-girls/LICENSE.md), and [DeepSeek V3 notes](assets/optional-models/README.md) for details.
+The AI Girls and DeepSeek V3 models use CC BY-NC-SA 4.0. Paul is a fan model based on the Super Wings character. Labrador and Doberman are fan models based on BabyBus characters. Zi Ling, Yin Yue, and Song Yu are fan models based on characters from *A Record of a Mortal’s Journey to Immortality*. See the [model credits and source links](assets/models/ATTRIBUTION.md), [AI Girls license](assets/models/ai-girls/LICENSE.md), and [DeepSeek V3 notes](assets/optional-models/README.md) for details.
 
 The [catalog](catalog.json) includes file sizes and SHA-256 digests for the downloadable VRMs.
