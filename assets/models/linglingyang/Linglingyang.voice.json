@@ -1,0 +1,7 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Linglingyang-Reference.wav",
+    "referenceText": "我想变成谁就是谁，还能变成你呢。"
+  }
+}
