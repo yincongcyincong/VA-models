@@ -1,8 +1,8 @@
 [
   {
     "file": "DeepSeek-Swimwear-Hunyuan-V3.vrm",
-    "bytes": 76965476,
-    "sha256": "848b2e06ae96a5b7502e1f3388e926c9a26dff6e45a1e662dbba40fba10e611a",
+    "bytes": 77459540,
+    "sha256": "7c83f060a39121644f3d8608d9294a78b3b7ae9d5c1ec73811280d94bf01d353",
     "sourceIdentity": "assets/optional-models/deepseek-reference-v2/DeepSeek-Swimwear-Reference-V2.vrm",
     "bodyGenerator": {
       "model": "Tencent-Hunyuan/Hunyuan3D-2mv",
@@ -22,7 +22,7 @@
     },
     "sourceMesh": "swimwear-hunyuan-raw.glb",
     "smoothingIterations": 12,
-    "handTopology": "original articulated DeepSeek shoulder and arm surfaces, joined to generated torso",
+    "handTopology": "VA shared articulated hands with reweighted wrists, bilateral elbow and shoulder helpers",
     "preservedMeshSha256": {
       "0": "2e5d9788cb7959fe5eb4a6d0d417921e860d35d582c3eccaca22cc13e8e10a1c",
       "1": "79e04d2071e137c0a38539f98a70465d748ba2becd356cf19cf6b6ae0dc6e8f4",
@@ -152,12 +152,29 @@
         "left": 2340,
         "right": 2450
       }
+    },
+    "armContour": {
+      "version": 2,
+      "baseSha256": "848b2e06ae96a5b7502e1f3388e926c9a26dff6e45a1e662dbba40fba10e611a",
+      "helpersPerArm": 8,
+      "extension": "VRMC_node_constraint",
+      "reference": "VA-models 06d1a05 Pearl Lace 1.8 arm geometry",
+      "checks": [
+        "arm surface closure",
+        "wrist roll",
+        "wave",
+        "dance-side"
+      ],
+      "rollSegments": 5,
+      "rollAxis": "Y",
+      "armLengthFraction": 0.253,
+      "handLengthFraction": 0.08
     }
   },
   {
     "file": "DeepSeek-Pearl-Lace-Hunyuan-V3.vrm",
-    "bytes": 61607584,
-    "sha256": "b009d32ae660df36c9ba70c6ce8d2d307dafa1ecf9e7d8b8b2651a7832b379a5",
+    "bytes": 60997940,
+    "sha256": "68f6e05565d4247ad60a6f7eaf01b6ad39b316144f90724dd5beec40f673f63e",
     "sourceIdentity": "assets/optional-models/deepseek-reference-v2/DeepSeek-Pearl-Lace-Reference-V2.vrm",
     "bodyGenerator": {
       "model": "Tencent-Hunyuan/Hunyuan3D-2mv",
@@ -182,7 +199,7 @@
     },
     "sourceMesh": "pearl-lace-hunyuan-raw.glb",
     "smoothingIterations": 12,
-    "handTopology": "original articulated DeepSeek hands, stitched to generated forearms",
+    "handTopology": "VA shared articulated hands with reweighted wrists, bilateral elbow and shoulder helpers",
     "preservedMeshSha256": {
       "0": "2e5d9788cb7959fe5eb4a6d0d417921e860d35d582c3eccaca22cc13e8e10a1c",
       "1": "d319086d6754dd857b9275b40583fb68ce5128bb8ae5548990355403bfe72e5c",
@@ -268,6 +285,23 @@
         "left": 2931,
         "right": 2938
       }
+    },
+    "armContour": {
+      "version": 2,
+      "baseSha256": "b009d32ae660df36c9ba70c6ce8d2d307dafa1ecf9e7d8b8b2651a7832b379a5",
+      "helpersPerArm": 8,
+      "extension": "VRMC_node_constraint",
+      "reference": "VA-models 06d1a05 Pearl Lace 1.8 arm geometry",
+      "checks": [
+        "arm surface closure",
+        "wrist roll",
+        "wave",
+        "dance-side"
+      ],
+      "rollSegments": 5,
+      "rollAxis": "Y",
+      "armLengthFraction": 0.253,
+      "handLengthFraction": 0.08
     }
   }
 ]
