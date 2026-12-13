@@ -142,5 +142,29 @@
     "size": 16423368,
     "sha256": "b3c9fff708cd9f2ea4df75b531461052d2371ac76d33b733933eff014683a456",
     "mouthSync": true
+  },
+  {
+    "id": "zi-ling-lace",
+    "label": "紫灵 · 珍珠蕾丝 · 深紫",
+    "file": "assets/optional-models/pearl-lace/Ziling-Pearl-Amethyst.vrm",
+    "size": 19901016,
+    "sha256": "f13b6c861cf59c4f642f5a10f782736264d7ecc60c741a342a70d8184670e9a3",
+    "mouthSync": true
+  },
+  {
+    "id": "yin-yue-lace",
+    "label": "银月 · 珍珠蕾丝 · 银蓝",
+    "file": "assets/optional-models/pearl-lace/Yin-Yue-Pearl-Moonstone.vrm",
+    "size": 20400148,
+    "sha256": "9dcb4b04e10e06c030007eeff5962ec4118c93b30654bf0b2b273b3a863d6016",
+    "mouthSync": true
+  },
+  {
+    "id": "song-yu-lace",
+    "label": "宋玉 · 珍珠蕾丝 · 青碧",
+    "file": "assets/optional-models/pearl-lace/Song-Yu-Pearl-Jade.vrm",
+    "size": 19405760,
+    "sha256": "596869d9576bbf04527e1faedb92b132597ee837d9dae53dafbd588efeb9923d",
+    "mouthSync": true
   }
 ]
