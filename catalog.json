@@ -147,24 +147,24 @@
     "id": "zi-ling-lace",
     "label": "紫灵 · 珍珠蕾丝 · 深紫",
     "file": "assets/optional-models/pearl-lace/Ziling-Pearl-Amethyst.vrm",
-    "size": 19901016,
-    "sha256": "f13b6c861cf59c4f642f5a10f782736264d7ecc60c741a342a70d8184670e9a3",
+    "size": 20624192,
+    "sha256": "0f1e10f5913b225b2ea89dbca8deeb94efc0676275f7ac7765e5401c5a994578",
     "mouthSync": true
   },
   {
     "id": "yin-yue-lace",
     "label": "银月 · 珍珠蕾丝 · 银蓝",
     "file": "assets/optional-models/pearl-lace/Yin-Yue-Pearl-Moonstone.vrm",
-    "size": 20400148,
-    "sha256": "9dcb4b04e10e06c030007eeff5962ec4118c93b30654bf0b2b273b3a863d6016",
+    "size": 21123324,
+    "sha256": "cb8fb7b7347abc3a0f3fdf3d9e3e2d6cf83aead09584bdd17f86e876007d5d4d",
     "mouthSync": true
   },
   {
     "id": "song-yu-lace",
     "label": "宋玉 · 珍珠蕾丝 · 青碧",
     "file": "assets/optional-models/pearl-lace/Song-Yu-Pearl-Jade.vrm",
-    "size": 19405760,
-    "sha256": "596869d9576bbf04527e1faedb92b132597ee837d9dae53dafbd588efeb9923d",
+    "size": 20128932,
+    "sha256": "e4951089e979867cb25152df41ae39ada787bf152bd8096678290f09030f1103",
     "mouthSync": true
   }
 ]
