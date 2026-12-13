@@ -125,6 +125,14 @@ Select a front view to see the full-size render from VA. Choose **Download VRM**
   </tr>
 </table>
 
+#### Pearl lace outfits · 珍珠蕾丝
+
+[![Zi Ling in amethyst, Yin Yue in silver blue and Song Yu in jade](assets/optional-models/pearl-lace/Lineup.jpg)](assets/optional-models/pearl-lace/)
+
+Download VRM · [紫灵 · 深紫](assets/optional-models/pearl-lace/Ziling-Pearl-Amethyst.vrm?raw=true) · [银月 · 银蓝](assets/optional-models/pearl-lace/Yin-Yue-Pearl-Moonstone.vrm?raw=true) · [宋玉 · 青碧](assets/optional-models/pearl-lace/Song-Yu-Pearl-Jade.vrm?raw=true)
+
+[More views and credits](assets/optional-models/pearl-lace/) · [Motion previews](assets/optional-models/pearl-lace/Motion.jpg)
+
 ## Voice reference audio
 
 - [AI Girls shared voice sample](assets/audio/AI-Girls-Reference.wav?raw=true) is one reusable reference recording from Cici Fyre’s [Free Voice Clips Pack (Bright Female)](https://cicifyre.itch.io/free-voice-clips-pack-bright-female), published under CC0. Reference transcript: “Good morning. How are you? I’m good, thank you.” Choose this WAV as a reference recording in VA’s voice settings.
