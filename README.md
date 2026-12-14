@@ -1,10 +1,10 @@
 # VA Models
 
-Optional avatars for [VA Desktop](https://github.com/yincongcyincong/VA). Open **Settings → Model Library** in VA and choose an avatar to download and preview or apply it. You can also download a VRM below and open it with **Preview Local File**.
+Optional avatars for [VA Desktop](https://github.com/yincongcyincong/VA). Open **Settings → Model Library** in VA and choose an avatar to download and preview or apply it. You can also download a VRM or GLB below and open it with **Preview Local File**.
 
 ## Downloads
 
-Select a front view to see the full-size render from VA. Choose **Download VRM** below it to save the model.
+Select a front view to see the full-size render from VA. Choose the download link below it to save the model.
 
 ### AI Girls and DeepSeek outfits
 
@@ -103,6 +103,25 @@ Select a front view to see the full-size render from VA. Choose **Download VRM**
 
 [Paul preview](assets/models/paul/Preview.png) · [Labrador and Doberman previews and voice samples](assets/models/sheriff-team/)
 
+### Xiaodie and Linglingyang · 小蝶警员与羚羚羊
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="assets/fronts/xiaodie.jpg"><img src="assets/fronts/xiaodie.jpg" alt="小蝶警员 · front view" width="280"></a><br>
+      <strong>小蝶警员</strong> · VRM with lip sync<br>
+      <a href="assets/models/xiaodie/Xiaodie.vrm?raw=true">Download VRM</a> · <a href="assets/models/xiaodie/Xiaodie-Reference.wav?raw=true">Voice WAV</a> · <a href="assets/models/xiaodie/Xiaodie.voice.json?raw=true">ZipVoice JSON</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="assets/fronts/linglingyang.jpg"><img src="assets/fronts/linglingyang.jpg" alt="羚羚羊 · front view" width="280"></a><br>
+      <strong>羚羚羊</strong> · Static GLB<br>
+      <a href="assets/models/linglingyang/Linglingyang.glb?raw=true">Download GLB</a> · <a href="assets/models/linglingyang/Linglingyang-Reference.wav?raw=true">Voice WAV</a> · <a href="assets/models/linglingyang/Linglingyang.voice.json?raw=true">ZipVoice JSON</a>
+    </td>
+  </tr>
+</table>
+
+For local import, save all three files for one character in the same folder with their original names. Open the model in VA with **Preview Local File**. ZipVoice uses the accompanying WAV and JSON. Linglingyang can play speech without mouth animation. See [credits and usage notes](assets/models/ATTRIBUTION.md#小蝶警员与羚羚羊).
+
 ### A Record of a Mortal’s Journey to Immortality · 凡人修仙传
 
 <table>
@@ -142,6 +161,6 @@ Download VRM · [紫灵 · 深紫](assets/optional-models/pearl-lace/Ziling-Pear
 
 ## Credits and licenses
 
-The AI Girls and DeepSeek V3 models use CC BY-NC-SA 4.0. Paul is a fan model based on the Super Wings character. Labrador and Doberman are fan models based on BabyBus characters. Zi Ling, Yin Yue, and Song Yu are fan models based on characters from *A Record of a Mortal’s Journey to Immortality*. See the [model credits and source links](assets/models/ATTRIBUTION.md), [AI Girls license](assets/models/ai-girls/LICENSE.md), and [DeepSeek V3 notes](assets/optional-models/README.md) for details.
+The AI Girls and DeepSeek V3 models use CC BY-NC-SA 4.0. Paul is a fan model based on the Super Wings character. Labrador, Doberman, Xiaodie and Linglingyang are fan models based on BabyBus characters. Zi Ling, Yin Yue, and Song Yu are fan models based on characters from *A Record of a Mortal’s Journey to Immortality*. See the [model credits and source links](assets/models/ATTRIBUTION.md), [AI Girls license](assets/models/ai-girls/LICENSE.md), and [DeepSeek V3 notes](assets/optional-models/README.md) for details.
 
-The [catalog](catalog.json) includes file sizes and SHA-256 digests for the downloadable VRMs.
+The [catalog](catalog.json) includes file sizes and SHA-256 digests for the downloadable models.
