@@ -14,6 +14,15 @@
 
 角色设计及相关标识来自宝宝巴士动画《安全警长啦咘啦哆》，相关权利归原权利人。两款同人模型由 VA 使用本机 Hunyuan3D-2mv 重建。网格、贴图、骨骼、蒙皮、眨眼和口型随 VRM 提供。参考音频用 Kokoro 配合原创台词合成。[宝宝巴士角色页](https://www.babybus.com/global/zh-hant/character) · [模型与参考音频](sheriff-team/)
 
+## 小蝶警员与羚羚羊
+
+[小蝶警员](xiaodie/)与[羚羚羊](linglingyang/)是基于[宝宝巴士角色](https://www.babybus.com/global/zh-hant/character)的同人模型，使用本机 Hunyuan3D-2mv 制作。角色设计、原片、配音表演及录音的权利归原权利人。小蝶 VRM 元数据限定仅作者使用、个人非营利、要求署名、禁止再分发。请遵守原文件的使用限制。
+
+- 小蝶警员为带骨骼、表情和口型的 VRM。参考录音取自[《小蝶的发明》](https://www.youtube.com/watch?v=pQV5CqIDecs&t=27s)约第 27 至 31 秒。
+- 羚羚羊为静态 GLB，无骨骼和口型。参考录音取自[《百变羚羚羊》](https://www.bilibili.com/video/BV1kf421X7Pb/)开头约 0.46 至 4.10 秒。
+
+本地使用 ZipVoice 时，请把对应角色的模型、参考 WAV 和同名 .voice.json 放在同一目录，保留文件名。
+
 ## 紫灵（发束版）
 
 角色原型来自《凡人修仙传》，角色设计及原作权利归原权利人。此 VRM 是 VA 使用本机 Hunyuan3D-2mv 制作的同人模型。根据建模参考图检查了肤色和紫色服装，并校正了背部发束高光、发根过渡和耳侧串色。VRM 内置人形骨骼、眨眼和口型。模型按内嵌的个人非营利、署名和再分发条款使用。 [《凡人修仙传》动画](https://www.bilibili.com/bangumi/media/md28223043/) · [VRM](zi-ling/Ziling.vrm) · [模型预览](zi-ling/Preview.jpg)

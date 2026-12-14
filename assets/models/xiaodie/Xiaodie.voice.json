@@ -1,0 +1,7 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Xiaodie-Reference.wav",
+    "referenceText": "只要吃一颗，身体就会像气球一样飘起来。"
+  }
+}

@@ -166,5 +166,23 @@
     "size": 20131272,
     "sha256": "2d95d27e18ab4d7771f92edf2d280beaa0b7a0135a657a9d5674a7edc0476038",
     "mouthSync": true
+  },
+  {
+    "id": "xiaodie",
+    "label": "小蝶警员",
+    "file": "assets/models/xiaodie/Xiaodie.vrm",
+    "size": 9134128,
+    "sha256": "03fc879f40c5b4b4860c5ceea61f6d131ca201874d5a42e30e8caf61e5baea69",
+    "mouthSync": true
+  },
+  {
+    "id": "linglingyang",
+    "label": "羚羚羊",
+    "file": "assets/models/linglingyang/Linglingyang.glb",
+    "size": 11574308,
+    "sha256": "bceac88951e27d55bee6c3894e42a3d9f1af0a5cdd2082a8119a7985ec64260b",
+    "mouthSync": false,
+    "format": "glb",
+    "rigged": false
   }
 ]
