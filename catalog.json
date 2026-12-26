@@ -107,16 +107,16 @@
     "id": "labrador-sheriff",
     "label": "啦咘啦哆警长",
     "file": "assets/models/sheriff-team/Labrador.vrm",
-    "size": 8270144,
-    "sha256": "a2629d0c60662514c064b5d36577fe96972845b14e28c4a44bfc2c3289b4d4cf",
+    "size": 10665128,
+    "sha256": "c630a41d00b1de1942da01a8ff692b1acbb3cbf1a8229cf314c416d509ee4e34",
     "mouthSync": true
   },
   {
     "id": "doberman-officer",
     "label": "杜兵警员",
     "file": "assets/models/sheriff-team/Doberman.vrm",
-    "size": 7068476,
-    "sha256": "ae1f453be00be6eac83275d31741e82d8f6e75db5e30a21cef25092be817c62f",
+    "size": 9365184,
+    "sha256": "184da0e29adce6fd1a46161de7d8aad8d28d560e6d58a5473e2fc9519b4b0bf7",
     "mouthSync": true
   },
   {
@@ -152,27 +152,51 @@
     "mouthSync": true
   },
   {
+    "id": "song-yu-swim",
+    "label": "宋玉 · 泳装 · 珊瑚蜜桃",
+    "file": "assets/optional-models/swimwear/Song-Yu-Swim.vrm",
+    "size": 23695644,
+    "sha256": "38825cf7c165d0c69e7c9d840e314f159889477092709e5bb841d823f3e34691",
+    "mouthSync": true
+  },
+  {
+    "id": "zi-ling-swim",
+    "label": "紫灵 · 泳装 · 紫藤花雨",
+    "file": "assets/optional-models/swimwear/Ziling-Swim.vrm",
+    "size": 24105788,
+    "sha256": "a6be9aa05403df97ab917ba977951f1335ba7c1c055397c9c7b543dd2f2580f1",
+    "mouthSync": true
+  },
+  {
+    "id": "yin-yue-swim",
+    "label": "银月 · 泳装 · 海盐蓝",
+    "file": "assets/optional-models/swimwear/Yin-Yue-Swim.vrm",
+    "size": 24579008,
+    "sha256": "ce228f103b9a3368085bade1104aac0f54102f3fa59b8c2f99f637c3e768a251",
+    "mouthSync": true
+  },
+  {
     "id": "zi-ling-lace",
-    "label": "紫灵 · 珍珠蕾丝 · 深紫",
+    "label": "紫灵 · 珍珠蕾丝 · 莓果玫瑰",
     "file": "assets/optional-models/pearl-lace/Ziling-Pearl-Amethyst.vrm",
-    "size": 20626528,
-    "sha256": "b7e5083f4da4a1b095d64c898807708fb29bf1f8f7c317f5a5adab17de875080",
+    "size": 24839952,
+    "sha256": "4c2492d8a9252da7416728042129922c97d491e619e444a71ba85ac5b7397288",
     "mouthSync": true
   },
   {
     "id": "yin-yue-lace",
-    "label": "银月 · 珍珠蕾丝 · 银蓝",
+    "label": "银月 · 珍珠蕾丝 · 月光蓝",
     "file": "assets/optional-models/pearl-lace/Yin-Yue-Pearl-Moonstone.vrm",
-    "size": 21125660,
-    "sha256": "1661ae3e3d22719e7b4da8e40a6d906caa1e9db5895e2eae7ccf9fefd6a559d0",
+    "size": 25334740,
+    "sha256": "ee313fcc82a3430e34915c9c2a37120683821ccce68c5d570dd8671f7f7d79d5",
     "mouthSync": true
   },
   {
     "id": "song-yu-lace",
-    "label": "宋玉 · 珍珠蕾丝 · 青碧",
+    "label": "宋玉 · 珍珠蕾丝 · 青瓷绿",
     "file": "assets/optional-models/pearl-lace/Song-Yu-Pearl-Jade.vrm",
-    "size": 20131272,
-    "sha256": "2d95d27e18ab4d7771f92edf2d280beaa0b7a0135a657a9d5674a7edc0476038",
+    "size": 24437576,
+    "sha256": "575c827b176bf513489203cabde081b11a0218d1d74fa7843a6a9801e87bac34",
     "mouthSync": true
   },
   {
