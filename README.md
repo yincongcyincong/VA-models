@@ -144,6 +144,12 @@ For local import, save all three files for one character in the same folder with
   </tr>
 </table>
 
+#### White robes · 白衣紫灵
+
+[<img src="assets/fronts/zi-ling-white.jpg" alt="白衣紫灵 · 正面" width="280">](assets/fronts/zi-ling-white.jpg)
+
+[Download VRM](assets/models/zi-ling-white/Ziling-White.vrm?raw=true) · [Head views](assets/models/zi-ling-white/Preview.jpg) · [混元整头重建记录](docs/hunyuan3d-ziling-white.md)
+
 #### Pearl lace outfits · 珍珠蕾丝
 
 [![Zi Ling in amethyst, Yin Yue in silver blue and Song Yu in jade](assets/optional-models/pearl-lace/Lineup.jpg)](assets/optional-models/pearl-lace/)

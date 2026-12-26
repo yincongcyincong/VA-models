@@ -128,6 +128,14 @@
     "mouthSync": true
   },
   {
+    "id": "zi-ling-white",
+    "label": "紫灵 · 白衣",
+    "file": "assets/models/zi-ling-white/Ziling-White.vrm",
+    "size": 33475088,
+    "sha256": "57b54668b5a658f02b6d66e2d3f98b9ee7b271b135f3696870ca44ca77858eb3",
+    "mouthSync": true
+  },
+  {
     "id": "yin-yue",
     "label": "银月",
     "file": "assets/models/yin-yue/Yin-Yue.vrm",

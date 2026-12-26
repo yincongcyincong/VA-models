@@ -23,6 +23,10 @@
 
 本地使用 ZipVoice 时，请把对应角色的模型、参考 WAV 和同名 .voice.json 放在同一目录，保留文件名。
 
+## 白衣紫灵
+
+角色原型来自[《凡人修仙传》动画](https://www.bilibili.com/bangumi/media/md28223043/)，原作权利归原权利人。VA 使用本机 Hunyuan3D-2mv 重建头部，保留白衣版身体和骨骼。使用范围以 VRM 内嵌条款为准，限作者使用，个人非营利，须署名，禁止再分发。[模型](zi-ling-white/Ziling-White.vrm) · [头部预览](zi-ling-white/Preview.jpg)
+
 ## 紫灵（发束版）
 
 角色原型来自《凡人修仙传》，角色设计及原作权利归原权利人。此 VRM 是 VA 使用本机 Hunyuan3D-2mv 制作的同人模型。根据建模参考图检查了肤色和紫色服装，并校正了背部发束高光、发根过渡和耳侧串色。VRM 内置人形骨骼、眨眼和口型。模型按内嵌的个人非营利、署名和再分发条款使用。 [《凡人修仙传》动画](https://www.bilibili.com/bangumi/media/md28223043/) · [VRM](zi-ling/Ziling.vrm) · [模型预览](zi-ling/Preview.jpg)
