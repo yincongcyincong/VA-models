@@ -1,5 +1,9 @@
 {
-  "provider": "zipvoice",
+  "provider": "cosyvoice2",
+  "cosyvoice2": {
+    "referenceAudio": "Doberman-Official-Reference.wav",
+    "referenceText": "哎哟哟，啦咘啦哆警长，过年怎么能少了我呢？工作已经做完了。"
+  },
   "zipvoice": {
     "referenceAudio": "Doberman-Reference.wav",
     "referenceText": "收到！我马上出发，发现新线索就回来跟你汇报。"

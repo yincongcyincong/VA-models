@@ -1,7 +1,11 @@
 {
-  "provider": "zipvoice",
+  "provider": "cosyvoice2",
+  "cosyvoice2": {
+    "referenceAudio": "Linglingyang-Reference.wav",
+    "referenceText": "世界上就没有我打不开的锁"
+  },
   "zipvoice": {
     "referenceAudio": "Linglingyang-Reference.wav",
-    "referenceText": "我想变成谁就是谁，还能变成你呢。"
+    "referenceText": "世界上就没有我打不开的锁"
   }
 }

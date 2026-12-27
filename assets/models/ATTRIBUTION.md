@@ -12,16 +12,16 @@
 
 ## 啦咘啦哆警长与杜兵警员
 
-角色设计及相关标识来自宝宝巴士动画《安全警长啦咘啦哆》，相关权利归原权利人。两款同人模型由 VA 使用本机 Hunyuan3D-2mv 重建。网格、贴图、骨骼、蒙皮、眨眼和口型随 VRM 提供。参考音频用 Kokoro 配合原创台词合成。[宝宝巴士角色页](https://www.babybus.com/global/zh-hant/character) · [模型与参考音频](sheriff-team/)
+角色设计及相关标识来自宝宝巴士动画《安全警长啦咘啦哆》，相关权利归原权利人。两款同人模型由 VA 使用本机 Hunyuan3D-2mv 重建。网格、贴图、骨骼、蒙皮、眨眼和口型随 VRM 提供。两人的 ZipVoice 参考录音用 Kokoro 配合原创台词合成。杜兵的 CosyVoice2 参考录音为 6.1 秒的角色原声，配音表演与录音的权利归原权利人。[宝宝巴士角色页](https://www.babybus.com/global/zh-hant/character) · [模型与参考音频](sheriff-team/)
 
 ## 小蝶警员与羚羚羊
 
 [小蝶警员](xiaodie/)与[羚羚羊](linglingyang/)是基于[宝宝巴士角色](https://www.babybus.com/global/zh-hant/character)的同人模型，使用本机 Hunyuan3D-2mv 制作。角色设计、原片、配音表演及录音的权利归原权利人。小蝶 VRM 元数据限定仅作者使用、个人非营利、要求署名、禁止再分发。请遵守原文件的使用限制。
 
 - 小蝶警员为带骨骼、表情和口型的 VRM。参考录音取自[《小蝶的发明》](https://www.youtube.com/watch?v=pQV5CqIDecs&t=27s)约第 27 至 31 秒。
-- 羚羚羊为静态 GLB，无骨骼和口型。参考录音取自[《百变羚羚羊》](https://www.bilibili.com/video/BV1kf421X7Pb/)开头约 0.46 至 4.10 秒。
+- 羚羚羊为静态 GLB，无骨骼和口型。CosyVoice2 与 ZipVoice 共用 3.6 秒的参考录音「世界上就没有我打不开的锁」。该片段的原视频与时间点尚未核实。
 
-本地使用 ZipVoice 时，请把对应角色的模型、参考 WAV 和同名 .voice.json 放在同一目录，保留文件名。
+本地使用时，请把对应角色的模型、全部参考 WAV 和同名 `.voice.json` 放在同一目录，保留文件名。
 
 ## 白衣紫灵
 

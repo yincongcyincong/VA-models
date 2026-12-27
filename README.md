@@ -96,7 +96,8 @@ Select a front view to see the full-size render from VA. Choose the download lin
     <td align="center" width="33%">
       <a href="assets/fronts/doberman.jpg"><img src="assets/fronts/doberman.jpg" alt="杜兵警员 · front view" width="280"></a><br>
       <strong>杜兵警员</strong><br>
-      <a href="assets/models/sheriff-team/Doberman.vrm?raw=true">Download VRM</a>
+      <a href="assets/models/sheriff-team/Doberman.vrm?raw=true">Download VRM</a><br>
+      <a href="assets/models/sheriff-team/Doberman-Official-Reference.wav?raw=true">CosyVoice2 WAV</a> · <a href="assets/models/sheriff-team/Doberman-Reference.wav?raw=true">ZipVoice WAV</a> · <a href="assets/models/sheriff-team/Doberman.voice.json?raw=true">Voice JSON</a>
     </td>
   </tr>
 </table>
@@ -117,12 +118,12 @@ Labrador and Doberman v1.1 use one mouth shape for both smiling and speaking. [P
     <td align="center" width="50%">
       <a href="assets/fronts/linglingyang.jpg"><img src="assets/fronts/linglingyang.jpg" alt="羚羚羊 · front view" width="280"></a><br>
       <strong>羚羚羊</strong> · Static GLB<br>
-      <a href="assets/models/linglingyang/Linglingyang.glb?raw=true">Download GLB</a> · <a href="assets/models/linglingyang/Linglingyang-Reference.wav?raw=true">Voice WAV</a> · <a href="assets/models/linglingyang/Linglingyang.voice.json?raw=true">ZipVoice JSON</a>
+      <a href="assets/models/linglingyang/Linglingyang.glb?raw=true">Download GLB</a> · <a href="assets/models/linglingyang/Linglingyang-Reference.wav?raw=true">Voice WAV</a> · <a href="assets/models/linglingyang/Linglingyang.voice.json?raw=true">Voice JSON</a>
     </td>
   </tr>
 </table>
 
-For local import, save all three files for one character in the same folder with their original names. Open the model in VA with **Preview Local File**. ZipVoice uses the accompanying WAV and JSON. Linglingyang can play speech without mouth animation. See [credits and usage notes](assets/models/ATTRIBUTION.md#小蝶警员与羚羚羊).
+For local import, save all three files for one character in the same folder with their original names. Open the model in VA with **Preview Local File**. Xiaodie uses ZipVoice. Linglingyang defaults to CosyVoice2 and uses the same recording for ZipVoice. Linglingyang can play speech without mouth animation. See [credits and usage notes](assets/models/ATTRIBUTION.md#小蝶警员与羚羚羊).
 
 ### A Record of a Mortal’s Journey to Immortality · 凡人修仙传
 
@@ -173,7 +174,7 @@ Download VRM · [宋玉 · 青瓷绿](assets/optional-models/pearl-lace/Song-Yu-
 - [AI Girls shared voice sample](assets/audio/AI-Girls-Reference.wav?raw=true) is one reusable reference recording from Cici Fyre’s [Free Voice Clips Pack (Bright Female)](https://cicifyre.itch.io/free-voice-clips-pack-bright-female), published under CC0. Reference transcript: “Good morning. How are you? I’m good, thank you.” Choose this WAV as a reference recording in VA’s voice settings.
 - [Paul voice sample](assets/models/paul/Paul-Reference.wav?raw=true) is a short Mandarin excerpt starting around 0:47 of the [Bai Wenxian (白文显) voice feature](https://www.bilibili.com/video/BV1pTHLzJEbZ/). The source performance and recording retain their original rights. For local import with ZipVoice, keep [Paul.voice.json](assets/models/paul/Paul.voice.json?raw=true) and the WAV next to `Paul.vrm`.
 
-- [Labrador and Doberman samples](assets/models/sheriff-team/) use two Mandarin Kokoro voices reading original lines. Keep each WAV and its matching `.voice.json` next to its VRM for local ZipVoice use.
+- [Labrador and Doberman](assets/models/sheriff-team/) have Mandarin ZipVoice samples synthesized with Kokoro. Doberman defaults to CosyVoice2 with a 6.1-second clip from the original recording. Keep **both** Doberman WAV files and `Doberman.voice.json` next to `Doberman.vrm`. VA checks every recording listed in the JSON.
 
 ## Credits and licenses
 
