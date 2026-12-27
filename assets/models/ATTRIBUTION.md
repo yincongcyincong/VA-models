@@ -19,7 +19,7 @@
 [小蝶警员](xiaodie/)与[羚羚羊](linglingyang/)是基于[宝宝巴士角色](https://www.babybus.com/global/zh-hant/character)的同人模型，使用本机 Hunyuan3D-2mv 制作。角色设计、原片、配音表演及录音的权利归原权利人。小蝶 VRM 元数据限定仅作者使用、个人非营利、要求署名、禁止再分发。请遵守原文件的使用限制。
 
 - 小蝶警员为带骨骼、表情和口型的 VRM。参考录音取自[《小蝶的发明》](https://www.youtube.com/watch?v=pQV5CqIDecs&t=27s)约第 27 至 31 秒。
-- 羚羚羊为静态 GLB，无骨骼和口型。CosyVoice2 与 ZipVoice 共用 3.6 秒的参考录音「世界上就没有我打不开的锁」。该片段的原视频与时间点尚未核实。
+- 羚羚羊为静态 GLB，无骨骼和口型。CosyVoice2 与 ZipVoice 共用 3.06 秒的参考录音「世界上就没有我打不开的锁」。原片段长 3.6 秒，使用 HDemucs 分离人声并剪去句首残留音节。该片段的原视频与时间点尚未核实。
 
 本地使用时，请把对应角色的模型、全部参考 WAV 和同名 `.voice.json` 放在同一目录，保留文件名。
 
