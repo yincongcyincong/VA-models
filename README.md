@@ -130,22 +130,41 @@ For local import, save all three files for one character in the same folder with
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="assets/fronts/zi-ling.jpg"><img src="assets/fronts/zi-ling.jpg" alt="紫灵 · front view" width="280"></a><br>
+      <a href="assets/fronts/zi-ling.jpg"><img src="assets/fronts/zi-ling.jpg" alt="紫灵 · 紫衣羽肩正面" width="280"></a><br>
       <strong>紫灵</strong><br>
       <a href="assets/models/zi-ling/Ziling.vrm?raw=true">Download VRM</a> · <a href="assets/models/zi-ling/Preview.jpg">More views</a>
     </td>
     <td align="center" width="33%">
-      <a href="assets/fronts/yin-yue.jpg"><img src="assets/fronts/yin-yue.jpg" alt="银月 · front view" width="280"></a><br>
-      <strong>银月</strong><br>
+      <a href="assets/fronts/yin-yue.jpg"><img src="assets/fronts/yin-yue.jpg" alt="银月 · 霜雪正面" width="280"></a><br>
+      <strong>银月 · 霜雪</strong><br>
       <a href="assets/models/yin-yue/Yin-Yue.vrm?raw=true">Download VRM</a> · <a href="assets/models/yin-yue/Preview.jpg">More views</a>
     </td>
     <td align="center" width="33%">
-      <a href="assets/fronts/song-yu.jpg"><img src="assets/fronts/song-yu.jpg" alt="宋玉 · front view" width="280"></a><br>
+      <a href="assets/fronts/song-yu.jpg"><img src="assets/fronts/song-yu.jpg" alt="宋玉 · 青衣正面" width="280"></a><br>
       <strong>宋玉</strong><br>
       <a href="assets/models/song-yu/Song-Yu.vrm?raw=true">Download VRM</a> · <a href="assets/models/song-yu/Preview.jpg">More views</a>
     </td>
   </tr>
 </table>
+
+青衣宋玉、紫衣紫灵与银月的常服使用混元四视图重建。泳装和珍珠蕾丝版沿用各自的新版头部、发饰、表情和口型。
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="assets/fronts/nangong-wan.jpg"><img src="assets/fronts/nangong-wan.jpg" alt="南宫婉 · 正面" width="280"></a><br>
+      <strong>南宫婉</strong><br>
+      <a href="assets/models/nangong-wan/Nangong-Wan.vrm?raw=true">Download VRM</a> · <a href="assets/models/nangong-wan/Preview.jpg">More views</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="assets/fronts/mu-peiling.jpg"><img src="assets/fronts/mu-peiling.jpg" alt="慕沛灵 · 正面" width="280"></a><br>
+      <strong>慕沛灵</strong><br>
+      <a href="assets/models/mu-peiling/Mu-Peiling.vrm?raw=true">Download VRM</a> · <a href="assets/models/mu-peiling/Preview.jpg">More views</a>
+    </td>
+  </tr>
+</table>
+
+南宫婉和慕沛灵的手指自然微曲，袖口随手腕转动。宋玉和紫衣紫灵的手掌与手指比例按设定图调整，宋玉的前臂从侧面看更接近自然下垂。
 
 #### White robes · 白衣紫灵
 
@@ -180,6 +199,6 @@ Download VRM · [宋玉 · 青瓷绿](assets/optional-models/pearl-lace/Song-Yu-
 
 ## Credits and licenses
 
-The AI Girls and DeepSeek V3 models use CC BY-NC-SA 4.0. Paul is a fan model based on the Super Wings character. Labrador, Doberman, Xiaodie and Linglingyang are fan models based on BabyBus characters. Zi Ling, Yin Yue, and Song Yu are fan models based on characters from *A Record of a Mortal’s Journey to Immortality*. See the [model credits and source links](assets/models/ATTRIBUTION.md), [AI Girls license](assets/models/ai-girls/LICENSE.md), and [DeepSeek V3 notes](assets/optional-models/README.md) for details.
+The AI Girls and DeepSeek V3 models use CC BY-NC-SA 4.0. Paul is a fan model based on the Super Wings character. Labrador, Doberman, Xiaodie and Linglingyang are fan models based on BabyBus characters. Zi Ling, Yin Yue, Song Yu, Nangong Wan, and Mu Peiling are fan models based on characters from *A Record of a Mortal’s Journey to Immortality*. See the [model credits and source links](assets/models/ATTRIBUTION.md), [AI Girls license](assets/models/ai-girls/LICENSE.md), and [DeepSeek V3 notes](assets/optional-models/README.md) for details.
 
 The [catalog](catalog.json) includes file sizes and SHA-256 digests for the downloadable models.

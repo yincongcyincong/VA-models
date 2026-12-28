@@ -23,6 +23,13 @@
 
 本地使用时，请把对应角色的模型、全部参考 WAV 和同名 `.voice.json` 放在同一目录，保留文件名。
 
+## 南宫婉与慕沛灵
+
+角色原型来自[《凡人修仙传》动画](https://www.bilibili.com/bangumi/media/md28223043/)，角色设计及原作权利归原权利人。两款同人模型依据提供的正背面设定图制作，用本机 Hunyuan3D-2mv 分别重建头部和身体。双手沿用本地混元分指网格，分别调整掌指比例、腕部蒙皮和袖口。使用范围以各自 VRM 的内嵌条款为准。
+
+- 南宫婉 · [VRM](nangong-wan/Nangong-Wan.vrm) · [预览](nangong-wan/Preview.jpg)
+- 慕沛灵 · [VRM](mu-peiling/Mu-Peiling.vrm) · [预览](mu-peiling/Preview.jpg)
+
 ## 白衣紫灵
 
 角色原型来自[《凡人修仙传》动画](https://www.bilibili.com/bangumi/media/md28223043/)，原作权利归原权利人。VA 使用本机 Hunyuan3D-2mv 重建头部，保留白衣版身体和骨骼。使用范围以 VRM 内嵌条款为准，限作者使用，个人非营利，须署名，禁止再分发。[模型](zi-ling-white/Ziling-White.vrm) · [头部预览](zi-ling-white/Preview.jpg)
