@@ -157,7 +157,7 @@ For local import, save all three files for one character in the same folder with
 
 #### Swimwear · 泳装
 
-[![宋玉珊瑚蜜桃、紫灵紫藤花雨、银月海盐蓝，VA 正面预览](assets/optional-models/swimwear/Lineup.jpg)](assets/optional-models/swimwear/)
+[![宋玉珊瑚蜜桃、紫灵紫藤花雨、银月海盐蓝，泳装新版全身正面预览](assets/optional-models/swimwear/Lineup.jpg)](assets/optional-models/swimwear/)
 
 Download VRM · [宋玉 · 珊瑚蜜桃](assets/optional-models/swimwear/Song-Yu-Swim.vrm?raw=true) · [紫灵 · 紫藤花雨](assets/optional-models/swimwear/Ziling-Swim.vrm?raw=true) · [银月 · 海盐蓝](assets/optional-models/swimwear/Yin-Yue-Swim.vrm?raw=true)
 
@@ -165,7 +165,7 @@ Download VRM · [宋玉 · 珊瑚蜜桃](assets/optional-models/swimwear/Song-Yu
 
 #### Pearl lace · 珍珠蕾丝内衣
 
-[![宋玉青瓷绿、紫灵莓果玫瑰、银月月光蓝，VA 正面预览](assets/optional-models/pearl-lace/Lineup.jpg)](assets/optional-models/pearl-lace/)
+[![宋玉青瓷绿、紫灵莓果玫瑰、银月月光蓝，珍珠蕾丝新版全身正面预览](assets/optional-models/pearl-lace/Lineup.jpg)](assets/optional-models/pearl-lace/)
 
 Download VRM · [宋玉 · 青瓷绿](assets/optional-models/pearl-lace/Song-Yu-Pearl-Jade.vrm?raw=true) · [紫灵 · 莓果玫瑰](assets/optional-models/pearl-lace/Ziling-Pearl-Amethyst.vrm?raw=true) · [银月 · 月光蓝](assets/optional-models/pearl-lace/Yin-Yue-Pearl-Moonstone.vrm?raw=true)
 
