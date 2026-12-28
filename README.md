@@ -149,6 +149,8 @@ For local import, save all three files for one character in the same folder with
 
 #### White robes · 白衣紫灵
 
+`4.0.5-2mv.912257` · 下巴更圆润，颈部和腰臀的侧面轮廓更纤细。
+
 [<img src="assets/fronts/zi-ling-white.jpg" alt="白衣紫灵 · 正面" width="280">](assets/fronts/zi-ling-white.jpg)
 
 [Download VRM](assets/models/zi-ling-white/Ziling-White.vrm?raw=true) · [Head views](assets/models/zi-ling-white/Preview.jpg) · [混元整头重建记录](docs/hunyuan3d-ziling-white.md)
