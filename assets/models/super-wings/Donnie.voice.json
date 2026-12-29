@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Donnie-Reference.wav",
+    "referenceText": "以最好准备，迎接无限可能！"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Donnie-Reference.wav",
+    "referenceText": "以最好准备，迎接无限可能！"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Golden-Boy-Reference.wav",
+    "referenceText": "我叫金小子，我要把你们超级飞侠都比下去！"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Golden-Boy-Reference.wav",
+    "referenceText": "我叫金小子，我要把你们超级飞侠都比下去！"
+  }
+}

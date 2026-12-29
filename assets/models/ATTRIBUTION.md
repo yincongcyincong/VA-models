@@ -18,6 +18,23 @@
 
 造型参考 · [乐迪](https://alphatoys.com/products/super-wings-transforming-jett) · [小爱](https://alphatoys.com/products/super-wings-transforming-dizzy) · [多多](https://www.rueducommerce.fr/p/r24060027177.html) · [小青](https://toptoyusa.com/product/super-wings-transforming-character-mira-5-figure/) · [金小子](https://alphatoys.com/products/5-transforming-golden-boy)
 
+### 超级飞侠角色的原声参考
+
+乐迪、小爱、多多、小青和金小子各附一段供 VA 音色合成使用的参考录音，取自《超级飞侠》动画或官方声优短片的公开剪辑；配音表演及录音的权利归原权利人，仅供个人非商用参考。包警长沿用原有的 [Paul-Reference.wav](paul/Paul-Reference.wav) 和 [Paul.voice.json](paul/Paul.voice.json)。
+
+每段先用 HDemucs（htdemucs）对原混音做两轨分离并取人声轨，再按台词起止裁剪，加 12 ms 淡入淡出、去除直流分量并把 RMS 归一到约 −18 dBFS（峰值上限 0.92），保存为 24 kHz 单声道 16-bit PCM WAV。对最终 WAV 再做一次 HDemucs 分离作检查，被分出的伴奏轨电平比人声低约 44–47 dB。处理与质检记录见 [docs/super-wings-voice-references.md](../../docs/super-wings-voice-references.md)。
+
+| 角色 | 参考录音（2.15–5.15 秒） | 原视频与位置 | 台词 |
+| --- | --- | --- | --- |
+| 乐迪 | [Jett-Reference.wav](super-wings/Jett-Reference.wav) · [Jett.voice.json](super-wings/Jett.voice.json) | [BV1u3EtzsE9e](https://www.bilibili.com/video/BV1u3EtzsE9e) 约 0:04–0:07 | 我是乐迪，每时每刻，准时送达！ |
+| 小爱 | [Dizzy-Reference.wav](super-wings/Dizzy-Reference.wav) · [Dizzy.voice.json](super-wings/Dizzy.voice.json) | [BV1Cj43zsEXY](https://www.bilibili.com/video/BV1Cj43zsEXY) 约 0:00–0:03 | 我是小爱，我就是救援飞侠！ |
+| 多多 | [Donnie-Reference.wav](super-wings/Donnie-Reference.wav) · [Donnie.voice.json](super-wings/Donnie.voice.json) | [BV1yc411s7Dj](https://www.bilibili.com/video/BV1yc411s7Dj) 约 0:07–0:10 | 以最好准备，迎接无限可能！ |
+| 小青 | [Mira-Reference.wav](super-wings/Mira-Reference.wav) · [Mira.voice.json](super-wings/Mira.voice.json) | [BV1VF411m75L](https://www.bilibili.com/video/BV1VF411m75L) 约 0:06–0:09 | 你们呼叫的潜水天才来了！ |
+| 金小子 | [Golden-Boy-Reference.wav](super-wings/Golden-Boy-Reference.wav) · [Golden-Boy.voice.json](super-wings/Golden-Boy.voice.json) | [BV1cYsAzREBp](https://www.bilibili.com/video/BV1cYsAzREBp) 约 0:31–0:36 | 我叫金小子，我要把你们超级飞侠都比下去！ |
+
+每个 `.voice.json` 的 ZipVoice 和 CosyVoice2 两项都使用同一段录音，参考文本为表中的台词。
+
+
 ## 安全警长啦咘啦哆
 
 ### 啦咘啦哆警长与杜兵警员

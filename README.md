@@ -95,39 +95,54 @@ Select a front view to see the full-size image. Use the link beneath it to downl
     <td align="center" valign="top" width="33%">
       <a href="assets/fronts/jett.jpg"><img src="assets/fronts/jett.jpg" alt="乐迪 · Jett · 正面" width="280"></a><br>
       <strong>乐迪</strong> · Jett<br>
-      <a href="assets/models/super-wings/Jett.vrm?raw=true">Download VRM</a> · <a href="assets/models/super-wings/Jett.glb?raw=true">Static GLB</a>
+      <a href="assets/models/super-wings/Jett.vrm?raw=true">Download VRM</a> · <a href="assets/models/super-wings/Jett.glb?raw=true">Static GLB</a><br>原声 · <a href="assets/models/super-wings/Jett-Reference.wav?raw=true">WAV</a> · <a href="assets/models/super-wings/Jett.voice.json?raw=true">Voice JSON</a>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="assets/fronts/dizzy.jpg"><img src="assets/fronts/dizzy.jpg" alt="小爱 · Dizzy · 正面" width="280"></a><br>
       <strong>小爱</strong> · Dizzy<br>
-      <a href="assets/models/super-wings/Dizzy.vrm?raw=true">Download VRM</a> · <a href="assets/models/super-wings/Dizzy.glb?raw=true">Static GLB</a>
+      <a href="assets/models/super-wings/Dizzy.vrm?raw=true">Download VRM</a> · <a href="assets/models/super-wings/Dizzy.glb?raw=true">Static GLB</a><br>原声 · <a href="assets/models/super-wings/Dizzy-Reference.wav?raw=true">WAV</a> · <a href="assets/models/super-wings/Dizzy.voice.json?raw=true">Voice JSON</a>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="assets/fronts/donnie.jpg"><img src="assets/fronts/donnie.jpg" alt="多多 · Donnie · 正面" width="280"></a><br>
       <strong>多多</strong> · Donnie<br>
-      <a href="assets/models/super-wings/Donnie.vrm?raw=true">Download VRM</a> · <a href="assets/models/super-wings/Donnie.glb?raw=true">Static GLB</a>
+      <a href="assets/models/super-wings/Donnie.vrm?raw=true">Download VRM</a> · <a href="assets/models/super-wings/Donnie.glb?raw=true">Static GLB</a><br>原声 · <a href="assets/models/super-wings/Donnie-Reference.wav?raw=true">WAV</a> · <a href="assets/models/super-wings/Donnie.voice.json?raw=true">Voice JSON</a>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <a href="assets/fronts/mira.jpg"><img src="assets/fronts/mira.jpg" alt="小青 · Mira · 正面" width="280"></a><br>
       <strong>小青</strong> · Mira<br>
-      <a href="assets/models/super-wings/Mira.vrm?raw=true">Download VRM</a> · <a href="assets/models/super-wings/Mira.glb?raw=true">Static GLB</a>
+      <a href="assets/models/super-wings/Mira.vrm?raw=true">Download VRM</a> · <a href="assets/models/super-wings/Mira.glb?raw=true">Static GLB</a><br>原声 · <a href="assets/models/super-wings/Mira-Reference.wav?raw=true">WAV</a> · <a href="assets/models/super-wings/Mira.voice.json?raw=true">Voice JSON</a>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="assets/fronts/paul.jpg"><img src="assets/fronts/paul.jpg" alt="包警长 · Paul · 正面" width="280"></a><br>
       <strong>包警长</strong> · Paul<br>
-      <a href="assets/models/paul/Paul.vrm?raw=true">Download VRM</a>
+      <a href="assets/models/paul/Paul.vrm?raw=true">Download VRM</a><br>原声 · <a href="assets/models/paul/Paul-Reference.wav?raw=true">WAV</a> · <a href="assets/models/paul/Paul.voice.json?raw=true">Voice JSON</a>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="assets/fronts/golden-boy.jpg"><img src="assets/fronts/golden-boy.jpg" alt="金小子 · Golden Boy · 正面" width="280"></a><br>
       <strong>金小子</strong> · Golden Boy<br>
-      <a href="assets/models/super-wings/Golden-Boy.vrm?raw=true">Download VRM</a> · <a href="assets/models/super-wings/Golden-Boy.glb?raw=true">Static GLB</a>
+      <a href="assets/models/super-wings/Golden-Boy.vrm?raw=true">Download VRM</a> · <a href="assets/models/super-wings/Golden-Boy.glb?raw=true">Static GLB</a><br>原声 · <a href="assets/models/super-wings/Golden-Boy-Reference.wav?raw=true">WAV</a> · <a href="assets/models/super-wings/Golden-Boy.voice.json?raw=true">Voice JSON</a>
     </td>
   </tr>
 </table>
 
 [五位角色的动作预览](assets/models/super-wings/Actions.jpg) · [静态 GLB 六角度预览](assets/models/super-wings/Preview.jpg) · [包警长多角度预览](assets/models/paul/Preview.png) · [包警长参考音频](assets/models/paul/Paul-Reference.wav?raw=true) · [音色配置](assets/models/paul/Paul.voice.json?raw=true)
+
+
+### 超级飞侠角色原声参考
+
+五位角色的参考录音各取自《超级飞侠》的一句原声台词。先用 HDemucs 分离人声并去除伴奏，再裁成一句完整台词，保存为 24 kHz 单声道 16-bit PCM WAV（2.15–5.15 秒）。每个模型目录的 `.voice.json` 把同一段录音同时填给 ZipVoice 和 CosyVoice2；包警长的参考音频沿用原有文件。原视频链接与时间点如下，表演与录音的权利归原权利人。
+
+| 角色 | 参考录音 | 台词 | 原视频片段 |
+| --- | --- | --- | --- |
+| 乐迪 | [WAV](assets/models/super-wings/Jett-Reference.wav?raw=true) · [Voice JSON](assets/models/super-wings/Jett.voice.json?raw=true) | 我是乐迪，每时每刻，准时送达！ | [声优音画｜【超级飞侠乐迪＆歼10C战斗机】](https://www.bilibili.com/video/BV1u3EtzsE9e) 约 0:04–0:07 |
+| 小爱 | [WAV](assets/models/super-wings/Dizzy-Reference.wav?raw=true) · [Voice JSON](assets/models/super-wings/Dizzy.voice.json?raw=true) | 我是小爱，我就是救援飞侠！ | [来看小爱配音演员快问快答～](https://www.bilibili.com/video/BV1Cj43zsEXY) 约 0:00–0:03 |
+| 多多 | [WAV](assets/models/super-wings/Donnie-Reference.wav?raw=true) · [Voice JSON](assets/models/super-wings/Donnie.voice.json?raw=true) | 以最好准备，迎接无限可能！ | [多多出场摔倒合集](https://www.bilibili.com/video/BV1yc411s7Dj) 约 0:07–0:10 |
+| 小青 | [WAV](assets/models/super-wings/Mira-Reference.wav?raw=true) · [Voice JSON](assets/models/super-wings/Mira.voice.json?raw=true) | 你们呼叫的潜水天才来了！ | [不同版本小青配音对比](https://www.bilibili.com/video/BV1VF411m75L) 约 0:06–0:09 |
+| 金小子 | [WAV](assets/models/super-wings/Golden-Boy-Reference.wav?raw=true) · [Voice JSON](assets/models/super-wings/Golden-Boy.voice.json?raw=true) | 我叫金小子，我要把你们超级飞侠都比下去！ | [声优音画｜《超级飞侠》金小子首登场](https://www.bilibili.com/video/BV1cYsAzREBp) 约 0:31–0:36 |
+| 包警长 | [WAV](assets/models/paul/Paul-Reference.wav?raw=true) · [Voice JSON](assets/models/paul/Paul.voice.json?raw=true) | 无论问题是大是小，我都会为你解决的。 | [白文显配音特辑](https://www.bilibili.com/video/BV1pTHLzJEbZ/) 约 0:47 起 |
+
 
 <a name="sheriff-labrador"></a>
 <a name="xiaodie-and-linglingyang--小蝶警员与羚羚羊"></a>
@@ -386,6 +401,7 @@ Labrador and Doberman v1.1 use one mouth shape for both smiling and speaking. [P
 - [Paul voice sample](assets/models/paul/Paul-Reference.wav?raw=true) is a short Mandarin excerpt starting around 0:47 of the [Bai Wenxian (白文显) voice feature](https://www.bilibili.com/video/BV1pTHLzJEbZ/). The source performance and recording retain their original rights. For local import with ZipVoice, keep [Paul.voice.json](assets/models/paul/Paul.voice.json?raw=true) and the WAV next to `Paul.vrm`.
 - [Labrador and Doberman](assets/models/sheriff-team/) have Mandarin ZipVoice samples synthesized with Kokoro. Doberman defaults to CosyVoice2 with a 6.1-second clip from the original recording. Keep **both** Doberman WAV files and `Doberman.voice.json` next to `Doberman.vrm`. VA checks every recording listed in the JSON.
 - The nine 凡人修仙传 Fanren characters ship original-voice references in their model folders; see [角色原声参考](#角色原声参考) for the quotes, sources and HDemucs processing notes.
+- 乐迪、小爱、多多、小青和金小子 also have original-voice references; see [超级飞侠角色原声参考](#超级飞侠角色原声参考) and [docs/super-wings-voice-references.md](docs/super-wings-voice-references.md).
 
 ## Credits and licenses
 

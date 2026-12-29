@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Dizzy-Reference.wav",
+    "referenceText": "我是小爱，我就是救援飞侠！"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Dizzy-Reference.wav",
+    "referenceText": "我是小爱，我就是救援飞侠！"
+  }
+}

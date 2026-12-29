@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Jett-Reference.wav",
+    "referenceText": "我是乐迪，每时每刻，准时送达！"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Jett-Reference.wav",
+    "referenceText": "我是乐迪，每时每刻，准时送达！"
+  }
+}
