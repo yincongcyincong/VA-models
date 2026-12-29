@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Feng-Bing-Reference.wav",
+    "referenceText": "想必这位就是声名鹊起的韩道友吧？"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Feng-Bing-Reference.wav",
+    "referenceText": "想必这位就是声名鹊起的韩道友吧？"
+  }
+}

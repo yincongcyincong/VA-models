@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Mu-Peiling-Reference.wav",
+    "referenceText": "道侣之事，即便是冯长老出面，我也会恳请他收回成命。师兄还是莫要纠缠。"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Mu-Peiling-Reference.wav",
+    "referenceText": "道侣之事，即便是冯长老出面，我也会恳请他收回成命。师兄还是莫要纠缠。"
+  }
+}

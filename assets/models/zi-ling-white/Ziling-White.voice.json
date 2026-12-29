@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Ziling-White-Reference.wav",
+    "referenceText": "说到底，你我皆一心向道之人，认定了所行之路，勉力而为就好。"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Ziling-White-Reference.wav",
+    "referenceText": "说到底，你我皆一心向道之人，认定了所行之路，勉力而为就好。"
+  }
+}

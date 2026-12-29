@@ -145,7 +145,7 @@ For local import, save all three files for one character in the same folder with
     <td align="center" valign="top" width="30%">
       <a href="assets/fronts/zi-ling.jpg"><img src="assets/fronts/zi-ling.jpg" alt="紫灵 · 正面" width="242"></a><br>
       紫衣<br>
-      <a href="assets/models/zi-ling/Ziling.vrm?raw=true">下载 VRM</a> · <a href="assets/models/zi-ling/Preview.jpg">多角度</a><br>白衣 · <a href="assets/fronts/zi-ling-white.jpg">正面</a> · <a href="assets/models/zi-ling-white/Preview.jpg">多角度</a> · <a href="assets/models/zi-ling-white/Ziling-White.vrm?raw=true">VRM</a>
+      <a href="assets/models/zi-ling/Ziling.vrm?raw=true">下载 VRM</a> · <a href="assets/models/zi-ling/Preview.jpg">多角度</a><br>原声 · <a href="assets/models/zi-ling/Ziling-Reference.wav?raw=true">WAV</a> · <a href="assets/models/zi-ling/Ziling.voice.json?raw=true">Voice JSON</a><br>白衣 · <a href="assets/fronts/zi-ling-white.jpg">正面</a> · <a href="assets/models/zi-ling-white/Preview.jpg">多角度</a> · <a href="assets/models/zi-ling-white/Ziling-White.vrm?raw=true">VRM</a> · <a href="assets/models/zi-ling-white/Ziling-White-Reference.wav?raw=true">原声 WAV</a> · <a href="assets/models/zi-ling-white/Ziling-White.voice.json?raw=true">原声 JSON</a>
     </td>
     <td align="center" valign="top" width="30%">
       <a href="assets/fronts/zi-ling-swim.jpg"><img src="assets/fronts/zi-ling-swim.jpg" alt="紫灵 · 泳装 · 紫藤花雨 · 正面" width="242"></a><br>
@@ -163,7 +163,7 @@ For local import, save all three files for one character in the same folder with
     <td align="center" valign="top" width="30%">
       <a href="assets/fronts/yin-yue.jpg"><img src="assets/fronts/yin-yue.jpg" alt="银月 · 正面" width="242"></a><br>
       霜雪<br>
-      <a href="assets/models/yin-yue/Yin-Yue.vrm?raw=true">下载 VRM</a> · <a href="assets/models/yin-yue/Preview.jpg">多角度</a>
+      <a href="assets/models/yin-yue/Yin-Yue.vrm?raw=true">下载 VRM</a> · <a href="assets/models/yin-yue/Preview.jpg">多角度</a><br>原声 · <a href="assets/models/yin-yue/Yin-Yue-Reference.wav?raw=true">WAV</a> · <a href="assets/models/yin-yue/Yin-Yue.voice.json?raw=true">Voice JSON</a>
     </td>
     <td align="center" valign="top" width="30%">
       <a href="assets/fronts/yin-yue-swim.jpg"><img src="assets/fronts/yin-yue-swim.jpg" alt="银月 · 泳装 · 海盐蓝 · 正面" width="242"></a><br>
@@ -181,7 +181,7 @@ For local import, save all three files for one character in the same folder with
     <td align="center" valign="top" width="30%">
       <a href="assets/fronts/song-yu.jpg"><img src="assets/fronts/song-yu.jpg" alt="宋玉 · 正面" width="242"></a><br>
       青衣<br>
-      <a href="assets/models/song-yu/Song-Yu.vrm?raw=true">下载 VRM</a> · <a href="assets/models/song-yu/Preview.jpg">多角度</a>
+      <a href="assets/models/song-yu/Song-Yu.vrm?raw=true">下载 VRM</a> · <a href="assets/models/song-yu/Preview.jpg">多角度</a><br>原声 · <a href="assets/models/song-yu/Song-Yu-Reference.wav?raw=true">WAV</a> · <a href="assets/models/song-yu/Song-Yu.voice.json?raw=true">Voice JSON</a>
     </td>
     <td align="center" valign="top" width="30%">
       <a href="assets/fronts/song-yu-swim.jpg"><img src="assets/fronts/song-yu-swim.jpg" alt="宋玉 · 泳装 · 珊瑚蜜桃 · 正面" width="242"></a><br>
@@ -199,7 +199,7 @@ For local import, save all three files for one character in the same folder with
     <td align="center" valign="top" width="30%">
       <a href="assets/fronts/nangong-wan.jpg"><img src="assets/fronts/nangong-wan.jpg" alt="南宫婉 · 正面" width="242"></a><br>
       蓝白长裙<br>
-      <a href="assets/models/nangong-wan/Nangong-Wan.vrm?raw=true">下载 VRM</a> · <a href="assets/models/nangong-wan/Preview.jpg">多角度</a>
+      <a href="assets/models/nangong-wan/Nangong-Wan.vrm?raw=true">下载 VRM</a> · <a href="assets/models/nangong-wan/Preview.jpg">多角度</a><br>原声 · <a href="assets/models/nangong-wan/Nangong-Wan-Reference.wav?raw=true">WAV</a> · <a href="assets/models/nangong-wan/Nangong-Wan.voice.json?raw=true">Voice JSON</a>
     </td>
     <td align="center" valign="top" width="30%">
       <a href="assets/fronts/nangong-wan-swim.jpg"><img src="assets/fronts/nangong-wan-swim.jpg" alt="南宫婉 · 泳装 · 晴雪蓝 · 正面" width="242"></a><br>
@@ -217,7 +217,7 @@ For local import, save all three files for one character in the same folder with
     <td align="center" valign="top" width="30%">
       <a href="assets/fronts/mu-peiling.jpg"><img src="assets/fronts/mu-peiling.jpg" alt="慕沛灵 · 正面" width="242"></a><br>
       绯红长裙<br>
-      <a href="assets/models/mu-peiling/Mu-Peiling.vrm?raw=true">下载 VRM</a> · <a href="assets/models/mu-peiling/Preview.jpg">多角度</a>
+      <a href="assets/models/mu-peiling/Mu-Peiling.vrm?raw=true">下载 VRM</a> · <a href="assets/models/mu-peiling/Preview.jpg">多角度</a><br>原声 · <a href="assets/models/mu-peiling/Mu-Peiling-Reference.wav?raw=true">WAV</a> · <a href="assets/models/mu-peiling/Mu-Peiling.voice.json?raw=true">Voice JSON</a>
     </td>
     <td align="center" valign="top" width="30%">
       <a href="assets/fronts/mu-peiling-swim.jpg"><img src="assets/fronts/mu-peiling-swim.jpg" alt="慕沛灵 · 泳装 · 石榴红 · 正面" width="242"></a><br>
@@ -235,7 +235,7 @@ For local import, save all three files for one character in the same folder with
     <td align="center" valign="top" width="30%">
       <a href="assets/fronts/mei-ning.jpg"><img src="assets/fronts/mei-ning.jpg" alt="梅凝 · 正面" width="242"></a><br>
       浅绿交领<br>
-      <a href="assets/models/mei-ning/Mei-Ning.vrm?raw=true">下载 VRM</a> · <a href="assets/models/mei-ning/Preview.jpg">多角度</a>
+      <a href="assets/models/mei-ning/Mei-Ning.vrm?raw=true">下载 VRM</a> · <a href="assets/models/mei-ning/Preview.jpg">多角度</a><br>原声 · <a href="assets/models/mei-ning/Mei-Ning-Reference.wav?raw=true">WAV</a> · <a href="assets/models/mei-ning/Mei-Ning.voice.json?raw=true">Voice JSON</a>
     </td>
     <td align="center" valign="top" width="30%">
       <a href="assets/fronts/mei-ning-swim.jpg"><img src="assets/fronts/mei-ning-swim.jpg" alt="梅凝 · 泳装 · 青梅薄荷 · 正面" width="242"></a><br>
@@ -253,7 +253,7 @@ For local import, save all three files for one character in the same folder with
     <td align="center" valign="top" width="30%">
       <a href="assets/fronts/nangong-que.jpg"><img src="assets/fronts/nangong-que.jpg" alt="南宫阙 · 正面" width="242"></a><br>
       玄青外袍<br>
-      <a href="assets/models/nangong-que/Nangong-Que.vrm?raw=true">下载 VRM</a> · <a href="assets/models/nangong-que/Preview.jpg">多角度</a>
+      <a href="assets/models/nangong-que/Nangong-Que.vrm?raw=true">下载 VRM</a> · <a href="assets/models/nangong-que/Preview.jpg">多角度</a><br>原声 · <a href="assets/models/nangong-que/Nangong-Que-Reference.wav?raw=true">WAV</a> · <a href="assets/models/nangong-que/Nangong-Que.voice.json?raw=true">Voice JSON</a>
     </td>
     <td align="center" valign="top" width="30%">
       <a href="assets/fronts/nangong-que-swim.jpg"><img src="assets/fronts/nangong-que-swim.jpg" alt="南宫阙 · 泳装 · 星夜蓝紫 · 正面" width="242"></a><br>
@@ -271,7 +271,7 @@ For local import, save all three files for one character in the same folder with
     <td align="center" valign="top" width="30%">
       <a href="assets/fronts/feng-bing.jpg"><img src="assets/fronts/feng-bing.jpg" alt="凤冰 · 正面" width="242"></a><br>
       蓝金长裙<br>
-      <a href="assets/models/feng-bing/Feng-Bing.vrm?raw=true">下载 VRM</a> · <a href="assets/models/feng-bing/Preview.jpg">多角度</a>
+      <a href="assets/models/feng-bing/Feng-Bing.vrm?raw=true">下载 VRM</a> · <a href="assets/models/feng-bing/Preview.jpg">多角度</a><br>原声 · <a href="assets/models/feng-bing/Feng-Bing-Reference.wav?raw=true">WAV</a> · <a href="assets/models/feng-bing/Feng-Bing.voice.json?raw=true">Voice JSON</a>
     </td>
     <td align="center" valign="top" width="30%">
       <a href="assets/fronts/feng-bing-swim.jpg"><img src="assets/fronts/feng-bing-swim.jpg" alt="凤冰 · 泳装 · 落日金橙 · 正面" width="242"></a><br>
@@ -289,7 +289,7 @@ For local import, save all three files for one character in the same folder with
     <td align="center" valign="top" width="30%">
       <a href="assets/fronts/bai-ning.jpg"><img src="assets/fronts/bai-ning.jpg" alt="白凝 · 正面" width="242"></a><br>
       水蓝披帛<br>
-      <a href="assets/models/bai-ning/Bai-Ning.vrm?raw=true">下载 VRM</a> · <a href="assets/models/bai-ning/Preview.jpg">多角度</a>
+      <a href="assets/models/bai-ning/Bai-Ning.vrm?raw=true">下载 VRM</a> · <a href="assets/models/bai-ning/Preview.jpg">多角度</a><br>原声 · <a href="assets/models/bai-ning/Bai-Ning-Reference.wav?raw=true">WAV</a> · <a href="assets/models/bai-ning/Bai-Ning.voice.json?raw=true">Voice JSON</a>
     </td>
     <td align="center" valign="top" width="30%">
       <a href="assets/fronts/bai-ning-swim.jpg"><img src="assets/fronts/bai-ning-swim.jpg" alt="白凝 · 泳装 · 碧海晴空 · 正面" width="242"></a><br>
@@ -303,6 +303,22 @@ For local import, save all three files for one character in the same folder with
     </td>
   </tr>
 </table>
+
+### 角色原声参考
+
+九位角色的参考录音各取自《凡人修仙传》动画中的一句原声台词。先用 HDemucs 分离人声并去除伴奏，再裁成一句完整台词，保存为 24 kHz 单声道 16-bit PCM WAV（4.8–9.0 秒）。每个模型目录的 `.voice.json` 把同一段录音同时填给 ZipVoice 和 CosyVoice2，台词作为参考文本；VA 选中对应模型后即可直接使用。白衣紫灵复用紫灵的原声，另存于 `zi-ling-white/`。原视频链接与时间点如下，表演与录音的权利归原权利人；处理与质检记录见 [docs/fanren-voice-references.md](docs/fanren-voice-references.md)。
+
+| 角色 | 参考录音 | 台词 | 原视频片段 |
+| --- | --- | --- | --- |
+| 紫灵 | [WAV](assets/models/zi-ling/Ziling-Reference.wav?raw=true) · [Voice JSON](assets/models/zi-ling/Ziling.voice.json?raw=true) | 说到底，你我皆一心向道之人，认定了所行之路，勉力而为就好。 | [紫灵还是喜欢上韩兄了](https://www.bilibili.com/video/BV1VBWC6zExE) 约 1:57–2:03 |
+| 银月 | [WAV](assets/models/yin-yue/Yin-Yue-Reference.wav?raw=true) · [Voice JSON](assets/models/yin-yue/Yin-Yue.voice.json?raw=true) | 这掩月宗欺人太甚！主人，我们去砸场子救人吧！ | [银月敢说！韩立敢做！](https://www.bilibili.com/video/BV1JYJp6mEkk) 约 0:46–0:52 |
+| 宋玉 | [WAV](assets/models/song-yu/Song-Yu-Reference.wav?raw=true) · [Voice JSON](assets/models/song-yu/Song-Yu.voice.json?raw=true) | 有任何修行上的不解之处，都可以来问我。 | [宋玉面试韩立](https://www.bilibili.com/video/BV1Jk756QEHj) 约 1:31–1:36 |
+| 南宫婉 | [WAV](assets/models/nangong-wan/Nangong-Wan-Reference.wav?raw=true) · [Voice JSON](assets/models/nangong-wan/Nangong-Wan.voice.json?raw=true) | 其实，当时你去掩月宗找我，我心中有欢喜，也有陌生和忐忑。 | [南宫婉夜访药园](https://www.bilibili.com/video/BV1qrHN6KEQD) 约 0:42–0:50 |
+| 慕沛灵 | [WAV](assets/models/mu-peiling/Mu-Peiling-Reference.wav?raw=true) · [Voice JSON](assets/models/mu-peiling/Mu-Peiling.voice.json?raw=true) | 道侣之事，即便是冯长老出面，我也会恳请他收回成命。师兄还是莫要纠缠。 | [慕沛灵第一视角](https://www.bilibili.com/video/BV1Pc2szkEKG) 约 0:51–1:00 |
+| 梅凝 | [WAV](assets/models/mei-ning/Mei-Ning-Reference.wav?raw=true) · [Voice JSON](assets/models/mei-ning/Mei-Ning.voice.json?raw=true) | 我想好了，韩兄。你若是要离开这里，可否带上我一起？ | [梅凝配音剪辑](https://www.bilibili.com/video/BV1nmp76CE2H) 约 1:14–1:19 |
+| 南宫阙 | [WAV](assets/models/nangong-que/Nangong-Que-Reference.wav?raw=true) · [Voice JSON](assets/models/nangong-que/Nangong-Que.voice.json?raw=true) | 吴鹏，你可知自己在说什么？本宗主岂是那种、那种可随意交易的女子！ | [南宫阙的交易](https://www.bilibili.com/video/BV1e6Ks6CE8Q) 约 1:36–1:44 |
+| 凤冰 | [WAV](assets/models/feng-bing/Feng-Bing-Reference.wav?raw=true) · [Voice JSON](assets/models/feng-bing/Feng-Bing.voice.json?raw=true) | 想必这位就是声名鹊起的韩道友吧？ | [凤冰登场片段](https://www.bilibili.com/video/BV1Wtxr6xETQ) 约 0:26–0:32 |
+| 白凝 | [WAV](assets/models/bai-ning/Bai-Ning-Reference.wav?raw=true) · [Voice JSON](assets/models/bai-ning/Bai-Ning.voice.json?raw=true) | 我还真以为至阳师兄是个榆木疙瘩的，没想到还是能解风情。 | [白凝：师兄，你骗我的吧？](https://www.bilibili.com/video/BV1zASEzoE72) 约 1:12–1:19 |
 
 [泳装与凉鞋](assets/optional-models/swimwear/) · [珍珠蕾丝与同色丝袜](assets/optional-models/pearl-lace/) · [白衣紫灵制作记录](docs/hunyuan3d-ziling-white.md) · [角色来源与署名](assets/models/ATTRIBUTION.md)
 
@@ -324,6 +340,7 @@ For local import, save all three files for one character in the same folder with
 - [Paul voice sample](assets/models/paul/Paul-Reference.wav?raw=true) is a short Mandarin excerpt starting around 0:47 of the [Bai Wenxian (白文显) voice feature](https://www.bilibili.com/video/BV1pTHLzJEbZ/). The source performance and recording retain their original rights. For local import with ZipVoice, keep [Paul.voice.json](assets/models/paul/Paul.voice.json?raw=true) and the WAV next to `Paul.vrm`.
 
 - [Labrador and Doberman](assets/models/sheriff-team/) have Mandarin ZipVoice samples synthesized with Kokoro. Doberman defaults to CosyVoice2 with a 6.1-second clip from the original recording. Keep **both** Doberman WAV files and `Doberman.voice.json` next to `Doberman.vrm`. VA checks every recording listed in the JSON.
+- The nine 凡人修仙传 Fanren characters ship original-voice references in their model folders; see [角色原声参考](#角色原声参考) for the quotes, sources and HDemucs processing notes.
 
 ## Credits and licenses
 

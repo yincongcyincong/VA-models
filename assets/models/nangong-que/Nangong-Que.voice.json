@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Nangong-Que-Reference.wav",
+    "referenceText": "吴鹏，你可知自己在说什么？本宗主岂是那种、那种可随意交易的女子！"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Nangong-Que-Reference.wav",
+    "referenceText": "吴鹏，你可知自己在说什么？本宗主岂是那种、那种可随意交易的女子！"
+  }
+}

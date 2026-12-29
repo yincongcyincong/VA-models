@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Song-Yu-Reference.wav",
+    "referenceText": "有任何修行上的不解之处，都可以来问我。"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Song-Yu-Reference.wav",
+    "referenceText": "有任何修行上的不解之处，都可以来问我。"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Nangong-Wan-Reference.wav",
+    "referenceText": "其实，当时你去掩月宗找我，我心中有欢喜，也有陌生和忐忑。"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Nangong-Wan-Reference.wav",
+    "referenceText": "其实，当时你去掩月宗找我，我心中有欢喜，也有陌生和忐忑。"
+  }
+}

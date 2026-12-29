@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Mei-Ning-Reference.wav",
+    "referenceText": "我想好了，韩兄。你若是要离开这里，可否带上我一起？"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Mei-Ning-Reference.wav",
+    "referenceText": "我想好了，韩兄。你若是要离开这里，可否带上我一起？"
+  }
+}

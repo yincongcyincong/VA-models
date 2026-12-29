@@ -56,6 +56,26 @@
 
 两份 VRM 均保留原有的使用限制。化身使用权限限作者，商业使用字段为个人非营利，要求署名，允许修改，禁止再分发。具体条款见各文件内嵌的 VRM 元数据。
 
+## 凡人修仙传角色的原声参考
+
+九位角色各附一段供 VA 音色合成使用的参考录音。录音是《凡人修仙传》动画原声的公开剪辑，不是配音演员新录制的素材；配音表演与录音的权利归原权利人，仅供个人非商用参考。紫灵的白衣版复用紫灵同一段录音，另存于 [zi-ling-white](zi-ling-white/)。
+
+每段录音先用 HDemucs（htdemucs）对原混音做两轨分离并取人声轨，再按台词起止裁剪，加 12 ms 淡入淡出、去除直流分量并把 RMS 归一到约 −18 dBFS（峰值不超过 0.92），保存为 24 kHz 单声道 16-bit PCM WAV。作为检查，对最终 WAV 再次做 HDemucs 分离，被分出的伴奏轨电平比人声低约 26–49 dB。
+
+| 角色 | 参考录音（4.8–9.0 秒） | 原视频与位置 | 台词 |
+| --- | --- | --- | --- |
+| 紫灵 | [Ziling-Reference.wav](zi-ling/Ziling-Reference.wav) · [Ziling.voice.json](zi-ling/Ziling.voice.json) | [BV1VBWC6zExE](https://www.bilibili.com/video/BV1VBWC6zExE) 约 1:57–2:03 | 说到底，你我皆一心向道之人，认定了所行之路，勉力而为就好。 |
+| 银月 | [Yin-Yue-Reference.wav](yin-yue/Yin-Yue-Reference.wav) · [Yin-Yue.voice.json](yin-yue/Yin-Yue.voice.json) | [BV1JYJp6mEkk](https://www.bilibili.com/video/BV1JYJp6mEkk) 约 0:46–0:52 | 这掩月宗欺人太甚！主人，我们去砸场子救人吧！ |
+| 宋玉 | [Song-Yu-Reference.wav](song-yu/Song-Yu-Reference.wav) · [Song-Yu.voice.json](song-yu/Song-Yu.voice.json) | [BV1Jk756QEHj](https://www.bilibili.com/video/BV1Jk756QEHj) 约 1:31–1:36 | 有任何修行上的不解之处，都可以来问我。 |
+| 南宫婉 | [Nangong-Wan-Reference.wav](nangong-wan/Nangong-Wan-Reference.wav) · [Nangong-Wan.voice.json](nangong-wan/Nangong-Wan.voice.json) | [BV1qrHN6KEQD](https://www.bilibili.com/video/BV1qrHN6KEQD) 约 0:42–0:50 | 其实，当时你去掩月宗找我，我心中有欢喜，也有陌生和忐忑。 |
+| 慕沛灵 | [Mu-Peiling-Reference.wav](mu-peiling/Mu-Peiling-Reference.wav) · [Mu-Peiling.voice.json](mu-peiling/Mu-Peiling.voice.json) | [BV1Pc2szkEKG](https://www.bilibili.com/video/BV1Pc2szkEKG) 约 0:51–1:00 | 道侣之事，即便是冯长老出面，我也会恳请他收回成命。师兄还是莫要纠缠。 |
+| 梅凝 | [Mei-Ning-Reference.wav](mei-ning/Mei-Ning-Reference.wav) · [Mei-Ning.voice.json](mei-ning/Mei-Ning.voice.json) | [BV1nmp76CE2H](https://www.bilibili.com/video/BV1nmp76CE2H) 约 1:14–1:19 | 我想好了，韩兄。你若是要离开这里，可否带上我一起？ |
+| 南宫阙 | [Nangong-Que-Reference.wav](nangong-que/Nangong-Que-Reference.wav) · [Nangong-Que.voice.json](nangong-que/Nangong-Que.voice.json) | [BV1e6Ks6CE8Q](https://www.bilibili.com/video/BV1e6Ks6CE8Q) 约 1:36–1:44 | 吴鹏，你可知自己在说什么？本宗主岂是那种、那种可随意交易的女子！ |
+| 凤冰 | [Feng-Bing-Reference.wav](feng-bing/Feng-Bing-Reference.wav) · [Feng-Bing.voice.json](feng-bing/Feng-Bing.voice.json) | [BV1Wtxr6xETQ](https://www.bilibili.com/video/BV1Wtxr6xETQ) 约 0:26–0:32 | 想必这位就是声名鹊起的韩道友吧？ |
+| 白凝 | [Bai-Ning-Reference.wav](bai-ning/Bai-Ning-Reference.wav) · [Bai-Ning.voice.json](bai-ning/Bai-Ning.voice.json) | [BV1zASEzoE72](https://www.bilibili.com/video/BV1zASEzoE72) 约 1:12–1:19 | 我还真以为至阳师兄是个榆木疙瘩的，没想到还是能解风情。 |
+
+每个 `.voice.json` 的 ZipVoice 和 CosyVoice2 两项都使用同一段录音，参考文本为表中的台词。
+
 ## 原包署名说明
 
 ## 作者：

@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Yin-Yue-Reference.wav",
+    "referenceText": "这掩月宗欺人太甚！主人，我们去砸场子救人吧！"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Yin-Yue-Reference.wav",
+    "referenceText": "这掩月宗欺人太甚！主人，我们去砸场子救人吧！"
+  }
+}
