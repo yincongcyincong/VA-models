@@ -1,0 +1,21 @@
+README.md
+  s_bf6b584b7dc7c1::t_1a3231d52a261f 21-25
+assets/models/paul/Paul.voice.json
+  s_bf6b584b7dc7c1::t_276327fd364c83 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612031156.54",
+  "base_commit_sha": "55ff4e63c784e07b83b19ff6a4116468890cd439",
+  "prompts": {},
+  "sessions": {
+    "s_bf6b584b7dc7c1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24925-8625-7d73-9269-c3e7a9f38f4a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "yincong <yincong@didigloval.com>"
+    }
+  }
+}

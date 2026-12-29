@@ -1,0 +1,23 @@
+README.md
+  s_81f0acf3dd8e52::t_dad1b9527a14f4 128-135
+assets/optional-models/pearl-lace/README.md
+  s_81f0acf3dd8e52::t_05574bf297f0cd 1-23
+catalog.json
+  s_81f0acf3dd8e52::t_89d4c501043723 145-168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "5dfa0aaab082f524804dd4cf76e3c89d9d0174b8",
+  "prompts": {},
+  "sessions": {
+    "s_81f0acf3dd8e52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f991-bbed-7730-83cc-55e9e03487ad",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yincong <yincong@didigloval.com>"
+    }
+  }
+}
