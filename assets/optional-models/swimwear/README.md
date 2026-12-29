@@ -1,31 +1,71 @@
-# 泳装 · 宋玉、紫灵与银月
+# 凡人修仙传 · 泳装
 
-三套比基尼各配同色系凉鞋。同一角色与[珍珠蕾丝版](../pearl-lace/)共用身体比例和骨架。
+每套比基尼搭配同色系凉鞋。点击角色图片查看多角度预览，或[按角色对比三套造型](../../../README.md#fanren)。
 
-[宋玉](../../models/song-yu/Preview.jpg)和[紫灵](../../models/zi-ling/Preview.jpg)更新至 `4.4-2mv`，[银月](../../models/yin-yue/Preview.jpg)使用 `4.4-2mv-frost`，保留银色长发、狐耳和狐尾。三人的泳装和珍珠蕾丝版都使用各自新版常服的头部、表情和口型，长发适配换装骨架，身材、服装和鞋子保持原样。
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="Ziling-Swim.jpg"><img src="../../fronts/zi-ling-swim.jpg" alt="紫灵 · 泳装 · 紫藤花雨" width="240"></a><br>
+      <strong>紫灵</strong> · 紫藤花雨<br>
+      <a href="Ziling-Swim.vrm?raw=true">下载 VRM</a> · <a href="Ziling-Swim.jpg">多角度</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="Yin-Yue-Swim.jpg"><img src="../../fronts/yin-yue-swim.jpg" alt="银月 · 泳装 · 海盐蓝" width="240"></a><br>
+      <strong>银月</strong> · 海盐蓝<br>
+      <a href="Yin-Yue-Swim.vrm?raw=true">下载 VRM</a> · <a href="Yin-Yue-Swim.jpg">多角度</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="Song-Yu-Swim.jpg"><img src="../../fronts/song-yu-swim.jpg" alt="宋玉 · 泳装 · 珊瑚蜜桃" width="240"></a><br>
+      <strong>宋玉</strong> · 珊瑚蜜桃<br>
+      <a href="Song-Yu-Swim.vrm?raw=true">下载 VRM</a> · <a href="Song-Yu-Swim.jpg">多角度</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="Nangong-Wan-Swim.jpg"><img src="../../fronts/nangong-wan-swim.jpg" alt="南宫婉 · 泳装 · 晴雪蓝" width="240"></a><br>
+      <strong>南宫婉</strong> · 晴雪蓝<br>
+      <a href="Nangong-Wan-Swim.vrm?raw=true">下载 VRM</a> · <a href="Nangong-Wan-Swim.jpg">多角度</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="Mu-Peiling-Swim.jpg"><img src="../../fronts/mu-peiling-swim.jpg" alt="慕沛灵 · 泳装 · 石榴红" width="240"></a><br>
+      <strong>慕沛灵</strong> · 石榴红<br>
+      <a href="Mu-Peiling-Swim.vrm?raw=true">下载 VRM</a> · <a href="Mu-Peiling-Swim.jpg">多角度</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="Mei-Ning-Swim.jpg"><img src="../../fronts/mei-ning-swim.jpg" alt="梅凝 · 泳装 · 青梅薄荷" width="240"></a><br>
+      <strong>梅凝</strong> · 青梅薄荷<br>
+      <a href="Mei-Ning-Swim.vrm?raw=true">下载 VRM</a> · <a href="Mei-Ning-Swim.jpg">多角度</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="Nangong-Que-Swim.jpg"><img src="../../fronts/nangong-que-swim.jpg" alt="南宫阙 · 泳装 · 星夜蓝紫" width="240"></a><br>
+      <strong>南宫阙</strong> · 星夜蓝紫<br>
+      <a href="Nangong-Que-Swim.vrm?raw=true">下载 VRM</a> · <a href="Nangong-Que-Swim.jpg">多角度</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="Feng-Bing-Swim.jpg"><img src="../../fronts/feng-bing-swim.jpg" alt="凤冰 · 泳装 · 落日金橙" width="240"></a><br>
+      <strong>凤冰</strong> · 落日金橙<br>
+      <a href="Feng-Bing-Swim.vrm?raw=true">下载 VRM</a> · <a href="Feng-Bing-Swim.jpg">多角度</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="Bai-Ning-Swim.jpg"><img src="../../fronts/bai-ning-swim.jpg" alt="白凝 · 泳装 · 碧海晴空" width="240"></a><br>
+      <strong>白凝</strong> · 碧海晴空<br>
+      <a href="Bai-Ning-Swim.vrm?raw=true">下载 VRM</a> · <a href="Bai-Ning-Swim.jpg">多角度</a>
+    </td>
+  </tr>
+</table>
 
-按下巴到头顶的高度估算，三人均约为八头身，发饰和耳尖不计入头高。新版调整了肩线、腰胯、膝盖和手臂长度，保留独立手指、眨眼和说话口型。
+在 VA 的「设置 → 模型库 → 预览本机文件」中打开下载的 VRM。macOS 和 Windows 使用同一份文件。[文件大小与 SHA-256](../../../catalog.json)
 
-![宋玉珊瑚蜜桃、紫灵紫藤花雨、银月海盐蓝，VA 正面预览](Lineup.jpg)
+## 宋玉、紫灵与银月的动作对照
 
-| 角色 | 配色 | 下载 |
-| --- | --- | --- |
-| 宋玉 | 珊瑚蜜桃 | [Song-Yu-Swim.vrm](Song-Yu-Swim.vrm?raw=true) |
-| 紫灵 | 紫藤花雨 | [Ziling-Swim.vrm](Ziling-Swim.vrm?raw=true) |
-| 银月 | 海盐蓝 | [Yin-Yue-Swim.vrm](Yin-Yue-Swim.vrm?raw=true) |
+[三人正面](Lineup.jpg) · [左右 45° 和背面](Angles.jpg) · [挥手、抬腿和侧步](Motion.jpg)
 
-下载所选 VRM，在 VA 的「设置 → 模型库 → 预览本机文件」中打开并应用。macOS 和 Windows 使用同一个文件。
-
-[文件大小和 SHA-256](../../../catalog.json)
-
-## 多角度与动作预览
-
-| 左右 45° 和背面 | 挥手、抬腿和侧步 |
-| :---: | :---: |
-| [![宋玉、紫灵、银月的泳装多角度预览](Angles.jpg)](Angles.jpg) | [![宋玉、紫灵、银月的泳装动作预览](Motion.jpg)](Motion.jpg) |
+宋玉和紫灵使用 `4.4-2mv`，银月使用 `4.4-2mv-frost` 并保留银发、狐耳与狐尾。三人均约为八头身，发饰和耳尖不计入头高。
 
 ## 署名与来源
 
-- 角色造型来自《凡人修仙传》的[宋玉、紫灵与银月同人模型](../../models/ATTRIBUTION.md)。原作与角色设计归原权利人。
+- 九位角色的头部来自 VA 用混元制作的[《凡人修仙传》同人模型](../../models/ATTRIBUTION.md)，原作与角色设计归原权利人。
 - 身体、骨架与泳装基于 [DeepSeek 泳装混元 V3](../deepseek-hunyuan-v3/) 改编，调整了比例、蒙皮、肤色和服装配色。上善无形原设，ZipZipPipe 二次设计，ApprenTice 制作原模型。改编部分沿用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。[原包署名及许可](../../models/ai-girls/LICENSE.md)
-- 各角色的使用限制见 VRM 内嵌元数据。预览图由 VA 渲染。
+- 新增六款以宋玉版的混元身体与骨架为基础，适配各自的常服头部、表情、口型、肤色和配色。预览由 VA 渲染。使用范围以各 VRM 内嵌的条款为准。

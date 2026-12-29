@@ -1,28 +1,68 @@
-# 珍珠蕾丝内衣 · 宋玉、紫灵与银月
+# 凡人修仙传 · 珍珠蕾丝内衣
 
-丝袜与胸衣采用相同底色，保留袜口蕾丝、缎面鞋和面料光泽。文件名沿用旧版，配色见下图。同一角色与[泳装版](../swimwear/)共用身体比例和骨架。
+丝袜与胸衣使用相同底色，保留蕾丝纹样、珍珠高光与缎面鞋。点击角色图片查看多角度预览，或[按角色对比三套造型](../../../README.md#fanren)。
 
-[宋玉](../../models/song-yu/Preview.jpg)和[紫灵](../../models/zi-ling/Preview.jpg)更新至 `4.4-2mv`，[银月](../../models/yin-yue/Preview.jpg)使用 `4.4-2mv-frost`，保留银色长发、狐耳和狐尾。三人的泳装和珍珠蕾丝版都使用各自新版常服的头部、表情和口型，长发适配换装骨架，身材、服装和鞋子保持原样。
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="Ziling-Pearl-Amethyst.jpg"><img src="../../fronts/zi-ling-lace.jpg" alt="紫灵 · 珍珠蕾丝 · 莓果玫瑰" width="240"></a><br>
+      <strong>紫灵</strong> · 莓果玫瑰<br>
+      <a href="Ziling-Pearl-Amethyst.vrm?raw=true">下载 VRM</a> · <a href="Ziling-Pearl-Amethyst.jpg">多角度</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="Yin-Yue-Pearl-Moonstone.jpg"><img src="../../fronts/yin-yue-lace.jpg" alt="银月 · 珍珠蕾丝 · 月光蓝" width="240"></a><br>
+      <strong>银月</strong> · 月光蓝<br>
+      <a href="Yin-Yue-Pearl-Moonstone.vrm?raw=true">下载 VRM</a> · <a href="Yin-Yue-Pearl-Moonstone.jpg">多角度</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="Song-Yu-Pearl-Jade.jpg"><img src="../../fronts/song-yu-lace.jpg" alt="宋玉 · 珍珠蕾丝 · 青瓷绿" width="240"></a><br>
+      <strong>宋玉</strong> · 青瓷绿<br>
+      <a href="Song-Yu-Pearl-Jade.vrm?raw=true">下载 VRM</a> · <a href="Song-Yu-Pearl-Jade.jpg">多角度</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="Nangong-Wan-Pearl.jpg"><img src="../../fronts/nangong-wan-lace.jpg" alt="南宫婉 · 珍珠蕾丝 · 冰川蓝" width="240"></a><br>
+      <strong>南宫婉</strong> · 冰川蓝<br>
+      <a href="Nangong-Wan-Pearl.vrm?raw=true">下载 VRM</a> · <a href="Nangong-Wan-Pearl.jpg">多角度</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="Mu-Peiling-Pearl.jpg"><img src="../../fronts/mu-peiling-lace.jpg" alt="慕沛灵 · 珍珠蕾丝 · 胭脂红" width="240"></a><br>
+      <strong>慕沛灵</strong> · 胭脂红<br>
+      <a href="Mu-Peiling-Pearl.vrm?raw=true">下载 VRM</a> · <a href="Mu-Peiling-Pearl.jpg">多角度</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="Mei-Ning-Pearl.jpg"><img src="../../fronts/mei-ning-lace.jpg" alt="梅凝 · 珍珠蕾丝 · 竹青" width="240"></a><br>
+      <strong>梅凝</strong> · 竹青<br>
+      <a href="Mei-Ning-Pearl.vrm?raw=true">下载 VRM</a> · <a href="Mei-Ning-Pearl.jpg">多角度</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="Nangong-Que-Pearl.jpg"><img src="../../fronts/nangong-que-lace.jpg" alt="南宫阙 · 珍珠蕾丝 · 靛蓝" width="240"></a><br>
+      <strong>南宫阙</strong> · 靛蓝<br>
+      <a href="Nangong-Que-Pearl.vrm?raw=true">下载 VRM</a> · <a href="Nangong-Que-Pearl.jpg">多角度</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="Feng-Bing-Pearl.jpg"><img src="../../fronts/feng-bing-lace.jpg" alt="凤冰 · 珍珠蕾丝 · 孔雀蓝" width="240"></a><br>
+      <strong>凤冰</strong> · 孔雀蓝<br>
+      <a href="Feng-Bing-Pearl.vrm?raw=true">下载 VRM</a> · <a href="Feng-Bing-Pearl.jpg">多角度</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="Bai-Ning-Pearl.jpg"><img src="../../fronts/bai-ning-lace.jpg" alt="白凝 · 珍珠蕾丝 · 烟紫" width="240"></a><br>
+      <strong>白凝</strong> · 烟紫<br>
+      <a href="Bai-Ning-Pearl.vrm?raw=true">下载 VRM</a> · <a href="Bai-Ning-Pearl.jpg">多角度</a>
+    </td>
+  </tr>
+</table>
 
-按下巴到头顶的高度估算，三人均约为八头身，发饰和耳尖不计入头高。新版调整了肩线、腰胯、膝盖和手臂长度，保留独立手指、眨眼和说话口型。
+在 VA 的「设置 → 模型库 → 预览本机文件」中打开下载的 VRM。macOS 和 Windows 使用同一份文件。[文件大小与 SHA-256](../../../catalog.json)
 
-![宋玉青瓷绿、紫灵莓果玫瑰、银月月光蓝，VA 正面预览](Lineup.jpg)
+## 宋玉、紫灵与银月的动作对照
 
-| 角色 | 配色 | 下载 |
-| --- | --- | --- |
-| 宋玉 | 青瓷绿 | [Song-Yu-Pearl-Jade.vrm](Song-Yu-Pearl-Jade.vrm?raw=true) |
-| 紫灵 | 莓果玫瑰 | [Ziling-Pearl-Amethyst.vrm](Ziling-Pearl-Amethyst.vrm?raw=true) |
-| 银月 | 月光蓝 | [Yin-Yue-Pearl-Moonstone.vrm](Yin-Yue-Pearl-Moonstone.vrm?raw=true) |
+[三人正面](Lineup.jpg) · [左右 45° 和背面](Angles.jpg) · [挥手、抬腿和侧步](Motion.jpg)
 
-下载所选 VRM，在 VA 的「设置 → 模型库 → 预览本机文件」中打开并应用。macOS 和 Windows 使用同一个文件。
-
-[文件大小和 SHA-256](../../../catalog.json)
-
-## 多角度与动作预览
-
-| 左右 45° 和背面 | 挥手、抬腿和侧步 |
-| :---: | :---: |
-| [![宋玉、紫灵、银月的珍珠蕾丝多角度预览](Angles.jpg)](Angles.jpg) | [![宋玉、紫灵、银月的珍珠蕾丝动作预览](Motion.jpg)](Motion.jpg) |
+宋玉和紫灵使用 `4.4-2mv`，银月使用 `4.4-2mv-frost` 并保留银发、狐耳与狐尾。三人均约为八头身，发饰和耳尖不计入头高。
 
 ## 历史版本
 
@@ -64,6 +104,6 @@
 
 ## 署名与来源
 
-- 头部来自 VA 项目用混元制作的[紫灵](../../models/zi-ling/)、[银月](../../models/yin-yue/)和[宋玉](../../models/song-yu/)同人模型。角色原型来自[《凡人修仙传》](https://www.bilibili.com/bangumi/media/md28223043/)，原作和角色设计的权利归原权利人。[原模型及造型参考](../../models/ATTRIBUTION.md)
+- 九位角色的头部来自 VA 用混元制作的[《凡人修仙传》同人模型](../../models/ATTRIBUTION.md)，原作与角色设计归原权利人。
 - 身体、蕾丝服装和骨架由 VA 基于 [DeepSeek 珍珠白蕾丝混元 V3](../deepseek-hunyuan-v3/) 改编。上善无形原设，ZipZipPipe 二次设计，ApprenTice 制作原模型。该部分沿用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。[原包署名及许可](../../models/ai-girls/LICENSE.md)
-- 三份 VRM 保留头部模型的使用限制。内嵌元数据注明化身限作者使用、个人非营利、要求署名、允许修改、禁止再分发。预览图由 VA 渲染。
+- 新增六款以宋玉版的混元身体与骨架为基础，适配各自的常服头部、表情、口型、肤色和配色。预览由 VA 渲染。使用范围以各 VRM 内嵌的条款为准。

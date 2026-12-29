@@ -224,6 +224,54 @@
     "mouthSync": true
   },
   {
+    "id": "nangong-wan-swim",
+    "label": "南宫婉 · 泳装 · 晴雪蓝",
+    "file": "assets/optional-models/swimwear/Nangong-Wan-Swim.vrm",
+    "size": 37299296,
+    "sha256": "b413febcbe279c065eec28d7463243a05a86260f4d03a44311519086ff5751a4",
+    "mouthSync": true
+  },
+  {
+    "id": "mu-peiling-swim",
+    "label": "慕沛灵 · 泳装 · 石榴红",
+    "file": "assets/optional-models/swimwear/Mu-Peiling-Swim.vrm",
+    "size": 32859452,
+    "sha256": "e217369babf9d661d2dd8c018ad1f9153bc1170c4c716d1995d1cf31befa03a4",
+    "mouthSync": true
+  },
+  {
+    "id": "mei-ning-swim",
+    "label": "梅凝 · 泳装 · 青梅薄荷",
+    "file": "assets/optional-models/swimwear/Mei-Ning-Swim.vrm",
+    "size": 35487680,
+    "sha256": "9fb0ffb1d64fff98f5661a640ae38927b93d1634a82b4eab704b236c03dd94ad",
+    "mouthSync": true
+  },
+  {
+    "id": "nangong-que-swim",
+    "label": "南宫阙 · 泳装 · 星夜蓝紫",
+    "file": "assets/optional-models/swimwear/Nangong-Que-Swim.vrm",
+    "size": 34510212,
+    "sha256": "d9579c747452b2754cbf44ba79e9aed0ba61e2c6d449bf7ae90f53ab11d4c804",
+    "mouthSync": true
+  },
+  {
+    "id": "feng-bing-swim",
+    "label": "凤冰 · 泳装 · 落日金橙",
+    "file": "assets/optional-models/swimwear/Feng-Bing-Swim.vrm",
+    "size": 34218644,
+    "sha256": "cb226162286dee924362131218b2311c978b40c7dc17fee9108b64891374d061",
+    "mouthSync": true
+  },
+  {
+    "id": "bai-ning-swim",
+    "label": "白凝 · 泳装 · 碧海晴空",
+    "file": "assets/optional-models/swimwear/Bai-Ning-Swim.vrm",
+    "size": 34418492,
+    "sha256": "9942a6df0f34beed3b9d44b4f1710d20a8eaede7e2ff31cbe3937029b3d71f84",
+    "mouthSync": true
+  },
+  {
     "id": "zi-ling-lace",
     "label": "紫灵 · 珍珠蕾丝 · 莓果玫瑰",
     "file": "assets/optional-models/pearl-lace/Ziling-Pearl-Amethyst.vrm",
@@ -245,6 +293,54 @@
     "file": "assets/optional-models/pearl-lace/Song-Yu-Pearl-Jade.vrm",
     "size": 36751828,
     "sha256": "8dd8af39ed54a19a9913c9e673d105199747e2de38760f2d61225cfb47863ee3",
+    "mouthSync": true
+  },
+  {
+    "id": "nangong-wan-lace",
+    "label": "南宫婉 · 珍珠蕾丝 · 冰川蓝",
+    "file": "assets/optional-models/pearl-lace/Nangong-Wan-Pearl.vrm",
+    "size": 38007476,
+    "sha256": "d8176e2fa8cd276d8738266fc4e071bf94f82d3a3d9e0f542cc3e2f67c8f2105",
+    "mouthSync": true
+  },
+  {
+    "id": "mu-peiling-lace",
+    "label": "慕沛灵 · 珍珠蕾丝 · 胭脂红",
+    "file": "assets/optional-models/pearl-lace/Mu-Peiling-Pearl.vrm",
+    "size": 33543528,
+    "sha256": "123dfeedd325904c085eedd341700fb2452b74856905e17c023ab06679e5ae1c",
+    "mouthSync": true
+  },
+  {
+    "id": "mei-ning-lace",
+    "label": "梅凝 · 珍珠蕾丝 · 竹青",
+    "file": "assets/optional-models/pearl-lace/Mei-Ning-Pearl.vrm",
+    "size": 36188452,
+    "sha256": "a3933f5b225701ddfff2807cccaaee8e40152ceeb938406b1cd96e728d92a751",
+    "mouthSync": true
+  },
+  {
+    "id": "nangong-que-lace",
+    "label": "南宫阙 · 珍珠蕾丝 · 靛蓝",
+    "file": "assets/optional-models/pearl-lace/Nangong-Que-Pearl.vrm",
+    "size": 35184864,
+    "sha256": "774d839f9a7ed33104bb59752da82d563eecdc1207c7db7cfd967cd2f6dbbf5a",
+    "mouthSync": true
+  },
+  {
+    "id": "feng-bing-lace",
+    "label": "凤冰 · 珍珠蕾丝 · 孔雀蓝",
+    "file": "assets/optional-models/pearl-lace/Feng-Bing-Pearl.vrm",
+    "size": 34902204,
+    "sha256": "f005a78e8318c03f60a14579f16fa35d43a73fec6bfcfcb65a1833182e6936bd",
+    "mouthSync": true
+  },
+  {
+    "id": "bai-ning-lace",
+    "label": "白凝 · 珍珠蕾丝 · 烟紫",
+    "file": "assets/optional-models/pearl-lace/Bai-Ning-Pearl.vrm",
+    "size": 35139336,
+    "sha256": "87e3e4fa2a257ab1eb647e93d5ea329078c27d146cc1f6e73cb2be7998213360",
     "mouthSync": true
   },
   {

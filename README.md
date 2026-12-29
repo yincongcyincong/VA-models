@@ -125,97 +125,194 @@ Labrador and Doberman v1.1 use one mouth shape for both smiling and speaking. [P
 
 For local import, save all three files for one character in the same folder with their original names. Open the model in VA with **Preview Local File**. Xiaodie uses ZipVoice. Linglingyang defaults to CosyVoice2 and uses the same recording for ZipVoice. Linglingyang can play speech without mouth animation. See [credits and usage notes](assets/models/ATTRIBUTION.md#小蝶警员与羚羚羊).
 
+<a name="fanren"></a>
+
 ### A Record of a Mortal’s Journey to Immortality · 凡人修仙传
 
+每行展示同一角色的三套造型。点击图片查看大图，选择「多角度」查看侧面、背面和面部细节。紫灵的白衣版收在常服一栏。
+
 <table>
   <tr>
-    <td align="center" width="33%">
-      <a href="assets/fronts/zi-ling.jpg"><img src="assets/fronts/zi-ling.jpg" alt="紫灵 · 紫衣羽肩正面" width="280"></a><br>
-      <strong>紫灵</strong><br>
-      <a href="assets/models/zi-ling/Ziling.vrm?raw=true">Download VRM</a> · <a href="assets/models/zi-ling/Preview.jpg">More views</a>
+    <th>角色</th>
+    <th>常服</th>
+    <th>泳装</th>
+    <th>珍珠蕾丝内衣</th>
+  </tr>
+  <tr>
+    <th scope="row" width="10%">紫灵</th>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/zi-ling.jpg"><img src="assets/fronts/zi-ling.jpg" alt="紫灵 · 正面" width="242"></a><br>
+      紫衣<br>
+      <a href="assets/models/zi-ling/Ziling.vrm?raw=true">下载 VRM</a> · <a href="assets/models/zi-ling/Preview.jpg">多角度</a><br>白衣 · <a href="assets/fronts/zi-ling-white.jpg">正面</a> · <a href="assets/models/zi-ling-white/Preview.jpg">多角度</a> · <a href="assets/models/zi-ling-white/Ziling-White.vrm?raw=true">VRM</a>
     </td>
-    <td align="center" width="33%">
-      <a href="assets/fronts/yin-yue.jpg"><img src="assets/fronts/yin-yue.jpg" alt="银月 · 霜雪正面" width="280"></a><br>
-      <strong>银月 · 霜雪</strong><br>
-      <a href="assets/models/yin-yue/Yin-Yue.vrm?raw=true">Download VRM</a> · <a href="assets/models/yin-yue/Preview.jpg">More views</a>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/zi-ling-swim.jpg"><img src="assets/fronts/zi-ling-swim.jpg" alt="紫灵 · 泳装 · 紫藤花雨 · 正面" width="242"></a><br>
+      紫藤花雨<br>
+      <a href="assets/optional-models/swimwear/Ziling-Swim.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/swimwear/Ziling-Swim.jpg">多角度</a>
     </td>
-    <td align="center" width="33%">
-      <a href="assets/fronts/song-yu.jpg"><img src="assets/fronts/song-yu.jpg" alt="宋玉 · 青衣正面" width="280"></a><br>
-      <strong>宋玉</strong><br>
-      <a href="assets/models/song-yu/Song-Yu.vrm?raw=true">Download VRM</a> · <a href="assets/models/song-yu/Preview.jpg">More views</a>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/zi-ling-lace.jpg"><img src="assets/fronts/zi-ling-lace.jpg" alt="紫灵 · 珍珠蕾丝 · 莓果玫瑰 · 正面" width="242"></a><br>
+      莓果玫瑰<br>
+      <a href="assets/optional-models/pearl-lace/Ziling-Pearl-Amethyst.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/pearl-lace/Ziling-Pearl-Amethyst.jpg">多角度</a>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" width="10%">银月</th>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/yin-yue.jpg"><img src="assets/fronts/yin-yue.jpg" alt="银月 · 正面" width="242"></a><br>
+      霜雪<br>
+      <a href="assets/models/yin-yue/Yin-Yue.vrm?raw=true">下载 VRM</a> · <a href="assets/models/yin-yue/Preview.jpg">多角度</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/yin-yue-swim.jpg"><img src="assets/fronts/yin-yue-swim.jpg" alt="银月 · 泳装 · 海盐蓝 · 正面" width="242"></a><br>
+      海盐蓝<br>
+      <a href="assets/optional-models/swimwear/Yin-Yue-Swim.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/swimwear/Yin-Yue-Swim.jpg">多角度</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/yin-yue-lace.jpg"><img src="assets/fronts/yin-yue-lace.jpg" alt="银月 · 珍珠蕾丝 · 月光蓝 · 正面" width="242"></a><br>
+      月光蓝<br>
+      <a href="assets/optional-models/pearl-lace/Yin-Yue-Pearl-Moonstone.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/pearl-lace/Yin-Yue-Pearl-Moonstone.jpg">多角度</a>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" width="10%">宋玉</th>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/song-yu.jpg"><img src="assets/fronts/song-yu.jpg" alt="宋玉 · 正面" width="242"></a><br>
+      青衣<br>
+      <a href="assets/models/song-yu/Song-Yu.vrm?raw=true">下载 VRM</a> · <a href="assets/models/song-yu/Preview.jpg">多角度</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/song-yu-swim.jpg"><img src="assets/fronts/song-yu-swim.jpg" alt="宋玉 · 泳装 · 珊瑚蜜桃 · 正面" width="242"></a><br>
+      珊瑚蜜桃<br>
+      <a href="assets/optional-models/swimwear/Song-Yu-Swim.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/swimwear/Song-Yu-Swim.jpg">多角度</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/song-yu-lace.jpg"><img src="assets/fronts/song-yu-lace.jpg" alt="宋玉 · 珍珠蕾丝 · 青瓷绿 · 正面" width="242"></a><br>
+      青瓷绿<br>
+      <a href="assets/optional-models/pearl-lace/Song-Yu-Pearl-Jade.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/pearl-lace/Song-Yu-Pearl-Jade.jpg">多角度</a>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" width="10%">南宫婉</th>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/nangong-wan.jpg"><img src="assets/fronts/nangong-wan.jpg" alt="南宫婉 · 正面" width="242"></a><br>
+      蓝白长裙<br>
+      <a href="assets/models/nangong-wan/Nangong-Wan.vrm?raw=true">下载 VRM</a> · <a href="assets/models/nangong-wan/Preview.jpg">多角度</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/nangong-wan-swim.jpg"><img src="assets/fronts/nangong-wan-swim.jpg" alt="南宫婉 · 泳装 · 晴雪蓝 · 正面" width="242"></a><br>
+      晴雪蓝<br>
+      <a href="assets/optional-models/swimwear/Nangong-Wan-Swim.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/swimwear/Nangong-Wan-Swim.jpg">多角度</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/nangong-wan-lace.jpg"><img src="assets/fronts/nangong-wan-lace.jpg" alt="南宫婉 · 珍珠蕾丝 · 冰川蓝 · 正面" width="242"></a><br>
+      冰川蓝<br>
+      <a href="assets/optional-models/pearl-lace/Nangong-Wan-Pearl.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/pearl-lace/Nangong-Wan-Pearl.jpg">多角度</a>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" width="10%">慕沛灵</th>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/mu-peiling.jpg"><img src="assets/fronts/mu-peiling.jpg" alt="慕沛灵 · 正面" width="242"></a><br>
+      绯红长裙<br>
+      <a href="assets/models/mu-peiling/Mu-Peiling.vrm?raw=true">下载 VRM</a> · <a href="assets/models/mu-peiling/Preview.jpg">多角度</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/mu-peiling-swim.jpg"><img src="assets/fronts/mu-peiling-swim.jpg" alt="慕沛灵 · 泳装 · 石榴红 · 正面" width="242"></a><br>
+      石榴红<br>
+      <a href="assets/optional-models/swimwear/Mu-Peiling-Swim.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/swimwear/Mu-Peiling-Swim.jpg">多角度</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/mu-peiling-lace.jpg"><img src="assets/fronts/mu-peiling-lace.jpg" alt="慕沛灵 · 珍珠蕾丝 · 胭脂红 · 正面" width="242"></a><br>
+      胭脂红<br>
+      <a href="assets/optional-models/pearl-lace/Mu-Peiling-Pearl.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/pearl-lace/Mu-Peiling-Pearl.jpg">多角度</a>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" width="10%">梅凝</th>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/mei-ning.jpg"><img src="assets/fronts/mei-ning.jpg" alt="梅凝 · 正面" width="242"></a><br>
+      浅绿交领<br>
+      <a href="assets/models/mei-ning/Mei-Ning.vrm?raw=true">下载 VRM</a> · <a href="assets/models/mei-ning/Preview.jpg">多角度</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/mei-ning-swim.jpg"><img src="assets/fronts/mei-ning-swim.jpg" alt="梅凝 · 泳装 · 青梅薄荷 · 正面" width="242"></a><br>
+      青梅薄荷<br>
+      <a href="assets/optional-models/swimwear/Mei-Ning-Swim.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/swimwear/Mei-Ning-Swim.jpg">多角度</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/mei-ning-lace.jpg"><img src="assets/fronts/mei-ning-lace.jpg" alt="梅凝 · 珍珠蕾丝 · 竹青 · 正面" width="242"></a><br>
+      竹青<br>
+      <a href="assets/optional-models/pearl-lace/Mei-Ning-Pearl.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/pearl-lace/Mei-Ning-Pearl.jpg">多角度</a>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" width="10%">南宫阙</th>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/nangong-que.jpg"><img src="assets/fronts/nangong-que.jpg" alt="南宫阙 · 正面" width="242"></a><br>
+      玄青外袍<br>
+      <a href="assets/models/nangong-que/Nangong-Que.vrm?raw=true">下载 VRM</a> · <a href="assets/models/nangong-que/Preview.jpg">多角度</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/nangong-que-swim.jpg"><img src="assets/fronts/nangong-que-swim.jpg" alt="南宫阙 · 泳装 · 星夜蓝紫 · 正面" width="242"></a><br>
+      星夜蓝紫<br>
+      <a href="assets/optional-models/swimwear/Nangong-Que-Swim.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/swimwear/Nangong-Que-Swim.jpg">多角度</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/nangong-que-lace.jpg"><img src="assets/fronts/nangong-que-lace.jpg" alt="南宫阙 · 珍珠蕾丝 · 靛蓝 · 正面" width="242"></a><br>
+      靛蓝<br>
+      <a href="assets/optional-models/pearl-lace/Nangong-Que-Pearl.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/pearl-lace/Nangong-Que-Pearl.jpg">多角度</a>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" width="10%">凤冰</th>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/feng-bing.jpg"><img src="assets/fronts/feng-bing.jpg" alt="凤冰 · 正面" width="242"></a><br>
+      蓝金长裙<br>
+      <a href="assets/models/feng-bing/Feng-Bing.vrm?raw=true">下载 VRM</a> · <a href="assets/models/feng-bing/Preview.jpg">多角度</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/feng-bing-swim.jpg"><img src="assets/fronts/feng-bing-swim.jpg" alt="凤冰 · 泳装 · 落日金橙 · 正面" width="242"></a><br>
+      落日金橙<br>
+      <a href="assets/optional-models/swimwear/Feng-Bing-Swim.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/swimwear/Feng-Bing-Swim.jpg">多角度</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/feng-bing-lace.jpg"><img src="assets/fronts/feng-bing-lace.jpg" alt="凤冰 · 珍珠蕾丝 · 孔雀蓝 · 正面" width="242"></a><br>
+      孔雀蓝<br>
+      <a href="assets/optional-models/pearl-lace/Feng-Bing-Pearl.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/pearl-lace/Feng-Bing-Pearl.jpg">多角度</a>
+    </td>
+  </tr>
+  <tr>
+    <th scope="row" width="10%">白凝</th>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/bai-ning.jpg"><img src="assets/fronts/bai-ning.jpg" alt="白凝 · 正面" width="242"></a><br>
+      水蓝披帛<br>
+      <a href="assets/models/bai-ning/Bai-Ning.vrm?raw=true">下载 VRM</a> · <a href="assets/models/bai-ning/Preview.jpg">多角度</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/bai-ning-swim.jpg"><img src="assets/fronts/bai-ning-swim.jpg" alt="白凝 · 泳装 · 碧海晴空 · 正面" width="242"></a><br>
+      碧海晴空<br>
+      <a href="assets/optional-models/swimwear/Bai-Ning-Swim.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/swimwear/Bai-Ning-Swim.jpg">多角度</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/bai-ning-lace.jpg"><img src="assets/fronts/bai-ning-lace.jpg" alt="白凝 · 珍珠蕾丝 · 烟紫 · 正面" width="242"></a><br>
+      烟紫<br>
+      <a href="assets/optional-models/pearl-lace/Bai-Ning-Pearl.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/pearl-lace/Bai-Ning-Pearl.jpg">多角度</a>
     </td>
   </tr>
 </table>
 
-青衣宋玉、紫衣紫灵与银月的常服使用混元四视图重建。泳装和珍珠蕾丝版沿用各自的新版头部、发饰、表情和口型。
+[泳装与凉鞋](assets/optional-models/swimwear/) · [珍珠蕾丝与同色丝袜](assets/optional-models/pearl-lace/) · [白衣紫灵制作记录](docs/hunyuan3d-ziling-white.md) · [角色来源与署名](assets/models/ATTRIBUTION.md)
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <a href="assets/fronts/nangong-wan.jpg"><img src="assets/fronts/nangong-wan.jpg" alt="南宫婉 · 正面" width="280"></a><br>
-      <strong>南宫婉</strong><br>
-      <a href="assets/models/nangong-wan/Nangong-Wan.vrm?raw=true">Download VRM</a> · <a href="assets/models/nangong-wan/Preview.jpg">More views</a>
-    </td>
-    <td align="center" width="50%">
-      <a href="assets/fronts/mu-peiling.jpg"><img src="assets/fronts/mu-peiling.jpg" alt="慕沛灵 · 正面" width="280"></a><br>
-      <strong>慕沛灵</strong><br>
-      <a href="assets/models/mu-peiling/Mu-Peiling.vrm?raw=true">Download VRM</a> · <a href="assets/models/mu-peiling/Preview.jpg">More views</a>
-    </td>
-  </tr>
-</table>
+<details>
+<summary>造型与动作说明</summary>
 
-南宫婉和慕沛灵的手指自然微曲，袖口随手腕转动。宋玉和紫衣紫灵的手掌与手指比例按设定图调整，宋玉的前臂从侧面看更接近自然下垂。
+- 九位角色的泳装与珍珠蕾丝内衣共用各自的头部、身体比例和骨架，支持眨眼、说话口型与带脚步的舞蹈。
+- 青衣宋玉、紫衣紫灵与银月的常服使用混元四视图重建。宋玉和紫灵的掌指比例按设定图调整，宋玉的前臂从侧面看更接近自然下垂。
+- 南宫婉和慕沛灵的手指自然微曲，常服袖口随手腕转动。白衣紫灵使用 `4.0.5-2mv.912257`，下巴更圆润，颈部与腰臀的侧面轮廓更纤细。
+- 凤冰的上颈收窄，白凝保留了修正后的鼻梁和耳前肤色。梅凝和南宫婉的长发适配了换装骨架。
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <a href="assets/fronts/mei-ning.jpg"><img src="assets/fronts/mei-ning.jpg" alt="梅凝 · 正面" width="280"></a><br>
-      <strong>梅凝</strong><br>
-      <a href="assets/models/mei-ning/Mei-Ning.vrm?raw=true">Download VRM</a> · <a href="assets/models/mei-ning/Preview.jpg">More views</a>
-    </td>
-    <td align="center" width="50%">
-      <a href="assets/fronts/nangong-que.jpg"><img src="assets/fronts/nangong-que.jpg" alt="南宫阙 · 正面" width="280"></a><br>
-      <strong>南宫阙</strong><br>
-      <a href="assets/models/nangong-que/Nangong-Que.vrm?raw=true">Download VRM</a> · <a href="assets/models/nangong-que/Preview.jpg">More views</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="assets/fronts/feng-bing.jpg"><img src="assets/fronts/feng-bing.jpg" alt="凤冰 · 正面" width="280"></a><br>
-      <strong>凤冰</strong><br>
-      <a href="assets/models/feng-bing/Feng-Bing.vrm?raw=true">Download VRM</a> · <a href="assets/models/feng-bing/Preview.jpg">More views</a>
-    </td>
-    <td align="center" width="50%">
-      <a href="assets/fronts/bai-ning.jpg"><img src="assets/fronts/bai-ning.jpg" alt="白凝 · 正面" width="280"></a><br>
-      <strong>白凝</strong><br>
-      <a href="assets/models/bai-ning/Bai-Ning.vrm?raw=true">Download VRM</a> · <a href="assets/models/bai-ning/Preview.jpg">More views</a>
-    </td>
-  </tr>
-</table>
-
-#### White robes · 白衣紫灵
-
-`4.0.5-2mv.912257` · 下巴更圆润，颈部和腰臀的侧面轮廓更纤细。
-
-[<img src="assets/fronts/zi-ling-white.jpg" alt="白衣紫灵 · 正面" width="280">](assets/fronts/zi-ling-white.jpg)
-
-[Download VRM](assets/models/zi-ling-white/Ziling-White.vrm?raw=true) · [Head views](assets/models/zi-ling-white/Preview.jpg) · [混元整头重建记录](docs/hunyuan3d-ziling-white.md)
-
-#### Swimwear · 泳装
-
-[![宋玉珊瑚蜜桃、紫灵紫藤花雨、银月海盐蓝，泳装新版全身正面预览](assets/optional-models/swimwear/Lineup.jpg)](assets/optional-models/swimwear/)
-
-Download VRM · [宋玉 · 珊瑚蜜桃](assets/optional-models/swimwear/Song-Yu-Swim.vrm?raw=true) · [紫灵 · 紫藤花雨](assets/optional-models/swimwear/Ziling-Swim.vrm?raw=true) · [银月 · 海盐蓝](assets/optional-models/swimwear/Yin-Yue-Swim.vrm?raw=true)
-
-[Side and back views](assets/optional-models/swimwear/Angles.jpg) · [Motion previews](assets/optional-models/swimwear/Motion.jpg) · [Credits](assets/optional-models/swimwear/README.md)
-
-#### Pearl lace · 珍珠蕾丝内衣
-
-[![宋玉青瓷绿、紫灵莓果玫瑰、银月月光蓝，珍珠蕾丝新版全身正面预览](assets/optional-models/pearl-lace/Lineup.jpg)](assets/optional-models/pearl-lace/)
-
-Download VRM · [宋玉 · 青瓷绿](assets/optional-models/pearl-lace/Song-Yu-Pearl-Jade.vrm?raw=true) · [紫灵 · 莓果玫瑰](assets/optional-models/pearl-lace/Ziling-Pearl-Amethyst.vrm?raw=true) · [银月 · 月光蓝](assets/optional-models/pearl-lace/Yin-Yue-Pearl-Moonstone.vrm?raw=true)
-
-[Side and back views](assets/optional-models/pearl-lace/Angles.jpg) · [Motion previews](assets/optional-models/pearl-lace/Motion.jpg) · [Credits](assets/optional-models/pearl-lace/README.md)
+</details>
 
 ## Voice reference audio
 
