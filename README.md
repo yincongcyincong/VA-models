@@ -137,7 +137,7 @@
 
 #### 超级飞侠角色原声参考
 
-乐迪、小爱、多多、小青和金小子的录音经 HDemucs 分离人声后按台词裁剪，时长为 2.22 至 5.15 秒。六位角色的录音均做了降噪和片段修整。五位角色默认使用 ZipVoice，切换到 CosyVoice2 时可使用同一份录音。包警长单独提供 ZipVoice 配置。
+乐迪、小爱、多多、小青和金小子的录音经 HDemucs 分离人声后按台词裁剪，时长为 2.22 至 5.15 秒。六位角色的录音均做了降噪和片段修整。包括包警长在内，六位角色默认使用 ZipVoice，切换到 CosyVoice2 时共用各自的录音和台词。
 
 | 角色 | 参考录音 | 台词 | 原视频片段 |
 | --- | --- | --- | --- |
@@ -222,13 +222,13 @@
       <a href="assets/fronts/labrador.jpg"><img src="assets/fronts/labrador.jpg" alt="啦咘啦哆警长 · 正面" width="246"></a><br>
       <strong>啦咘啦哆警长</strong><br>
       <a href="assets/models/sheriff-team/Labrador.vrm?raw=true">下载 VRM</a><br>
-      <a href="assets/models/sheriff-team/Labrador-Reference.wav?raw=true">Zip参考录音</a> · <a href="assets/models/sheriff-team/Labrador.voice.json?raw=true">音色配置</a>
+      <a href="assets/models/sheriff-team/Labrador-Reference.wav?raw=true">参考录音</a> · <a href="assets/models/sheriff-team/Labrador.voice.json?raw=true">音色配置</a>
     </td>
     <td align="center" valign="top" width="50%">
       <a href="assets/fronts/doberman.jpg"><img src="assets/fronts/doberman.jpg" alt="杜兵警员 · 正面" width="246"></a><br>
       <strong>杜兵警员</strong><br>
       <a href="assets/models/sheriff-team/Doberman.vrm?raw=true">下载 VRM</a><br>
-      <a href="assets/models/sheriff-team/Doberman-Official-Reference.wav?raw=true">CosyVoice2 录音</a> · <a href="assets/models/sheriff-team/Doberman-Reference.wav?raw=true">Zip参考录音</a> · <a href="assets/models/sheriff-team/Doberman.voice.json?raw=true">音色配置</a>
+      <a href="assets/models/sheriff-team/Doberman-Official-Reference.wav?raw=true">CosyVoice2 录音</a> · <a href="assets/models/sheriff-team/Doberman-Reference.wav?raw=true">ZipVoice 录音</a> · <a href="assets/models/sheriff-team/Doberman.voice.json?raw=true">音色配置</a>
     </td>
   </tr>
   <tr>
@@ -247,7 +247,7 @@
   </tr>
 </table>
 
-杜兵警员默认使用 CosyVoice2，切换到 ZipVoice 时使用另一份录音。请同时下载两份 WAV。羚羚羊默认使用 CosyVoice2，切换到 ZipVoice 时共用同一份录音。小蝶警员支持口型同步。
+啦咘啦哆警长和小蝶警员默认使用 ZipVoice，羚羚羊默认使用 CosyVoice2。三位角色切换引擎时共用各自的录音。杜兵警员默认使用 CosyVoice2 原声，切换到 ZipVoice 时使用另一份录音，请同时下载两份 WAV。小蝶警员支持口型同步。
 
 啦咘啦哆警长和杜兵警员的 1.1 版模型用同一张嘴部网格控制微笑和说话时的开合。[查看说话时的三种口型](assets/models/sheriff-team/Speech.jpg)。
 
@@ -468,9 +468,11 @@
 
 ## 音色使用说明
 
+所有附带音色配置的角色都支持 **ZipVoice** 和 **CosyVoice2**。在 VA 的「设置 → 语音 → 朗读音色」中选择「当前角色」，选择已安装或已配置的引擎，点击「试听当前音色」，确认后保存。切换引擎无需修改 JSON。
+
 本地导入时，将模型、同名的 `.voice.json` 配置和配置中列出的全部 WAV 文件放在同一目录，保留原文件名。VA 会检查配置中的每一份录音。参考录音均为 24 kHz、单声道、16 位 PCM 格式。
 
-- 使用 **AI 娘** 时，可在 VA 的语音设置中手动选择[共用录音](assets/audio/AI-Girls-Reference.wav?raw=true)。录音来自 Cici Fyre 以 CC0 发布的[明亮女声素材包](https://cicifyre.itch.io/free-voice-clips-pack-bright-female)。参考文本请填写原句「Good morning. How are you? I’m good, thank you.」
+- 使用 **AI 娘** 时，可在 ZipVoice 或 CosyVoice2 的设置中手动选择[共用录音](assets/audio/AI-Girls-Reference.wav?raw=true)。录音来自 Cici Fyre 以 CC0 发布的[明亮女声素材包](https://cicifyre.itch.io/free-voice-clips-pack-bright-female)。参考文本请填写原句「Good morning. How are you? I’m good, thank you.」
 - **超级飞侠** 的[包警长录音](assets/models/paul/Paul-Reference.wav?raw=true)取自[白文显配音特辑](https://www.bilibili.com/video/BV1pTHLzJEbZ/)约 0:47 处。本地导入时，[包警长音色配置](assets/models/paul/Paul.voice.json?raw=true)和录音应与 `Paul.vrm` 放在同一目录。另见[六位角色的原声参考](#超级飞侠角色原声参考)和[录音处理与质检记录](docs/super-wings-voice-references.md)。
 - 在 **安全警长啦咘啦哆** 中，[啦咘啦哆警长和杜兵警员](assets/models/sheriff-team/)的 ZipVoice 录音由 Kokoro 合成。杜兵警员的 CosyVoice2 录音取自 6.0 秒的动画原声。
 - **凡人修仙传** 的台词、录音和来源见[九位角色的原声参考](#角色原声参考)。

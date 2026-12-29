@@ -19,7 +19,7 @@
 
 两款模型用本机 Hunyuan3D-2mv 重建。啦咘啦哆警长的手掌网格、尾巴蒙皮、鼻梁和闭眼贴图，以及杜兵警员的鼻部、制服、袖口和肩部修正，都保存在 VRM 内。macOS 和 Windows 共用同一份 VRM。
 
-杜兵默认使用 CosyVoice2，参考音频为 6.0 秒的角色原声。啦咘啦哆默认使用 ZipVoice。两人的 ZipVoice 录音均由 Kokoro 合成，采用原创台词。啦咘啦哆使用 `zm_yunyang`，杜兵使用 `zm_yunxi`。[Kokoro 模型与音色许可](https://huggingface.co/mlx-community/Kokoro-82M-8bit/tree/7e173a214392b1e0cb397e71c9745cbd14c06063)
+杜兵默认使用 CosyVoice2，参考音频为 6.0 秒的角色原声。啦咘啦哆默认使用 ZipVoice，切换到 CosyVoice2 时使用同一份录音和台词。两人的 ZipVoice 录音均由 Kokoro 合成，采用原创台词。啦咘啦哆使用 `zm_yunyang`，杜兵使用 `zm_yunxi`。[Kokoro 模型与音色许可](https://huggingface.co/mlx-community/Kokoro-82M-8bit/tree/7e173a214392b1e0cb397e71c9745cbd14c06063)
 
 模型是基于宝宝巴士动画《安全警长啦咘啦哆》的同人创作。角色设计与标识归原权利人，模型的使用和署名条件见 VRM 元数据及本仓库署名说明。[宝宝巴士角色页](https://www.babybus.com/global/zh-hant/character) · [模型署名](../ATTRIBUTION.md)
 
