@@ -64,7 +64,7 @@
 
 | 角色 | 参考录音（4.8–9.0 秒） | 原视频与位置 | 台词 |
 | --- | --- | --- | --- |
-| 紫灵 | [Ziling-Reference.wav](zi-ling/Ziling-Reference.wav) · [Ziling.voice.json](zi-ling/Ziling.voice.json) | [BV1VBWC6zExE](https://www.bilibili.com/video/BV1VBWC6zExE) 约 1:57–2:03 | 说到底，你我皆一心向道之人，认定了所行之路，勉力而为就好。 |
+| 紫灵 | [Ziling-Reference.wav](zi-ling/Ziling-Reference.wav) · [Ziling.voice.json](zi-ling/Ziling.voice.json) | [BV1VBWC6zExE](https://www.bilibili.com/video/BV1VBWC6zExE) 约 2:03–2:09 | 还要多谢韩兄助我稳固道心，紫灵自有分寸，请韩兄放心吧。 |
 | 银月 | [Yin-Yue-Reference.wav](yin-yue/Yin-Yue-Reference.wav) · [Yin-Yue.voice.json](yin-yue/Yin-Yue.voice.json) | [BV1JYJp6mEkk](https://www.bilibili.com/video/BV1JYJp6mEkk) 约 0:46–0:52 | 这掩月宗欺人太甚！主人，我们去砸场子救人吧！ |
 | 宋玉 | [Song-Yu-Reference.wav](song-yu/Song-Yu-Reference.wav) · [Song-Yu.voice.json](song-yu/Song-Yu.voice.json) | [BV1Jk756QEHj](https://www.bilibili.com/video/BV1Jk756QEHj) 约 1:31–1:36 | 有任何修行上的不解之处，都可以来问我。 |
 | 南宫婉 | [Nangong-Wan-Reference.wav](nangong-wan/Nangong-Wan-Reference.wav) · [Nangong-Wan.voice.json](nangong-wan/Nangong-Wan.voice.json) | [BV1qrHN6KEQD](https://www.bilibili.com/video/BV1qrHN6KEQD) 约 0:42–0:50 | 其实，当时你去掩月宗找我，我心中有欢喜，也有陌生和忐忑。 |

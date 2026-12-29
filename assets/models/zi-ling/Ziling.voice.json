@@ -2,10 +2,10 @@
   "provider": "zipvoice",
   "zipvoice": {
     "referenceAudio": "Ziling-Reference.wav",
-    "referenceText": "说到底，你我皆一心向道之人，认定了所行之路，勉力而为就好。"
+    "referenceText": "还要多谢韩兄助我稳固道心，紫灵自有分寸，请韩兄放心吧。"
   },
   "cosyvoice2": {
     "referenceAudio": "Ziling-Reference.wav",
-    "referenceText": "说到底，你我皆一心向道之人，认定了所行之路，勉力而为就好。"
+    "referenceText": "还要多谢韩兄助我稳固道心，紫灵自有分寸，请韩兄放心吧。"
   }
 }
