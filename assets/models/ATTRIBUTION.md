@@ -30,6 +30,15 @@
 - 南宫婉 · [VRM](nangong-wan/Nangong-Wan.vrm) · [预览](nangong-wan/Preview.jpg)
 - 慕沛灵 · [VRM](mu-peiling/Mu-Peiling.vrm) · [预览](mu-peiling/Preview.jpg)
 
+## 梅凝、南宫阙、凤冰与白凝
+
+这四款同人模型依据提供的角色设定图制作，角色原型来自[《凡人修仙传》动画](https://www.bilibili.com/bangumi/media/md28223043/)，原作及角色设计权利归原权利人。头部和身体分别用本机 Hunyuan3D-2mv 重建，双手采用混元生成的分指网格。预览图由 VA 直接渲染。使用范围以各模型内嵌的 VRM 条款为准。
+
+- 梅凝 · [VRM](mei-ning/Mei-Ning.vrm) · [预览](mei-ning/Preview.jpg)
+- 南宫阙 · [VRM](nangong-que/Nangong-Que.vrm) · [预览](nangong-que/Preview.jpg)
+- 凤冰 · [VRM](feng-bing/Feng-Bing.vrm) · [预览](feng-bing/Preview.jpg)
+- 白凝 · [VRM](bai-ning/Bai-Ning.vrm) · [预览](bai-ning/Preview.jpg)
+
 ## 白衣紫灵
 
 角色原型来自[《凡人修仙传》动画](https://www.bilibili.com/bangumi/media/md28223043/)，原作权利归原权利人。VA 使用本机 Hunyuan3D-2mv 重建头部，保留白衣版身体和骨骼。使用范围以 VRM 内嵌条款为准，限作者使用，个人非营利，须署名，禁止再分发。[模型](zi-ling-white/Ziling-White.vrm) · [头部预览](zi-ling-white/Preview.jpg)

@@ -168,6 +168,38 @@
     "mouthSync": true
   },
   {
+    "id": "mei-ning",
+    "label": "梅凝",
+    "file": "assets/models/mei-ning/Mei-Ning.vrm",
+    "size": 33317252,
+    "sha256": "d694a7257e8aaf2ef481288b5b9022049287d39988e8489ae72224d90016de45",
+    "mouthSync": true
+  },
+  {
+    "id": "nangong-que",
+    "label": "南宫阙",
+    "file": "assets/models/nangong-que/Nangong-Que.vrm",
+    "size": 34932800,
+    "sha256": "141d0db47a8da4b014259ced7ad977b1f5803f964ae1775534ca267ee4afcdb0",
+    "mouthSync": true
+  },
+  {
+    "id": "feng-bing",
+    "label": "凤冰",
+    "file": "assets/models/feng-bing/Feng-Bing.vrm",
+    "size": 34945928,
+    "sha256": "8063404049b63dd5325cadeab13d569957535dcadf0c1c3b3f5882170f50ba4c",
+    "mouthSync": true
+  },
+  {
+    "id": "bai-ning",
+    "label": "白凝",
+    "file": "assets/models/bai-ning/Bai-Ning.vrm",
+    "size": 35836448,
+    "sha256": "188d1ebe06a2bc8967de8f3fe1a4f14a89f82d85bdb48fd75b62c06ea00403c4",
+    "mouthSync": true
+  },
+  {
     "id": "song-yu-swim",
     "label": "宋玉 · 泳装 · 珊瑚蜜桃",
     "file": "assets/optional-models/swimwear/Song-Yu-Swim.vrm",

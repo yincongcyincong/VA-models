@@ -166,6 +166,33 @@ For local import, save all three files for one character in the same folder with
 
 南宫婉和慕沛灵的手指自然微曲，袖口随手腕转动。宋玉和紫衣紫灵的手掌与手指比例按设定图调整，宋玉的前臂从侧面看更接近自然下垂。
 
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="assets/fronts/mei-ning.jpg"><img src="assets/fronts/mei-ning.jpg" alt="梅凝 · 正面" width="280"></a><br>
+      <strong>梅凝</strong><br>
+      <a href="assets/models/mei-ning/Mei-Ning.vrm?raw=true">Download VRM</a> · <a href="assets/models/mei-ning/Preview.jpg">More views</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="assets/fronts/nangong-que.jpg"><img src="assets/fronts/nangong-que.jpg" alt="南宫阙 · 正面" width="280"></a><br>
+      <strong>南宫阙</strong><br>
+      <a href="assets/models/nangong-que/Nangong-Que.vrm?raw=true">Download VRM</a> · <a href="assets/models/nangong-que/Preview.jpg">More views</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="assets/fronts/feng-bing.jpg"><img src="assets/fronts/feng-bing.jpg" alt="凤冰 · 正面" width="280"></a><br>
+      <strong>凤冰</strong><br>
+      <a href="assets/models/feng-bing/Feng-Bing.vrm?raw=true">Download VRM</a> · <a href="assets/models/feng-bing/Preview.jpg">More views</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="assets/fronts/bai-ning.jpg"><img src="assets/fronts/bai-ning.jpg" alt="白凝 · 正面" width="280"></a><br>
+      <strong>白凝</strong><br>
+      <a href="assets/models/bai-ning/Bai-Ning.vrm?raw=true">Download VRM</a> · <a href="assets/models/bai-ning/Preview.jpg">More views</a>
+    </td>
+  </tr>
+</table>
+
 #### White robes · 白衣紫灵
 
 `4.0.5-2mv.912257` · 下巴更圆润，颈部和腰臀的侧面轮廓更纤细。
@@ -199,6 +226,6 @@ Download VRM · [宋玉 · 青瓷绿](assets/optional-models/pearl-lace/Song-Yu-
 
 ## Credits and licenses
 
-The AI Girls and DeepSeek V3 models use CC BY-NC-SA 4.0. Paul is a fan model based on the Super Wings character. Labrador, Doberman, Xiaodie and Linglingyang are fan models based on BabyBus characters. Zi Ling, Yin Yue, Song Yu, Nangong Wan, and Mu Peiling are fan models based on characters from *A Record of a Mortal’s Journey to Immortality*. See the [model credits and source links](assets/models/ATTRIBUTION.md), [AI Girls license](assets/models/ai-girls/LICENSE.md), and [DeepSeek V3 notes](assets/optional-models/README.md) for details.
+The AI Girls and DeepSeek V3 models use CC BY-NC-SA 4.0. Paul is a fan model based on the Super Wings character. Labrador, Doberman, Xiaodie and Linglingyang are fan models based on BabyBus characters. Zi Ling, Yin Yue, Song Yu, Nangong Wan, Mu Peiling, Mei Ning, Nangong Que, Feng Bing, and Bai Ning are fan models based on characters from *A Record of a Mortal’s Journey to Immortality*. See the [model credits and source links](assets/models/ATTRIBUTION.md), [AI Girls license](assets/models/ai-girls/LICENSE.md), and [DeepSeek V3 notes](assets/optional-models/README.md) for details.
 
 The [catalog](catalog.json) includes file sizes and SHA-256 digests for the downloadable models.
