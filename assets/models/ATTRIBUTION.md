@@ -20,19 +20,19 @@
 
 ### 超级飞侠角色的原声参考
 
-乐迪、小爱、多多、小青和金小子各附一段供 VA 音色合成使用的参考录音，取自《超级飞侠》动画或官方声优短片的公开剪辑；配音表演及录音的权利归原权利人，仅供个人非商用参考。包警长沿用原有的 [Paul-Reference.wav](paul/Paul-Reference.wav) 和 [Paul.voice.json](paul/Paul.voice.json)。
+乐迪、小爱、多多、小青和金小子各附一段供 VA 音色合成使用的参考录音，取自《超级飞侠》动画或官方声优短片的公开剪辑；配音表演及录音的权利归原权利人，仅供个人非商用参考。包警长使用 [Paul-Reference.wav](paul/Paul-Reference.wav) 和 [Paul.voice.json](paul/Paul.voice.json)。
 
-每段先用 HDemucs（htdemucs）对原混音做两轨分离并取人声轨，再按台词起止裁剪，加 12 ms 淡入淡出、去除直流分量并把 RMS 归一到约 −18 dBFS（峰值上限 0.92），保存为 24 kHz 单声道 16-bit PCM WAV。小爱和小青另做频谱处理，分别减弱重叠人声和持续底噪，保留原台词和时长。处理与质检记录见 [docs/super-wings-voice-references.md](../../docs/super-wings-voice-references.md)。
+每段先用 HDemucs（htdemucs）对原混音做两轨分离并取人声轨，再按台词起止裁剪，加 12 ms 淡入淡出、去除直流分量并把 RMS 归一到约 −18 dBFS（峰值上限 0.92），保存为 24 kHz 单声道 16-bit PCM WAV。小爱和小青另做频谱处理，分别减弱重叠人声和持续底噪，保留原台词，小青在句尾增加了短暂留白。处理与质检记录见 [docs/super-wings-voice-references.md](../../docs/super-wings-voice-references.md)。
 
-| 角色 | 参考录音（2.15–5.15 秒） | 原视频与位置 | 台词 |
+| 角色 | 参考录音（2.22–5.15 秒） | 原视频与位置 | 台词 |
 | --- | --- | --- | --- |
 | 乐迪 | [Jett-Reference.wav](super-wings/Jett-Reference.wav) · [Jett.voice.json](super-wings/Jett.voice.json) | [BV1u3EtzsE9e](https://www.bilibili.com/video/BV1u3EtzsE9e) 约 0:04–0:07 | 我是乐迪，每时每刻，准时送达！ |
 | 小爱 | [Dizzy-Reference.wav](super-wings/Dizzy-Reference.wav) · [Dizzy.voice.json](super-wings/Dizzy.voice.json) | [BV1Cj43zsEXY](https://www.bilibili.com/video/BV1Cj43zsEXY) 约 0:00–0:03 | 我是小爱，我就是救援飞侠！ |
 | 多多 | [Donnie-Reference.wav](super-wings/Donnie-Reference.wav) · [Donnie.voice.json](super-wings/Donnie.voice.json) | [BV1yc411s7Dj](https://www.bilibili.com/video/BV1yc411s7Dj) 约 0:07–0:10 | 以最好准备，迎接无限可能！ |
-| 小青 | [Mira-Reference.wav](super-wings/Mira-Reference.wav) · [Mira.voice.json](super-wings/Mira.voice.json) | [BV1VF411m75L](https://www.bilibili.com/video/BV1VF411m75L) 约 0:06–0:09 | 你们呼叫的潜水天才来了！ |
+| 小青 | [Mira-Reference.wav](super-wings/Mira-Reference.wav) · [Mira.voice.json](super-wings/Mira.voice.json) | [BV1VF411m75L](https://www.bilibili.com/video/BV1VF411m75L) 约 0:06–0:09 | 你们呼叫的潜水天才来喽！ |
 | 金小子 | [Golden-Boy-Reference.wav](super-wings/Golden-Boy-Reference.wav) · [Golden-Boy.voice.json](super-wings/Golden-Boy.voice.json) | [BV1cYsAzREBp](https://www.bilibili.com/video/BV1cYsAzREBp) 约 0:31–0:36 | 我叫金小子，我要把你们超级飞侠都比下去！ |
 
-每个 `.voice.json` 的 ZipVoice 和 CosyVoice2 两项都使用同一段录音，参考文本为表中的台词。
+表中角色的 ZipVoice 和 CosyVoice2 配置共用同一段录音和台词。
 
 
 ## 宇宙护卫队
@@ -45,9 +45,9 @@
 
 风暴、闪电、彩虹、流星、霹雳和晴天各附一段供 VA 音色合成使用的参考录音，取自《宇宙护卫队》官方预告和宣传片的公开剪辑；配音表演及录音的权利归原权利人，仅供个人非商用参考。
 
-每段先用 HDemucs（htdemucs）对原混音做两轨分离并取人声轨，再按台词起止裁剪，加 12 ms 淡入淡出、去除直流分量并把 RMS 归一到约 −18 dBFS（峰值上限 0.92），保存为 24 kHz 单声道 16-bit PCM WAV。对最终 WAV 再做一次 HDemucs 分离作检查，被分出的伴奏轨电平比人声低约 38–49 dB。处理与质检记录见 [docs/universe-guardians-voice-references.md](../../docs/universe-guardians-voice-references.md)。
+每段先用 HDemucs（htdemucs）对原混音做两轨分离并取人声轨，再按台词起止裁剪，加 12 ms 淡入淡出、去除直流分量并把 RMS 归一到约 −18 dBFS（峰值上限 0.92），保存为 24 kHz 单声道 16-bit PCM WAV。对初次分离后的 WAV 再做一次 HDemucs 分离作检查，被分出的伴奏轨电平比人声低约 38–49 dB。处理与质检记录见 [docs/universe-guardians-voice-references.md](../../docs/universe-guardians-voice-references.md)。
 
-| 角色 | 参考录音（2.65–6.60 秒） | 原视频与位置 | 台词 |
+| 角色 | 参考录音（2.05–6.60 秒） | 原视频与位置 | 台词 |
 | --- | --- | --- | --- |
 | 风暴 | [Fengbao-Reference.wav](universe-guardians/Fengbao-Reference.wav) · [Fengbao.voice.json](universe-guardians/Fengbao.voice.json) | [BV1jJ4m1a7CN](https://www.bilibili.com/video/BV1jJ4m1a7CN) 约 0:54–0:57 | 宇宙护卫队，出发！ |
 | 闪电 | [Shandian-Reference.wav](universe-guardians/Shandian-Reference.wav) · [Shandian.voice.json](universe-guardians/Shandian.voice.json) | [BV1jJ4m1a7CN](https://www.bilibili.com/video/BV1jJ4m1a7CN) 约 0:04–0:11 | 我的梦想是成为宇宙摇滚歌王，需要坚持三万六千五百天。 |
@@ -56,21 +56,21 @@
 | 霹雳 | [Pili-Reference.wav](universe-guardians/Pili-Reference.wav) · [Pili.voice.json](universe-guardians/Pili.voice.json) | [BV1i6421c7HA](https://www.bilibili.com/video/BV1i6421c7HA) 约 0:43–0:47 | 霹雳生气了，你们要倒霉了！ |
 | 晴天 | [Qingtian-Reference.wav](universe-guardians/Qingtian-Reference.wav) · [Qingtian.voice.json](universe-guardians/Qingtian.voice.json) | [BV1i6421c7HA](https://www.bilibili.com/video/BV1i6421c7HA) 约 0:03–0:06 | 终于完成了，我的最新发明！ |
 
-每个 `.voice.json` 的 ZipVoice 和 CosyVoice2 两项都使用同一段录音，参考文本为表中的台词。
+表中角色的 ZipVoice 和 CosyVoice2 配置共用同一段录音和台词。
 
 
 ## 安全警长啦咘啦哆
 
 ### 啦咘啦哆警长与杜兵警员
 
-角色设计及相关标识来自宝宝巴士动画《安全警长啦咘啦哆》，相关权利归原权利人。两款同人模型由 VA 使用本机 Hunyuan3D-2mv 重建。网格、贴图、骨骼、蒙皮、眨眼和口型随 VRM 提供。两人的 ZipVoice 参考录音用 Kokoro 配合原创台词合成。杜兵的 CosyVoice2 参考录音为 6.1 秒的角色原声，配音表演与录音的权利归原权利人。[宝宝巴士角色页](https://www.babybus.com/global/zh-hant/character) · [模型与参考音频](sheriff-team/)
+角色设计及相关标识来自宝宝巴士动画《安全警长啦咘啦哆》，相关权利归原权利人。两款同人模型由 VA 使用本机 Hunyuan3D-2mv 重建。网格、贴图、骨骼、蒙皮、眨眼和口型随 VRM 提供。两人的 ZipVoice 参考录音用 Kokoro 配合原创台词合成。杜兵的 CosyVoice2 参考录音为 6.0 秒的角色原声，配音表演与录音的权利归原权利人。[宝宝巴士角色页](https://www.babybus.com/global/zh-hant/character) · [模型与参考音频](sheriff-team/)
 
 ### 小蝶警员与羚羚羊
 
 [小蝶警员](xiaodie/)与[羚羚羊](linglingyang/)是基于[宝宝巴士角色](https://www.babybus.com/global/zh-hant/character)的同人模型，使用本机 Hunyuan3D-2mv 制作。角色设计、原片、配音表演及录音的权利归原权利人。小蝶 VRM 元数据限定仅作者使用、个人非营利、要求署名、禁止再分发。请遵守原文件的使用限制。
 
 - 小蝶警员为带骨骼、表情和口型的 VRM。参考录音取自[《小蝶的发明》](https://www.youtube.com/watch?v=pQV5CqIDecs&t=27s)约第 27 至 31 秒。
-- 羚羚羊为静态 GLB，无骨骼和口型。CosyVoice2 与 ZipVoice 共用 3.06 秒的参考录音「世界上就没有我打不开的锁」。原片段长 3.6 秒，使用 HDemucs 分离人声并剪去句首残留音节。该片段的原视频与时间点尚未核实。
+- 羚羚羊为静态 GLB，无骨骼和口型。CosyVoice2 与 ZipVoice 共用 2.89 秒的参考录音「世界上就没有我打不开的锁」。原片段长 3.6 秒，使用 HDemucs 分离人声并剪去句首残留音节。该片段的原视频与时间点尚未核实。
 
 本地使用时，请把对应角色的模型、全部参考 WAV 和同名 `.voice.json` 放在同一目录，保留文件名。
 
@@ -111,9 +111,9 @@
 
 九位角色各附一段供 VA 音色合成使用的参考录音。录音是《凡人修仙传》动画原声的公开剪辑，不是配音演员新录制的素材；配音表演与录音的权利归原权利人，仅供个人非商用参考。紫灵的白衣版复用紫灵同一段录音，另存于 [zi-ling-white](zi-ling-white/)。
 
-每段录音先用 HDemucs（htdemucs）对原混音做两轨分离并取人声轨，再按台词起止裁剪，加 12 ms 淡入淡出、去除直流分量并把 RMS 归一到约 −18 dBFS（峰值不超过 0.92），保存为 24 kHz 单声道 16-bit PCM WAV。作为检查，对最终 WAV 再次做 HDemucs 分离，被分出的伴奏轨电平比人声低约 26–49 dB。
+每段录音先用 HDemucs（htdemucs）对原混音做两轨分离并取人声轨，再按台词起止裁剪，加 12 ms 淡入淡出、去除直流分量并把 RMS 归一到约 −18 dBFS（峰值不超过 0.92），保存为 24 kHz 单声道 16-bit PCM WAV。作为检查，对初次分离后的 WAV 再次做 HDemucs 分离，被分出的伴奏轨电平比人声低约 26–49 dB。
 
-| 角色 | 参考录音（4.8–9.0 秒） | 原视频与位置 | 台词 |
+| 角色 | 参考录音（4.50–9.03 秒） | 原视频与位置 | 台词 |
 | --- | --- | --- | --- |
 | 紫灵 | [Ziling-Reference.wav](zi-ling/Ziling-Reference.wav) · [Ziling.voice.json](zi-ling/Ziling.voice.json) | [BV1VBWC6zExE](https://www.bilibili.com/video/BV1VBWC6zExE) 约 2:03–2:09 | 还要多谢韩兄助我稳固道心，紫灵自有分寸，请韩兄放心吧。 |
 | 银月 | [Yin-Yue-Reference.wav](yin-yue/Yin-Yue-Reference.wav) · [Yin-Yue.voice.json](yin-yue/Yin-Yue.voice.json) | [BV1JYJp6mEkk](https://www.bilibili.com/video/BV1JYJp6mEkk) 约 0:46–0:52 | 这掩月宗欺人太甚！主人，我们去砸场子救人吧！ |
@@ -123,9 +123,9 @@
 | 梅凝 | [Mei-Ning-Reference.wav](mei-ning/Mei-Ning-Reference.wav) · [Mei-Ning.voice.json](mei-ning/Mei-Ning.voice.json) | [BV1nmp76CE2H](https://www.bilibili.com/video/BV1nmp76CE2H) 约 1:14–1:19 | 我想好了，韩兄。你若是要离开这里，可否带上我一起？ |
 | 南宫阙 | [Nangong-Que-Reference.wav](nangong-que/Nangong-Que-Reference.wav) · [Nangong-Que.voice.json](nangong-que/Nangong-Que.voice.json) | [BV1e6Ks6CE8Q](https://www.bilibili.com/video/BV1e6Ks6CE8Q) 约 1:36–1:44 | 吴鹏，你可知自己在说什么？本宗主岂是那种、那种可随意交易的女子！ |
 | 凤冰 | [Feng-Bing-Reference.wav](feng-bing/Feng-Bing-Reference.wav) · [Feng-Bing.voice.json](feng-bing/Feng-Bing.voice.json) | [BV1Wtxr6xETQ](https://www.bilibili.com/video/BV1Wtxr6xETQ) 约 0:26–0:32 | 想必这位就是声名鹊起的韩道友吧？ |
-| 白凝 | [Bai-Ning-Reference.wav](bai-ning/Bai-Ning-Reference.wav) · [Bai-Ning.voice.json](bai-ning/Bai-Ning.voice.json) | [BV1zASEzoE72](https://www.bilibili.com/video/BV1zASEzoE72) 约 1:12–1:19 | 我还真以为至阳师兄是个榆木疙瘩的，没想到还是能解风情。 |
+| 白凝 | [Bai-Ning-Reference.wav](bai-ning/Bai-Ning-Reference.wav) · [Bai-Ning.voice.json](bai-ning/Bai-Ning.voice.json) | [BV1zASEzoE72](https://www.bilibili.com/video/BV1zASEzoE72) 约 1:12–1:19 | 我还真以为至阳师兄是个榆木疙瘩，没想到还是能解风情。 |
 
-每个 `.voice.json` 的 ZipVoice 和 CosyVoice2 两项都使用同一段录音，参考文本为表中的台词。
+表中角色的 ZipVoice 和 CosyVoice2 配置共用同一段录音和台词。
 
 ## 原包署名说明
 

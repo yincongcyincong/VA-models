@@ -2,10 +2,10 @@
   "provider": "zipvoice",
   "zipvoice": {
     "referenceAudio": "Mira-Reference.wav",
-    "referenceText": "你们呼叫的潜水天才来了！"
+    "referenceText": "你们呼叫的潜水天才来喽！"
   },
   "cosyvoice2": {
     "referenceAudio": "Mira-Reference.wav",
-    "referenceText": "你们呼叫的潜水天才来了！"
+    "referenceText": "你们呼叫的潜水天才来喽！"
   }
 }

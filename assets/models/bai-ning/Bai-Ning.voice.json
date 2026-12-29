@@ -2,10 +2,10 @@
   "provider": "zipvoice",
   "zipvoice": {
     "referenceAudio": "Bai-Ning-Reference.wav",
-    "referenceText": "我还真以为至阳师兄是个榆木疙瘩的，没想到还是能解风情。"
+    "referenceText": "我还真以为至阳师兄是个榆木疙瘩，没想到还是能解风情。"
   },
   "cosyvoice2": {
     "referenceAudio": "Bai-Ning-Reference.wav",
-    "referenceText": "我还真以为至阳师兄是个榆木疙瘩的，没想到还是能解风情。"
+    "referenceText": "我还真以为至阳师兄是个榆木疙瘩，没想到还是能解风情。"
   }
 }

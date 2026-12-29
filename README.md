@@ -137,14 +137,14 @@
 
 #### 超级飞侠角色原声参考
 
-乐迪、小爱、多多、小青和金小子的录音经 HDemucs 分离人声后按台词裁剪，时长为 2.15 至 5.15 秒。小爱和小青又做了二次降噪。五位角色默认使用 ZipVoice，切换到 CosyVoice2 时可使用同一份录音。包警长单独提供 ZipVoice 配置。
+乐迪、小爱、多多、小青和金小子的录音经 HDemucs 分离人声后按台词裁剪，时长为 2.22 至 5.15 秒。六位角色的录音均做了降噪和片段修整。五位角色默认使用 ZipVoice，切换到 CosyVoice2 时可使用同一份录音。包警长单独提供 ZipVoice 配置。
 
 | 角色 | 参考录音 | 台词 | 原视频片段 |
 | --- | --- | --- | --- |
 | 乐迪 | [下载录音](assets/models/super-wings/Jett-Reference.wav?raw=true) · [音色配置](assets/models/super-wings/Jett.voice.json?raw=true) | 我是乐迪，每时每刻，准时送达！ | [声优音画｜【超级飞侠乐迪＆歼10C战斗机】](https://www.bilibili.com/video/BV1u3EtzsE9e) 约 0:04–0:07 |
 | 小爱 | [下载录音](assets/models/super-wings/Dizzy-Reference.wav?raw=true) · [音色配置](assets/models/super-wings/Dizzy.voice.json?raw=true) | 我是小爱，我就是救援飞侠！ | [来看小爱配音演员快问快答～](https://www.bilibili.com/video/BV1Cj43zsEXY) 约 0:00–0:03 |
 | 多多 | [下载录音](assets/models/super-wings/Donnie-Reference.wav?raw=true) · [音色配置](assets/models/super-wings/Donnie.voice.json?raw=true) | 以最好准备，迎接无限可能！ | [多多出场摔倒合集](https://www.bilibili.com/video/BV1yc411s7Dj) 约 0:07–0:10 |
-| 小青 | [下载录音](assets/models/super-wings/Mira-Reference.wav?raw=true) · [音色配置](assets/models/super-wings/Mira.voice.json?raw=true) | 你们呼叫的潜水天才来了！ | [不同版本小青配音对比](https://www.bilibili.com/video/BV1VF411m75L) 约 0:06–0:09 |
+| 小青 | [下载录音](assets/models/super-wings/Mira-Reference.wav?raw=true) · [音色配置](assets/models/super-wings/Mira.voice.json?raw=true) | 你们呼叫的潜水天才来喽！ | [不同版本小青配音对比](https://www.bilibili.com/video/BV1VF411m75L) 约 0:06–0:09 |
 | 金小子 | [下载录音](assets/models/super-wings/Golden-Boy-Reference.wav?raw=true) · [音色配置](assets/models/super-wings/Golden-Boy.voice.json?raw=true) | 我叫金小子，我要把你们超级飞侠都比下去！ | [声优音画｜《超级飞侠》金小子首登场](https://www.bilibili.com/video/BV1cYsAzREBp) 约 0:31–0:36 |
 | 包警长 | [下载录音](assets/models/paul/Paul-Reference.wav?raw=true) · [音色配置](assets/models/paul/Paul.voice.json?raw=true) | 无论问题是大是小，我都会为你解决的。 | [白文显配音特辑](https://www.bilibili.com/video/BV1pTHLzJEbZ/) 约 0:47 起 |
 
@@ -198,16 +198,16 @@
 
 #### 宇宙护卫队角色原声参考
 
-六位角色的参考录音来自《宇宙护卫队》官方预告和宣传片，经 HDemucs 分离后按台词裁剪，时长 2.65–6.60 秒。每位角色默认使用 ZipVoice，同时填好 CosyVoice2 的同一录音和台词。
+六位角色的参考录音来自《宇宙护卫队》官方预告和宣传片，经人声分离、降噪和裁剪后，时长为 2.05 至 6.60 秒。默认使用 ZipVoice，切换到 CosyVoice2 时共用同一份录音和台词。
 
 | 角色 | 参考录音 | 台词 | 原视频片段 |
 | --- | --- | --- | --- |
-| 风暴 | [WAV](assets/models/universe-guardians/Fengbao-Reference.wav?raw=true) · [Voice JSON](assets/models/universe-guardians/Fengbao.voice.json?raw=true) | 宇宙护卫队，出发！ | [宇宙护卫队第一季60秒宣传片](https://www.bilibili.com/video/BV1jJ4m1a7CN) 约 0:54–0:57 |
-| 闪电 | [WAV](assets/models/universe-guardians/Shandian-Reference.wav?raw=true) · [Voice JSON](assets/models/universe-guardians/Shandian.voice.json?raw=true) | 我的梦想是成为宇宙摇滚歌王，需要坚持三万六千五百天。 | [宇宙护卫队第一季60秒宣传片](https://www.bilibili.com/video/BV1jJ4m1a7CN) 约 0:04–0:11 |
-| 彩虹 | [WAV](assets/models/universe-guardians/Caihong-Reference.wav?raw=true) · [Voice JSON](assets/models/universe-guardians/Caihong.voice.json?raw=true) | 学无止境，我还有很多不了解的东西呢，这不科学啊！ | [宇宙护卫队第一季60秒宣传片](https://www.bilibili.com/video/BV1jJ4m1a7CN) 约 0:17–0:22 |
-| 流星 | [WAV](assets/models/universe-guardians/Liuxing-Reference.wav?raw=true) · [Voice JSON](assets/models/universe-guardians/Liuxing.voice.json?raw=true) | 这次，我一定会抓住你的！ | [《宇宙护卫队：百变流星》最终版预告](https://www.bilibili.com/video/BV1b5rMBgEmf) 约 0:35–0:38 |
-| 霹雳 | [WAV](assets/models/universe-guardians/Pili-Reference.wav?raw=true) · [Voice JSON](assets/models/universe-guardians/Pili.voice.json?raw=true) | 霹雳生气了，你们要倒霉了！ | [宇宙护卫队之钢甲霸王龙预告](https://www.bilibili.com/video/BV1i6421c7HA) 约 0:43–0:47 |
-| 晴天 | [WAV](assets/models/universe-guardians/Qingtian-Reference.wav?raw=true) · [Voice JSON](assets/models/universe-guardians/Qingtian.voice.json?raw=true) | 终于完成了，我的最新发明！ | [宇宙护卫队之钢甲霸王龙预告](https://www.bilibili.com/video/BV1i6421c7HA) 约 0:03–0:06 |
+| 风暴 | [下载录音](assets/models/universe-guardians/Fengbao-Reference.wav?raw=true) · [音色配置](assets/models/universe-guardians/Fengbao.voice.json?raw=true) | 宇宙护卫队，出发！ | [宇宙护卫队第一季60秒宣传片](https://www.bilibili.com/video/BV1jJ4m1a7CN) 约 0:54–0:57 |
+| 闪电 | [下载录音](assets/models/universe-guardians/Shandian-Reference.wav?raw=true) · [音色配置](assets/models/universe-guardians/Shandian.voice.json?raw=true) | 我的梦想是成为宇宙摇滚歌王，需要坚持三万六千五百天。 | [宇宙护卫队第一季60秒宣传片](https://www.bilibili.com/video/BV1jJ4m1a7CN) 约 0:04–0:11 |
+| 彩虹 | [下载录音](assets/models/universe-guardians/Caihong-Reference.wav?raw=true) · [音色配置](assets/models/universe-guardians/Caihong.voice.json?raw=true) | 学无止境，我还有很多不了解的东西呢，这不科学啊！ | [宇宙护卫队第一季60秒宣传片](https://www.bilibili.com/video/BV1jJ4m1a7CN) 约 0:17–0:22 |
+| 流星 | [下载录音](assets/models/universe-guardians/Liuxing-Reference.wav?raw=true) · [音色配置](assets/models/universe-guardians/Liuxing.voice.json?raw=true) | 这次，我一定会抓住你的！ | [《宇宙护卫队：百变流星》最终版预告](https://www.bilibili.com/video/BV1b5rMBgEmf) 约 0:35–0:38 |
+| 霹雳 | [下载录音](assets/models/universe-guardians/Pili-Reference.wav?raw=true) · [音色配置](assets/models/universe-guardians/Pili.voice.json?raw=true) | 霹雳生气了，你们要倒霉了！ | [宇宙护卫队之钢甲霸王龙预告](https://www.bilibili.com/video/BV1i6421c7HA) 约 0:43–0:47 |
+| 晴天 | [下载录音](assets/models/universe-guardians/Qingtian-Reference.wav?raw=true) · [音色配置](assets/models/universe-guardians/Qingtian.voice.json?raw=true) | 终于完成了，我的最新发明！ | [宇宙护卫队之钢甲霸王龙预告](https://www.bilibili.com/video/BV1i6421c7HA) 约 0:03–0:06 |
 
 <a name="sheriff-labrador"></a>
 <a name="xiaodie-and-linglingyang--小蝶警员与羚羚羊"></a>
@@ -436,7 +436,7 @@
 
 #### 角色原声参考
 
-九位角色的常服版各附一句动画原声，白衣紫灵与紫衣紫灵使用同一段台词。录音经 HDemucs 分离人声后裁剪，时长为 4.75 至 9.03 秒。每份配置默认使用 ZipVoice，切换到 CosyVoice2 时共用同一份录音。泳装和珍珠蕾丝内衣版可在 VA 的语音设置中手动选择对应角色的录音。[查看录音处理与质检记录](docs/fanren-voice-references.md)。
+九位角色的常服版各附一句动画原声，白衣紫灵与紫衣紫灵使用同一段台词。录音经 HDemucs 分离人声后裁剪，时长为 4.50 至 9.03 秒。每份配置默认使用 ZipVoice，切换到 CosyVoice2 时共用同一份录音。泳装和珍珠蕾丝内衣版可在 VA 的语音设置中手动选择对应角色的录音。[查看录音处理与质检记录](docs/fanren-voice-references.md)。
 
 | 角色 | 参考录音 | 台词 | 原视频片段 |
 | --- | --- | --- | --- |
@@ -448,7 +448,7 @@
 | 梅凝 | [下载录音](assets/models/mei-ning/Mei-Ning-Reference.wav?raw=true) · [音色配置](assets/models/mei-ning/Mei-Ning.voice.json?raw=true) | 我想好了，韩兄。你若是要离开这里，可否带上我一起？ | [梅凝配音剪辑](https://www.bilibili.com/video/BV1nmp76CE2H) 约 1:14–1:19 |
 | 南宫阙 | [下载录音](assets/models/nangong-que/Nangong-Que-Reference.wav?raw=true) · [音色配置](assets/models/nangong-que/Nangong-Que.voice.json?raw=true) | 吴鹏，你可知自己在说什么？本宗主岂是那种、那种可随意交易的女子！ | [南宫阙的交易](https://www.bilibili.com/video/BV1e6Ks6CE8Q) 约 1:36–1:44 |
 | 凤冰 | [下载录音](assets/models/feng-bing/Feng-Bing-Reference.wav?raw=true) · [音色配置](assets/models/feng-bing/Feng-Bing.voice.json?raw=true) | 想必这位就是声名鹊起的韩道友吧？ | [凤冰登场片段](https://www.bilibili.com/video/BV1Wtxr6xETQ) 约 0:26–0:32 |
-| 白凝 | [下载录音](assets/models/bai-ning/Bai-Ning-Reference.wav?raw=true) · [音色配置](assets/models/bai-ning/Bai-Ning.voice.json?raw=true) | 我还真以为至阳师兄是个榆木疙瘩的，没想到还是能解风情。 | [白凝：师兄，你骗我的吧？](https://www.bilibili.com/video/BV1zASEzoE72) 约 1:12–1:19 |
+| 白凝 | [下载录音](assets/models/bai-ning/Bai-Ning-Reference.wav?raw=true) · [音色配置](assets/models/bai-ning/Bai-Ning.voice.json?raw=true) | 我还真以为至阳师兄是个榆木疙瘩，没想到还是能解风情。 | [白凝：师兄，你骗我的吧？](https://www.bilibili.com/video/BV1zASEzoE72) 约 1:12–1:19 |
 
 [泳装与凉鞋](assets/optional-models/swimwear/) · [珍珠蕾丝与同色丝袜](assets/optional-models/pearl-lace/) · [白衣紫灵制作记录](docs/hunyuan3d-ziling-white.md) · [角色来源与署名](assets/models/ATTRIBUTION.md)
 
@@ -472,7 +472,7 @@
 
 - 使用 **AI 娘** 时，可在 VA 的语音设置中手动选择[共用录音](assets/audio/AI-Girls-Reference.wav?raw=true)。录音来自 Cici Fyre 以 CC0 发布的[明亮女声素材包](https://cicifyre.itch.io/free-voice-clips-pack-bright-female)。参考文本请填写原句「Good morning. How are you? I’m good, thank you.」
 - **超级飞侠** 的[包警长录音](assets/models/paul/Paul-Reference.wav?raw=true)取自[白文显配音特辑](https://www.bilibili.com/video/BV1pTHLzJEbZ/)约 0:47 处。本地导入时，[包警长音色配置](assets/models/paul/Paul.voice.json?raw=true)和录音应与 `Paul.vrm` 放在同一目录。另见[六位角色的原声参考](#超级飞侠角色原声参考)和[录音处理与质检记录](docs/super-wings-voice-references.md)。
-- 在 **安全警长啦咘啦哆** 中，[啦咘啦哆警长和杜兵警员](assets/models/sheriff-team/)的 ZipVoice 录音由 Kokoro 合成。杜兵警员的 CosyVoice2 录音取自 6.1 秒的动画原声。
+- 在 **安全警长啦咘啦哆** 中，[啦咘啦哆警长和杜兵警员](assets/models/sheriff-team/)的 ZipVoice 录音由 Kokoro 合成。杜兵警员的 CosyVoice2 录音取自 6.0 秒的动画原声。
 - **凡人修仙传** 的台词、录音和来源见[九位角色的原声参考](#角色原声参考)。
 - **宇宙护卫队** 的六位角色也附有原声参考，台词、录音和来源见[宇宙护卫队角色原声参考](#宇宙护卫队角色原声参考)与[录音处理与质检记录](docs/universe-guardians-voice-references.md)。
 
