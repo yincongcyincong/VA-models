@@ -88,6 +88,56 @@
     "mouthSync": false
   },
   {
+    "id": "jett",
+    "label": "乐迪",
+    "file": "assets/models/super-wings/Jett.vrm",
+    "size": 11624932,
+    "sha256": "b6fba51fad48e7cf8c8a33c00faeaf001b7bf510e71efbcc952e4d0323e9f61d",
+    "mouthSync": false,
+    "format": "vrm",
+    "rigged": true
+  },
+  {
+    "id": "dizzy",
+    "label": "小爱",
+    "file": "assets/models/super-wings/Dizzy.vrm",
+    "size": 7301024,
+    "sha256": "8133047acb65c2c5bc405db8b8901f205ace659edf05aafd762389075618e53a",
+    "mouthSync": false,
+    "format": "vrm",
+    "rigged": true
+  },
+  {
+    "id": "donnie",
+    "label": "多多",
+    "file": "assets/models/super-wings/Donnie.vrm",
+    "size": 7339664,
+    "sha256": "f01163ac06714192572215dc2ab9ea1b77d09afaaa3d98d21bf252162f097a9c",
+    "mouthSync": false,
+    "format": "vrm",
+    "rigged": true
+  },
+  {
+    "id": "mira",
+    "label": "小青",
+    "file": "assets/models/super-wings/Mira.vrm",
+    "size": 7273024,
+    "sha256": "2dd1ce1750934a644019835c6552bca77777db67b06ea1ba750a35f1b6d0a25d",
+    "mouthSync": false,
+    "format": "vrm",
+    "rigged": true
+  },
+  {
+    "id": "golden-boy",
+    "label": "金小子",
+    "file": "assets/models/super-wings/Golden-Boy.vrm",
+    "size": 7542768,
+    "sha256": "39a532111ecc8db2c2e7e6e2741289c5259df161f8274f5075f80cf945da583f",
+    "mouthSync": false,
+    "format": "vrm",
+    "rigged": true
+  },
+  {
     "id": "13_DeepSeek泳装混元_V3",
     "label": "DeepSeek泳装混元 V3",
     "file": "assets/optional-models/deepseek-hunyuan-v3/DeepSeek-Swimwear-Hunyuan-V3.vrm",
@@ -116,7 +166,7 @@
     "label": "杜兵警员",
     "file": "assets/models/sheriff-team/Doberman.vrm",
     "size": 9365184,
-    "sha256": "184da0e29adce6fd1a46161de7d8aad8d28d560e6d58a5473e2fc9519b4b0bf7",
+    "sha256": "e809b1dbe69c8006116d4a0aa2e66e9b7b205c6376b94359cca50c94e056f65e",
     "mouthSync": true
   },
   {

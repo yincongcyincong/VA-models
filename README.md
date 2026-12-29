@@ -4,7 +4,11 @@ Optional avatars for [VA Desktop](https://github.com/yincongcyincong/VA). Open *
 
 ## Downloads
 
-Select a front view to see the full-size render from VA. Choose the download link below it to save the model.
+[AI Girls & DeepSeek](#ai-girls) · [超级飞侠](#super-wings) · [安全警长啦咘啦哆](#sheriff-labrador) · [凡人修仙传](#fanren)
+
+Select a front view to see the full-size image. Use the link beneath it to download the model.
+
+<a name="ai-girls"></a>
 
 ### AI Girls and DeepSeek outfits
 
@@ -79,51 +83,93 @@ Select a front view to see the full-size render from VA. Choose the download lin
   </tr>
 </table>
 
-### Paul, Labrador and Doberman
+<a name="super-wings"></a>
+<a name="paul-labrador-and-doberman"></a>
+
+### Super Wings · 超级飞侠
+
+六位角色都提供带骨骼和眨眼表情的 VRM，支持在 VA 中挥手、抬膝和侧步，均无口型同步。乐迪、小爱、多多、小青和金小子另附静态 GLB。
 
 <table>
   <tr>
-    <td align="center" width="33%">
-      <a href="assets/fronts/paul.jpg"><img src="assets/fronts/paul.jpg" alt="包警长 · front view" width="280"></a><br>
-      <strong>包警长</strong><br>
+    <td align="center" valign="top" width="33%">
+      <a href="assets/fronts/jett.jpg"><img src="assets/fronts/jett.jpg" alt="乐迪 · Jett · 正面" width="280"></a><br>
+      <strong>乐迪</strong> · Jett<br>
+      <a href="assets/models/super-wings/Jett.vrm?raw=true">Download VRM</a> · <a href="assets/models/super-wings/Jett.glb?raw=true">Static GLB</a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="assets/fronts/dizzy.jpg"><img src="assets/fronts/dizzy.jpg" alt="小爱 · Dizzy · 正面" width="280"></a><br>
+      <strong>小爱</strong> · Dizzy<br>
+      <a href="assets/models/super-wings/Dizzy.vrm?raw=true">Download VRM</a> · <a href="assets/models/super-wings/Dizzy.glb?raw=true">Static GLB</a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="assets/fronts/donnie.jpg"><img src="assets/fronts/donnie.jpg" alt="多多 · Donnie · 正面" width="280"></a><br>
+      <strong>多多</strong> · Donnie<br>
+      <a href="assets/models/super-wings/Donnie.vrm?raw=true">Download VRM</a> · <a href="assets/models/super-wings/Donnie.glb?raw=true">Static GLB</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="assets/fronts/mira.jpg"><img src="assets/fronts/mira.jpg" alt="小青 · Mira · 正面" width="280"></a><br>
+      <strong>小青</strong> · Mira<br>
+      <a href="assets/models/super-wings/Mira.vrm?raw=true">Download VRM</a> · <a href="assets/models/super-wings/Mira.glb?raw=true">Static GLB</a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="assets/fronts/paul.jpg"><img src="assets/fronts/paul.jpg" alt="包警长 · Paul · 正面" width="280"></a><br>
+      <strong>包警长</strong> · Paul<br>
       <a href="assets/models/paul/Paul.vrm?raw=true">Download VRM</a>
     </td>
-    <td align="center" width="33%">
-      <a href="assets/fronts/labrador.jpg"><img src="assets/fronts/labrador.jpg" alt="啦咘啦哆警长 · front view" width="280"></a><br>
-      <strong>啦咘啦哆警长</strong><br>
-      <a href="assets/models/sheriff-team/Labrador.vrm?raw=true">Download VRM</a>
+    <td align="center" valign="top" width="33%">
+      <a href="assets/fronts/golden-boy.jpg"><img src="assets/fronts/golden-boy.jpg" alt="金小子 · Golden Boy · 正面" width="280"></a><br>
+      <strong>金小子</strong> · Golden Boy<br>
+      <a href="assets/models/super-wings/Golden-Boy.vrm?raw=true">Download VRM</a> · <a href="assets/models/super-wings/Golden-Boy.glb?raw=true">Static GLB</a>
     </td>
-    <td align="center" width="33%">
-      <a href="assets/fronts/doberman.jpg"><img src="assets/fronts/doberman.jpg" alt="杜兵警员 · front view" width="280"></a><br>
+  </tr>
+</table>
+
+[五位角色的动作预览](assets/models/super-wings/Actions.jpg) · [静态 GLB 六角度预览](assets/models/super-wings/Preview.jpg) · [包警长多角度预览](assets/models/paul/Preview.png) · [包警长参考音频](assets/models/paul/Paul-Reference.wav?raw=true) · [音色配置](assets/models/paul/Paul.voice.json?raw=true)
+
+<a name="sheriff-labrador"></a>
+<a name="xiaodie-and-linglingyang--小蝶警员与羚羚羊"></a>
+
+### Sheriff Labrador · 安全警长啦咘啦哆
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="assets/fronts/labrador.jpg"><img src="assets/fronts/labrador.jpg" alt="啦咘啦哆警长 · front view" width="246"></a><br>
+      <strong>啦咘啦哆警长</strong><br>
+      <a href="assets/models/sheriff-team/Labrador.vrm?raw=true">Download VRM</a><br>
+      <a href="assets/models/sheriff-team/Labrador-Reference.wav?raw=true">ZipVoice WAV</a> · <a href="assets/models/sheriff-team/Labrador.voice.json?raw=true">Voice JSON</a>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="assets/fronts/doberman.jpg"><img src="assets/fronts/doberman.jpg" alt="杜兵警员 · front view" width="246"></a><br>
       <strong>杜兵警员</strong><br>
       <a href="assets/models/sheriff-team/Doberman.vrm?raw=true">Download VRM</a><br>
       <a href="assets/models/sheriff-team/Doberman-Official-Reference.wav?raw=true">CosyVoice2 WAV</a> · <a href="assets/models/sheriff-team/Doberman-Reference.wav?raw=true">ZipVoice WAV</a> · <a href="assets/models/sheriff-team/Doberman.voice.json?raw=true">Voice JSON</a>
     </td>
   </tr>
-</table>
-
-Labrador and Doberman v1.1 use one mouth shape for both smiling and speaking. [Preview three stages of speech](assets/models/sheriff-team/Speech.jpg).
-
-[Paul preview](assets/models/paul/Preview.png) · [Labrador and Doberman previews and voice samples](assets/models/sheriff-team/)
-
-### Xiaodie and Linglingyang · 小蝶警员与羚羚羊
-
-<table>
   <tr>
-    <td align="center" width="50%">
-      <a href="assets/fronts/xiaodie.jpg"><img src="assets/fronts/xiaodie.jpg" alt="小蝶警员 · front view" width="280"></a><br>
-      <strong>小蝶警员</strong> · VRM with lip sync<br>
-      <a href="assets/models/xiaodie/Xiaodie.vrm?raw=true">Download VRM</a> · <a href="assets/models/xiaodie/Xiaodie-Reference.wav?raw=true">Voice WAV</a> · <a href="assets/models/xiaodie/Xiaodie.voice.json?raw=true">ZipVoice JSON</a>
+    <td align="center" valign="top" width="50%">
+      <a href="assets/fronts/xiaodie.jpg"><img src="assets/fronts/xiaodie.jpg" alt="小蝶警员 · front view" width="246"></a><br>
+      <strong>小蝶警员</strong><br>
+      <a href="assets/models/xiaodie/Xiaodie.vrm?raw=true">Download VRM</a><br>
+      <a href="assets/models/xiaodie/Xiaodie-Reference.wav?raw=true">Voice WAV</a> · <a href="assets/models/xiaodie/Xiaodie.voice.json?raw=true">ZipVoice JSON</a>
     </td>
-    <td align="center" width="50%">
-      <a href="assets/fronts/linglingyang.jpg"><img src="assets/fronts/linglingyang.jpg" alt="羚羚羊 · front view" width="280"></a><br>
-      <strong>羚羚羊</strong> · Static GLB<br>
-      <a href="assets/models/linglingyang/Linglingyang.glb?raw=true">Download GLB</a> · <a href="assets/models/linglingyang/Linglingyang-Reference.wav?raw=true">Voice WAV</a> · <a href="assets/models/linglingyang/Linglingyang.voice.json?raw=true">Voice JSON</a>
+    <td align="center" valign="top" width="50%">
+      <a href="assets/fronts/linglingyang.jpg"><img src="assets/fronts/linglingyang.jpg" alt="羚羚羊 · front view" width="246"></a><br>
+      <strong>羚羚羊</strong><br>
+      <a href="assets/models/linglingyang/Linglingyang.glb?raw=true">Download static GLB</a><br>
+      <a href="assets/models/linglingyang/Linglingyang-Reference.wav?raw=true">Voice WAV</a> · <a href="assets/models/linglingyang/Linglingyang.voice.json?raw=true">Voice JSON</a>
     </td>
   </tr>
 </table>
 
-For local import, save all three files for one character in the same folder with their original names. Open the model in VA with **Preview Local File**. Xiaodie uses ZipVoice. Linglingyang defaults to CosyVoice2 and uses the same recording for ZipVoice. Linglingyang can play speech without mouth animation. See [credits and usage notes](assets/models/ATTRIBUTION.md#小蝶警员与羚羚羊).
+本地导入时，把同一角色的模型、音色配置和全部 WAV 放在同一目录并保留原文件名。杜兵警员需要两份录音。小蝶警员支持口型同步，羚羚羊可播放语音，默认使用 CosyVoice2，也可用同一段录音切换到 ZipVoice。
+
+Labrador and Doberman v1.1 use one mouth shape for both smiling and speaking. [Preview three stages of speech](assets/models/sheriff-team/Speech.jpg).
+
+[Labrador and Doberman previews and voice samples](assets/models/sheriff-team/) · [Xiaodie and Linglingyang credits and usage notes](assets/models/ATTRIBUTION.md#小蝶警员与羚羚羊)
 
 <a name="fanren"></a>
 
@@ -304,7 +350,7 @@ For local import, save all three files for one character in the same folder with
   </tr>
 </table>
 
-### 角色原声参考
+#### 角色原声参考
 
 九位角色的参考录音各取自《凡人修仙传》动画中的一句原声台词。先用 HDemucs 分离人声并去除伴奏，再裁成一句完整台词，保存为 24 kHz 单声道 16-bit PCM WAV（4.8–9.0 秒）。每个模型目录的 `.voice.json` 把同一段录音同时填给 ZipVoice 和 CosyVoice2，台词作为参考文本；VA 选中对应模型后即可直接使用。白衣紫灵复用紫灵的原声，另存于 `zi-ling-white/`。原视频链接与时间点如下，表演与录音的权利归原权利人；处理与质检记录见 [docs/fanren-voice-references.md](docs/fanren-voice-references.md)。
 
@@ -338,12 +384,11 @@ For local import, save all three files for one character in the same folder with
 
 - [AI Girls shared voice sample](assets/audio/AI-Girls-Reference.wav?raw=true) is one reusable reference recording from Cici Fyre’s [Free Voice Clips Pack (Bright Female)](https://cicifyre.itch.io/free-voice-clips-pack-bright-female), published under CC0. Reference transcript: “Good morning. How are you? I’m good, thank you.” Choose this WAV as a reference recording in VA’s voice settings.
 - [Paul voice sample](assets/models/paul/Paul-Reference.wav?raw=true) is a short Mandarin excerpt starting around 0:47 of the [Bai Wenxian (白文显) voice feature](https://www.bilibili.com/video/BV1pTHLzJEbZ/). The source performance and recording retain their original rights. For local import with ZipVoice, keep [Paul.voice.json](assets/models/paul/Paul.voice.json?raw=true) and the WAV next to `Paul.vrm`.
-
 - [Labrador and Doberman](assets/models/sheriff-team/) have Mandarin ZipVoice samples synthesized with Kokoro. Doberman defaults to CosyVoice2 with a 6.1-second clip from the original recording. Keep **both** Doberman WAV files and `Doberman.voice.json` next to `Doberman.vrm`. VA checks every recording listed in the JSON.
 - The nine 凡人修仙传 Fanren characters ship original-voice references in their model folders; see [角色原声参考](#角色原声参考) for the quotes, sources and HDemucs processing notes.
 
 ## Credits and licenses
 
-The AI Girls and DeepSeek V3 models use CC BY-NC-SA 4.0. Paul is a fan model based on the Super Wings character. Labrador, Doberman, Xiaodie and Linglingyang are fan models based on BabyBus characters. Zi Ling, Yin Yue, Song Yu, Nangong Wan, Mu Peiling, Mei Ning, Nangong Que, Feng Bing, and Bai Ning are fan models based on characters from *A Record of a Mortal’s Journey to Immortality*. See the [model credits and source links](assets/models/ATTRIBUTION.md), [AI Girls license](assets/models/ai-girls/LICENSE.md), and [DeepSeek V3 notes](assets/optional-models/README.md) for details.
+The AI Girls and DeepSeek V3 models use CC BY-NC-SA 4.0. Jett, Dizzy, Donnie, Mira, Paul and Golden Boy are fan models based on *Super Wings*. Labrador, Doberman, Xiaodie and Linglingyang are fan models based on BabyBus characters. Zi Ling, Yin Yue, Song Yu, Nangong Wan, Mu Peiling, Mei Ning, Nangong Que, Feng Bing, and Bai Ning are fan models based on characters from *A Record of a Mortal’s Journey to Immortality*. See the [model credits and source links](assets/models/ATTRIBUTION.md), [AI Girls license](assets/models/ai-girls/LICENSE.md), and [DeepSeek V3 notes](assets/optional-models/README.md) for details.
 
 The [catalog](catalog.json) includes file sizes and SHA-256 digests for the downloadable models.

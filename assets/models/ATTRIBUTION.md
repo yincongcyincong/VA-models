@@ -6,15 +6,25 @@
 
 腿部初始姿态、鞋底与衣物蒙皮权重、DeepSeek 的脸部贴图及口腔材质修正都保存在各自的 VRM 中。
 
-## 包警长（Paul）
+## 超级飞侠
+
+### 包警长（Paul）
 
 包警长的角色原型来自《超级飞侠》，角色设计及相关标识的权利归原权利人。VA 使用本机 Hunyuan3D-2mv 重建三维网格，制作内嵌贴图，并加入人形骨骼、机械关节蒙皮和眨眼表情。这是同人模型，角色素材的权利独立于 VA 源码的 Apache-2.0 许可。[官方角色介绍](https://www.superwings.es/personaje/paul) · [VRM](paul/Paul.vrm) · [模型预览](paul/Preview.png)
 
-## 啦咘啦哆警长与杜兵警员
+### 乐迪、小爱、多多、小青与金小子
+
+[五款角色模型](super-wings/) 使用本机 Hunyuan3D-2mv 重建，贴图内嵌在模型中。VRM 版沿用静态 GLB 网格，按各自的肩、肘、腕和腿部位置绑定 21 根骨骼，机身与机翼整体运动，眨眼通过切换贴图实现。没有口型同步。[查看动作预览](super-wings/Actions.jpg) 四视图参考商品照片绘制，侧面和背面的遮挡细节由模型推测补全。角色设计及相关标识的权利归原权利人。[查看六角度预览](super-wings/Preview.jpg)
+
+造型参考 · [乐迪](https://alphatoys.com/products/super-wings-transforming-jett) · [小爱](https://alphatoys.com/products/super-wings-transforming-dizzy) · [多多](https://www.rueducommerce.fr/p/r24060027177.html) · [小青](https://toptoyusa.com/product/super-wings-transforming-character-mira-5-figure/) · [金小子](https://alphatoys.com/products/5-transforming-golden-boy)
+
+## 安全警长啦咘啦哆
+
+### 啦咘啦哆警长与杜兵警员
 
 角色设计及相关标识来自宝宝巴士动画《安全警长啦咘啦哆》，相关权利归原权利人。两款同人模型由 VA 使用本机 Hunyuan3D-2mv 重建。网格、贴图、骨骼、蒙皮、眨眼和口型随 VRM 提供。两人的 ZipVoice 参考录音用 Kokoro 配合原创台词合成。杜兵的 CosyVoice2 参考录音为 6.1 秒的角色原声，配音表演与录音的权利归原权利人。[宝宝巴士角色页](https://www.babybus.com/global/zh-hant/character) · [模型与参考音频](sheriff-team/)
 
-## 小蝶警员与羚羚羊
+### 小蝶警员与羚羚羊
 
 [小蝶警员](xiaodie/)与[羚羚羊](linglingyang/)是基于[宝宝巴士角色](https://www.babybus.com/global/zh-hant/character)的同人模型，使用本机 Hunyuan3D-2mv 制作。角色设计、原片、配音表演及录音的权利归原权利人。小蝶 VRM 元数据限定仅作者使用、个人非营利、要求署名、禁止再分发。请遵守原文件的使用限制。
 
