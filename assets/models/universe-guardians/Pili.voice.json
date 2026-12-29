@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Pili-Reference.wav",
+    "referenceText": "霹雳生气了，你们要倒霉了！"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Pili-Reference.wav",
+    "referenceText": "霹雳生气了，你们要倒霉了！"
+  }
+}

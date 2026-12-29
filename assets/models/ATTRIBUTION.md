@@ -22,7 +22,7 @@
 
 乐迪、小爱、多多、小青和金小子各附一段供 VA 音色合成使用的参考录音，取自《超级飞侠》动画或官方声优短片的公开剪辑；配音表演及录音的权利归原权利人，仅供个人非商用参考。包警长沿用原有的 [Paul-Reference.wav](paul/Paul-Reference.wav) 和 [Paul.voice.json](paul/Paul.voice.json)。
 
-每段先用 HDemucs（htdemucs）对原混音做两轨分离并取人声轨，再按台词起止裁剪，加 12 ms 淡入淡出、去除直流分量并把 RMS 归一到约 −18 dBFS（峰值上限 0.92），保存为 24 kHz 单声道 16-bit PCM WAV。对最终 WAV 再做一次 HDemucs 分离作检查，被分出的伴奏轨电平比人声低约 44–47 dB。处理与质检记录见 [docs/super-wings-voice-references.md](../../docs/super-wings-voice-references.md)。
+每段先用 HDemucs（htdemucs）对原混音做两轨分离并取人声轨，再按台词起止裁剪，加 12 ms 淡入淡出、去除直流分量并把 RMS 归一到约 −18 dBFS（峰值上限 0.92），保存为 24 kHz 单声道 16-bit PCM WAV。小爱和小青另做频谱处理，分别减弱重叠人声和持续底噪，保留原台词和时长。处理与质检记录见 [docs/super-wings-voice-references.md](../../docs/super-wings-voice-references.md)。
 
 | 角色 | 参考录音（2.15–5.15 秒） | 原视频与位置 | 台词 |
 | --- | --- | --- | --- |
@@ -31,6 +31,30 @@
 | 多多 | [Donnie-Reference.wav](super-wings/Donnie-Reference.wav) · [Donnie.voice.json](super-wings/Donnie.voice.json) | [BV1yc411s7Dj](https://www.bilibili.com/video/BV1yc411s7Dj) 约 0:07–0:10 | 以最好准备，迎接无限可能！ |
 | 小青 | [Mira-Reference.wav](super-wings/Mira-Reference.wav) · [Mira.voice.json](super-wings/Mira.voice.json) | [BV1VF411m75L](https://www.bilibili.com/video/BV1VF411m75L) 约 0:06–0:09 | 你们呼叫的潜水天才来了！ |
 | 金小子 | [Golden-Boy-Reference.wav](super-wings/Golden-Boy-Reference.wav) · [Golden-Boy.voice.json](super-wings/Golden-Boy.voice.json) | [BV1cYsAzREBp](https://www.bilibili.com/video/BV1cYsAzREBp) 约 0:31–0:36 | 我叫金小子，我要把你们超级飞侠都比下去！ |
+
+每个 `.voice.json` 的 ZipVoice 和 CosyVoice2 两项都使用同一段录音，参考文本为表中的台词。
+
+
+## 宇宙护卫队
+
+[风暴、闪电、彩虹、流星、霹雳与晴天](../../README.md#universe-guardians) 依据用户提供的角色图制作。用 imagegen 补齐四视图后，使用本机 Hunyuan3D-2mv 分别重建身体和头部，再拼接网格、烘焙贴图并绑定骨骼。背面和遮挡处的细节含推测。角色设计与标识归原权利人所有。
+
+[六面预览](universe-guardians/Preview.jpg) · [动作预览](universe-guardians/Actions.jpg) · [晴天与飞行器](universe-guardians/Qingtian-Cruiser.glb)
+
+### 宇宙护卫队角色的原声参考
+
+风暴、闪电、彩虹、流星、霹雳和晴天各附一段供 VA 音色合成使用的参考录音，取自《宇宙护卫队》官方预告和宣传片的公开剪辑；配音表演及录音的权利归原权利人，仅供个人非商用参考。
+
+每段先用 HDemucs（htdemucs）对原混音做两轨分离并取人声轨，再按台词起止裁剪，加 12 ms 淡入淡出、去除直流分量并把 RMS 归一到约 −18 dBFS（峰值上限 0.92），保存为 24 kHz 单声道 16-bit PCM WAV。对最终 WAV 再做一次 HDemucs 分离作检查，被分出的伴奏轨电平比人声低约 38–49 dB。处理与质检记录见 [docs/universe-guardians-voice-references.md](../../docs/universe-guardians-voice-references.md)。
+
+| 角色 | 参考录音（2.65–6.60 秒） | 原视频与位置 | 台词 |
+| --- | --- | --- | --- |
+| 风暴 | [Fengbao-Reference.wav](universe-guardians/Fengbao-Reference.wav) · [Fengbao.voice.json](universe-guardians/Fengbao.voice.json) | [BV1jJ4m1a7CN](https://www.bilibili.com/video/BV1jJ4m1a7CN) 约 0:54–0:57 | 宇宙护卫队，出发！ |
+| 闪电 | [Shandian-Reference.wav](universe-guardians/Shandian-Reference.wav) · [Shandian.voice.json](universe-guardians/Shandian.voice.json) | [BV1jJ4m1a7CN](https://www.bilibili.com/video/BV1jJ4m1a7CN) 约 0:04–0:11 | 我的梦想是成为宇宙摇滚歌王，需要坚持三万六千五百天。 |
+| 彩虹 | [Caihong-Reference.wav](universe-guardians/Caihong-Reference.wav) · [Caihong.voice.json](universe-guardians/Caihong.voice.json) | [BV1jJ4m1a7CN](https://www.bilibili.com/video/BV1jJ4m1a7CN) 约 0:17–0:22 | 学无止境，我还有很多不了解的东西呢，这不科学啊！ |
+| 流星 | [Liuxing-Reference.wav](universe-guardians/Liuxing-Reference.wav) · [Liuxing.voice.json](universe-guardians/Liuxing.voice.json) | [BV1b5rMBgEmf](https://www.bilibili.com/video/BV1b5rMBgEmf) 约 0:35–0:38 | 这次，我一定会抓住你的！ |
+| 霹雳 | [Pili-Reference.wav](universe-guardians/Pili-Reference.wav) · [Pili.voice.json](universe-guardians/Pili.voice.json) | [BV1i6421c7HA](https://www.bilibili.com/video/BV1i6421c7HA) 约 0:43–0:47 | 霹雳生气了，你们要倒霉了！ |
+| 晴天 | [Qingtian-Reference.wav](universe-guardians/Qingtian-Reference.wav) · [Qingtian.voice.json](universe-guardians/Qingtian.voice.json) | [BV1i6421c7HA](https://www.bilibili.com/video/BV1i6421c7HA) 约 0:03–0:06 | 终于完成了，我的最新发明！ |
 
 每个 `.voice.json` 的 ZipVoice 和 CosyVoice2 两项都使用同一段录音，参考文本为表中的台词。
 

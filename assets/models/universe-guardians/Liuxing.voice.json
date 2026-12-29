@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Liuxing-Reference.wav",
+    "referenceText": "这次，我一定会抓住你的！"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Liuxing-Reference.wav",
+    "referenceText": "这次，我一定会抓住你的！"
+  }
+}

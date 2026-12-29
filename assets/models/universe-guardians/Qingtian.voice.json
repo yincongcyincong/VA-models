@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Qingtian-Reference.wav",
+    "referenceText": "终于完成了，我的最新发明！"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Qingtian-Reference.wav",
+    "referenceText": "终于完成了，我的最新发明！"
+  }
+}

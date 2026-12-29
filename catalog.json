@@ -138,6 +138,66 @@
     "rigged": true
   },
   {
+    "id": "fengbao",
+    "label": "风暴",
+    "file": "assets/models/universe-guardians/Fengbao.vrm",
+    "size": 6970368,
+    "sha256": "ed11609c0c2077ebbd13a5fad617dc0859e195935a4912b4bcaacfc3933adf35",
+    "mouthSync": true,
+    "format": "vrm",
+    "rigged": true
+  },
+  {
+    "id": "shandian",
+    "label": "闪电",
+    "file": "assets/models/universe-guardians/Shandian.vrm",
+    "size": 5968960,
+    "sha256": "d1b6a709c7742ba537a85f4ae572faa698e9834f8ccf7e4cac322f89a8c14c64",
+    "mouthSync": true,
+    "format": "vrm",
+    "rigged": true
+  },
+  {
+    "id": "caihong",
+    "label": "彩虹",
+    "file": "assets/models/universe-guardians/Caihong.vrm",
+    "size": 7368868,
+    "sha256": "498f81ecd4e07b8c0b3d6d798aab8d3b5bbb02376ea43b4eaa53929086f2d4ea",
+    "mouthSync": true,
+    "format": "vrm",
+    "rigged": true
+  },
+  {
+    "id": "liuxing",
+    "label": "流星",
+    "file": "assets/models/universe-guardians/Liuxing.vrm",
+    "size": 7433104,
+    "sha256": "11d9541a9d60243f36a089940952d51461c29c70a84e8ca5163b7a6c90e92f5f",
+    "mouthSync": true,
+    "format": "vrm",
+    "rigged": true
+  },
+  {
+    "id": "pili",
+    "label": "霹雳",
+    "file": "assets/models/universe-guardians/Pili.vrm",
+    "size": 7649104,
+    "sha256": "1a6fb5e93c1ce2b4e8a2fd569eff7eb3d1fdf0a1606f4e4a354a5f970a42bbf2",
+    "mouthSync": true,
+    "format": "vrm",
+    "rigged": true
+  },
+  {
+    "id": "qingtian",
+    "label": "晴天",
+    "file": "assets/models/universe-guardians/Qingtian.vrm",
+    "size": 7601504,
+    "sha256": "598bd5ec4f89595cba64145c9f3d3c664ac2d77d254388c1d2785fee6a820edf",
+    "mouthSync": true,
+    "format": "vrm",
+    "rigged": true
+  },
+  {
     "id": "13_DeepSeek泳装混元_V3",
     "label": "DeepSeek泳装混元 V3",
     "file": "assets/optional-models/deepseek-hunyuan-v3/DeepSeek-Swimwear-Hunyuan-V3.vrm",

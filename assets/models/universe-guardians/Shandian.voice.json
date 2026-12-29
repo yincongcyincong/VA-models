@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Shandian-Reference.wav",
+    "referenceText": "我的梦想是成为宇宙摇滚歌王，需要坚持三万六千五百天。"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Shandian-Reference.wav",
+    "referenceText": "我的梦想是成为宇宙摇滚歌王，需要坚持三万六千五百天。"
+  }
+}

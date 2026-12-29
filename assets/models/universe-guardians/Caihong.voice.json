@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Caihong-Reference.wav",
+    "referenceText": "学无止境，我还有很多不了解的东西呢，这不科学啊！"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Caihong-Reference.wav",
+    "referenceText": "学无止境，我还有很多不了解的东西呢，这不科学啊！"
+  }
+}

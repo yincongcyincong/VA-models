@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Fengbao-Reference.wav",
+    "referenceText": "宇宙护卫队，出发！"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Fengbao-Reference.wav",
+    "referenceText": "宇宙护卫队，出发！"
+  }
+}
