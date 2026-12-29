@@ -1,5 +1,7 @@
 # VA 角色模型库
 
+**简体中文** · [English](README.en.md)
+
 在 [VA 桌面端](https://github.com/yincongcyincong/VA) 打开「设置 → 模型库」，选择角色后点击「下载并预览」或「下载并使用」。如果已下载 VRM 或 GLB 文件，点击「预览本机文件」即可打开。
 
 <a name="downloads"></a>
