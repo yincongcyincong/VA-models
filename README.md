@@ -231,13 +231,13 @@
 
 #### 彩虹护卫队角色原声参考
 
-寒露、晨曦、白云和危月各附一段角色原声；彩虹沿用上方的 [Caihong-Reference.wav](assets/models/universe-guardians/Caihong-Reference.wav)。四段新录音来自《彩虹护卫队》的官方短片、预告和第一集，经 HDemucs 分离人声后按台词裁剪，时长为 2.71 至 5.03 秒。默认使用 ZipVoice，切换到 CosyVoice2 时共用同一份录音和台词。
+寒露、晨曦、白云和危月各附一段角色原声；彩虹沿用上方的 [Caihong-Reference.wav](assets/models/universe-guardians/Caihong-Reference.wav)。四段录音来自《彩虹护卫队》的官方短片、预告和第一集。分离人声后，按台词裁剪并减弱背景歌声和串音，每段长 2.16 至 3.71 秒。默认使用 ZipVoice，切换到 CosyVoice2 时共用同一份录音和台词。
 
 | 角色 | 参考录音 | 台词 | 原视频片段 |
 | --- | --- | --- | --- |
 | 寒露 | [WAV](assets/models/universe-guardians/Hanlu-Reference.wav?raw=true) · [Voice JSON](assets/models/universe-guardians/Hanlu.voice.json?raw=true) | 哇，好先进的设备！ | [当宇宙护卫队基地闯入四位神秘公主……](https://www.bilibili.com/video/BV1xmKn6pEv2) 约 0:19–0:22 |
-| 晨曦 | [WAV](assets/models/universe-guardians/Chenxi-Reference.wav?raw=true) · [Voice JSON](assets/models/universe-guardians/Chenxi.voice.json?raw=true) | 欢迎光临，晨曦为您服务。要不要试试这件衣服？ | [欢迎光临晨曦的服装店！](https://www.bilibili.com/video/BV1byxsegET2) 约 0:00–0:05 |
-| 白云 | [WAV](assets/models/universe-guardians/Baiyun-Reference.wav?raw=true) · [Voice JSON](assets/models/universe-guardians/Baiyun.voice.json?raw=true) | 爸爸，不要这么说。在我心里，你是天底下最好的爸爸。 | [白云用童年回忆唤醒爸爸](https://www.bilibili.com/video/BV18oxa6yEDY) 约 0:13–0:18 |
+| 晨曦 | [WAV](assets/models/universe-guardians/Chenxi-Reference.wav?raw=true) · [Voice JSON](assets/models/universe-guardians/Chenxi.voice.json?raw=true) | 欢迎光临，晨曦为您服务。 | [欢迎光临晨曦的服装店！](https://www.bilibili.com/video/BV1byxsegET2) 约 0:00–0:02 |
+| 白云 | [WAV](assets/models/universe-guardians/Baiyun-Reference.wav?raw=true) · [Voice JSON](assets/models/universe-guardians/Baiyun.voice.json?raw=true) | 在我心里，你是天底下最好的爸爸。 | [白云用童年回忆唤醒爸爸](https://www.bilibili.com/video/BV18oxa6yEDY) 约 0:15–0:18 |
 | 危月 | [WAV](assets/models/universe-guardians/Weiyue-Reference.wav?raw=true) · [Voice JSON](assets/models/universe-guardians/Weiyue.voice.json?raw=true) | 恭喜你，获得了控制黑暗能量的能力。 | [彩虹护卫队第一集](https://www.bilibili.com/video/BV14L1pYcEUx) 约 3:30–3:34 |
 
 处理与质检记录见 [docs/rainbow-guard-voice-references.md](docs/rainbow-guard-voice-references.md)。

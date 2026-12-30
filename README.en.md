@@ -247,13 +247,13 @@ These six clips come from official trailers and promos. After vocal isolation, n
 
 #### Rainbow Guardians voice clips
 
-Hanlu, Chenxi, Baiyun and Weiyue each have a reference clip; Caihong reuses the [Caihong-Reference.wav](assets/models/universe-guardians/Caihong-Reference.wav). The four new clips come from official Rainbow Guardians shorts, a trailer and episode 1. After HDemucs vocal isolation and trimming they run from 2.71 to 5.03 seconds. ZipVoice is the default. CosyVoice2 uses the same audio and transcripts.
+Hanlu, Chenxi, Baiyun and Weiyue each have a reference clip; Caihong reuses the [Caihong-Reference.wav](assets/models/universe-guardians/Caihong-Reference.wav). The four new clips come from official Rainbow Guardians shorts, a trailer and episode 1. After vocal separation, trimming and cleanup to reduce background singing and overlapping voices, the clips run from 2.16 to 3.71 seconds. ZipVoice is the default. CosyVoice2 uses the same audio and transcripts.
 
 | Character | Files | Original Mandarin transcript | Source and approximate time |
 | --- | --- | --- | --- |
 | Hanlu | [WAV](assets/models/universe-guardians/Hanlu-Reference.wav?raw=true) · [JSON](assets/models/universe-guardians/Hanlu.voice.json?raw=true) | 哇，好先进的设备！ | [Four mysterious princesses visit the base](https://www.bilibili.com/video/BV1xmKn6pEv2) 0:19–0:22 |
-| Chenxi | [WAV](assets/models/universe-guardians/Chenxi-Reference.wav?raw=true) · [JSON](assets/models/universe-guardians/Chenxi.voice.json?raw=true) | 欢迎光临，晨曦为您服务。要不要试试这件衣服？ | [Welcome to Chenxi's clothing shop](https://www.bilibili.com/video/BV1byxsegET2) 0:00–0:05 |
-| Baiyun | [WAV](assets/models/universe-guardians/Baiyun-Reference.wav?raw=true) · [JSON](assets/models/universe-guardians/Baiyun.voice.json?raw=true) | 爸爸，不要这么说。在我心里，你是天底下最好的爸爸。 | [Baiyun wakes her father with a childhood memory](https://www.bilibili.com/video/BV18oxa6yEDY) 0:13–0:18 |
+| Chenxi | [WAV](assets/models/universe-guardians/Chenxi-Reference.wav?raw=true) · [JSON](assets/models/universe-guardians/Chenxi.voice.json?raw=true) | 欢迎光临，晨曦为您服务。 | [Welcome to Chenxi's clothing shop](https://www.bilibili.com/video/BV1byxsegET2) 0:00–0:02 |
+| Baiyun | [WAV](assets/models/universe-guardians/Baiyun-Reference.wav?raw=true) · [JSON](assets/models/universe-guardians/Baiyun.voice.json?raw=true) | 在我心里，你是天底下最好的爸爸。 | [Baiyun wakes her father with a childhood memory](https://www.bilibili.com/video/BV18oxa6yEDY) 0:15–0:18 |
 | Weiyue | [WAV](assets/models/universe-guardians/Weiyue-Reference.wav?raw=true) · [JSON](assets/models/universe-guardians/Weiyue.voice.json?raw=true) | 恭喜你，获得了控制黑暗能量的能力。 | [Rainbow Guardians episode 1](https://www.bilibili.com/video/BV14L1pYcEUx) 3:30–3:34 |
 
 See [audio processing and quality checks](docs/rainbow-guard-voice-references.md).

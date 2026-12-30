@@ -69,13 +69,13 @@
 
 寒露、晨曦、白云和危月各附一段供 VA 音色合成使用的参考录音，取自《彩虹护卫队》官方短片、预告和第一集的公开剪辑；配音表演及录音的权利归原权利人，仅供个人非商用参考。彩虹沿用 [Caihong-Reference.wav](universe-guardians/Caihong-Reference.wav)。
 
-每段先用 HDemucs（htdemucs）对原混音做两轨分离并取人声轨，再按台词起止裁剪，加 12 ms 淡入淡出、去除直流分量并把 RMS 归一到约 −18 dBFS（峰值上限 0.92），保存为 24 kHz 单声道 16-bit PCM WAV。处理与质检记录见 [docs/rainbow-guard-voice-references.md](../../docs/rainbow-guard-voice-references.md)。
+先用 HDemucs 分离人声，再用 DNS64 降噪，按台词裁剪并减弱背景歌声和串音。四段录音均为 24 kHz 单声道、16 位 PCM WAV，均方根电平约为 −18 dBFS。处理与质检记录见 [docs/rainbow-guard-voice-references.md](../../docs/rainbow-guard-voice-references.md)。
 
-| 角色 | 参考录音（2.71–5.03 秒） | 原视频与位置 | 台词 |
+| 角色 | 参考录音（2.16–3.71 秒） | 原视频与位置 | 台词 |
 | --- | --- | --- | --- |
 | 寒露 | [Hanlu-Reference.wav](universe-guardians/Hanlu-Reference.wav) · [Hanlu.voice.json](universe-guardians/Hanlu.voice.json) | [BV1xmKn6pEv2](https://www.bilibili.com/video/BV1xmKn6pEv2) 约 0:19–0:22 | 哇，好先进的设备！ |
-| 晨曦 | [Chenxi-Reference.wav](universe-guardians/Chenxi-Reference.wav) · [Chenxi.voice.json](universe-guardians/Chenxi.voice.json) | [BV1byxsegET2](https://www.bilibili.com/video/BV1byxsegET2) 约 0:00–0:05 | 欢迎光临，晨曦为您服务。要不要试试这件衣服？ |
-| 白云 | [Baiyun-Reference.wav](universe-guardians/Baiyun-Reference.wav) · [Baiyun.voice.json](universe-guardians/Baiyun.voice.json) | [BV18oxa6yEDY](https://www.bilibili.com/video/BV18oxa6yEDY) 约 0:13–0:18 | 爸爸，不要这么说。在我心里，你是天底下最好的爸爸。 |
+| 晨曦 | [Chenxi-Reference.wav](universe-guardians/Chenxi-Reference.wav) · [Chenxi.voice.json](universe-guardians/Chenxi.voice.json) | [BV1byxsegET2](https://www.bilibili.com/video/BV1byxsegET2) 约 0:00–0:02 | 欢迎光临，晨曦为您服务。 |
+| 白云 | [Baiyun-Reference.wav](universe-guardians/Baiyun-Reference.wav) · [Baiyun.voice.json](universe-guardians/Baiyun.voice.json) | [BV18oxa6yEDY](https://www.bilibili.com/video/BV18oxa6yEDY) 约 0:15–0:18 | 在我心里，你是天底下最好的爸爸。 |
 | 危月 | [Weiyue-Reference.wav](universe-guardians/Weiyue-Reference.wav) · [Weiyue.voice.json](universe-guardians/Weiyue.voice.json) | [BV14L1pYcEUx](https://www.bilibili.com/video/BV14L1pYcEUx) 约 3:30–3:34 | 恭喜你，获得了控制黑暗能量的能力。 |
 
 每个 `.voice.json` 的 ZipVoice 和 CosyVoice2 两项都使用同一段录音，参考文本为表中的台词。

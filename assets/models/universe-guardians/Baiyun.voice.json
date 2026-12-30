@@ -2,10 +2,10 @@
   "provider": "zipvoice",
   "zipvoice": {
     "referenceAudio": "Baiyun-Reference.wav",
-    "referenceText": "爸爸，不要这么说。在我心里，你是天底下最好的爸爸。"
+    "referenceText": "在我心里，你是天底下最好的爸爸。"
   },
   "cosyvoice2": {
     "referenceAudio": "Baiyun-Reference.wav",
-    "referenceText": "爸爸，不要这么说。在我心里，你是天底下最好的爸爸。"
+    "referenceText": "在我心里，你是天底下最好的爸爸。"
   }
 }
