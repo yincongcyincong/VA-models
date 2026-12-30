@@ -290,15 +290,15 @@
     "label": "银月",
     "file": "assets/models/yin-yue/Yin-Yue.vrm",
     "size": 42421604,
-    "sha256": "b9342debcf967884b5600a642ba8151ae0a1c9d3d06363ad964da11dd80f68e4",
+    "sha256": "b8b0b976fedd3a8f929764ca184e8f4abfe6a4db98e6f8c4433f08b83fae647f",
     "mouthSync": true
   },
   {
     "id": "song-yu",
     "label": "宋玉",
     "file": "assets/models/song-yu/Song-Yu.vrm",
-    "size": 41730488,
-    "sha256": "53ca6ca157f7f95e54f1309fc97b408292201241205be686f931a339e7592fb6",
+    "size": 40484564,
+    "sha256": "4ad0d80c8c270f2b386db197c1403dd7fb2361f4c2de9f3610cec5b33c156548",
     "mouthSync": true
   },
   {
