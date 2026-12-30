@@ -506,7 +506,7 @@ Each row shows the available outfits for one character. Click a portrait to enla
 
 #### Fanren voice clips
 
-Ten characters have voice clips from the animated series in the standard outfit column. Both versions of Zi Ling use the same line. The clips run from 4.50 to 9.25 seconds after vocal isolation with HDemucs and trimming. ZipVoice is the default, and CosyVoice2 uses the same recording. For swimwear and pearl lace outfits, select the character’s recording manually in VA’s voice settings. [Audio processing and quality checks](docs/fanren-voice-references.md).
+Ten characters have voice clips from the animated series in the standard outfit column. Both versions of Zi Ling use the same line. The clips run from 4.50 to 9.03 seconds after vocal isolation with HDemucs and trimming. ZipVoice is the default, and CosyVoice2 uses the same recording. For swimwear and pearl lace outfits, select the character’s recording manually in VA’s voice settings. [Audio processing and quality checks](docs/fanren-voice-references.md).
 
 | Character | Files | Original Mandarin transcript | Source and approximate time |
 | --- | --- | --- | --- |
@@ -538,6 +538,8 @@ Ten characters have voice clips from the animated series in the standard outfit 
 <a name="voice-reference-audio"></a>
 
 ## Voice setup
+
+[Voice reference editing and quality checks, with a Madam Lu example (in Chinese)](docs/voice-processing.md)
 
 Every character with a voice settings file supports **ZipVoice** and **CosyVoice2**. You can switch engines in VA without editing JSON.
 

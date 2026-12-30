@@ -143,7 +143,7 @@
 
 每段录音先用 HDemucs（htdemucs）对原混音做两轨分离并取人声轨，再按台词起止裁剪，加 12 ms 淡入淡出、去除直流分量并把 RMS 归一到约 −18 dBFS（峰值不超过 0.92），保存为 24 kHz 单声道 16-bit PCM WAV。作为检查，对初次分离后的 WAV 再次做 HDemucs 分离，被分出的伴奏轨电平比人声低约 26–49 dB。
 
-| 角色 | 参考录音（4.50–9.25 秒） | 原视频与位置 | 台词 |
+| 角色 | 参考录音（4.50–9.03 秒） | 原视频与位置 | 台词 |
 | --- | --- | --- | --- |
 | 紫灵 | [Ziling-Reference.wav](zi-ling/Ziling-Reference.wav) · [Ziling.voice.json](zi-ling/Ziling.voice.json) | [BV1VBWC6zExE](https://www.bilibili.com/video/BV1VBWC6zExE) 约 2:03–2:09 | 还要多谢韩兄助我稳固道心，紫灵自有分寸，请韩兄放心吧。 |
 | 银月 | [Yin-Yue-Reference.wav](yin-yue/Yin-Yue-Reference.wav) · [Yin-Yue.voice.json](yin-yue/Yin-Yue.voice.json) | [BV1JYJp6mEkk](https://www.bilibili.com/video/BV1JYJp6mEkk) 约 0:46–0:52 | 这掩月宗欺人太甚！主人，我们去砸场子救人吧！ |
