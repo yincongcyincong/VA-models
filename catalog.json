@@ -273,16 +273,16 @@
     "id": "zi-ling",
     "label": "紫灵",
     "file": "assets/models/zi-ling/Ziling.vrm",
-    "size": 37262524,
-    "sha256": "5a396ba7bb9be19f6a510a410ac4f4baa733a7d59d4e33fbf691fe9bea8b655e",
+    "size": 36453568,
+    "sha256": "da699056f66b7edf15135228169c2484c523b91c40d7ed08a955b4bc4e154f14",
     "mouthSync": true
   },
   {
     "id": "zi-ling-white",
     "label": "紫灵 · 白衣",
     "file": "assets/models/zi-ling-white/Ziling-White.vrm",
-    "size": 35726328,
-    "sha256": "1c906f110438daf6efafae982467db9ef12ac44b6a4410ff33a37cff0fb3f461",
+    "size": 34775996,
+    "sha256": "7bdc1adf377e4ef96fbdfd861c1d3379093bc013958522b16a224d19baa2a91e",
     "mouthSync": true
   },
   {
