@@ -273,40 +273,40 @@
     "id": "zi-ling",
     "label": "紫灵",
     "file": "assets/models/zi-ling/Ziling.vrm",
-    "size": 43314112,
-    "sha256": "b59ac4661f5bc6cdef5501301970c90e162933c7a90c10db8538479b4f00767e",
+    "size": 43333732,
+    "sha256": "b1b27d0b5feb73da2d84a7948c08b527e88228ff54ade8b548a7b336d074e88f",
     "mouthSync": true
   },
   {
     "id": "zi-ling-white",
     "label": "紫灵 · 白衣",
     "file": "assets/models/zi-ling-white/Ziling-White.vrm",
-    "size": 36175036,
-    "sha256": "9f0028c464278704d93ec8d089a33210051e7230a4120d172218d8577780e81b",
+    "size": 36199148,
+    "sha256": "0d89aa2c184333aa9035dee433d04ded7e13aca36cf985a4bb230932dc8f5d5b",
     "mouthSync": true
   },
   {
     "id": "yin-yue",
     "label": "银月",
     "file": "assets/models/yin-yue/Yin-Yue.vrm",
-    "size": 42400512,
-    "sha256": "1e9570166cd0ef93edfd7f7f34d3ef9a89af2c7d0297d47557f51670aa050dd9",
+    "size": 42421604,
+    "sha256": "b9342debcf967884b5600a642ba8151ae0a1c9d3d06363ad964da11dd80f68e4",
     "mouthSync": true
   },
   {
     "id": "song-yu",
     "label": "宋玉",
     "file": "assets/models/song-yu/Song-Yu.vrm",
-    "size": 41709388,
-    "sha256": "ccce84319e4e8a3ddd6ca0ca7fe671ec2a2c12b036828dc49a57afa0f4dd9e59",
+    "size": 41730488,
+    "sha256": "53ca6ca157f7f95e54f1309fc97b408292201241205be686f931a339e7592fb6",
     "mouthSync": true
   },
   {
     "id": "nangong-wan",
     "label": "南宫婉",
     "file": "assets/models/nangong-wan/Nangong-Wan.vrm",
-    "size": 45652492,
-    "sha256": "eb16133d4ca45343a4c94c89ab8268ee66f65f7acea4d61410ec59fc9d4d1613",
+    "size": 45673580,
+    "sha256": "e38c72146b71283cf5ede3718085fa623375b906cc1612007c5c82e24f61b3a8",
     "mouthSync": true
   },
   {
@@ -321,40 +321,40 @@
     "id": "mei-ning",
     "label": "梅凝",
     "file": "assets/models/mei-ning/Mei-Ning.vrm",
-    "size": 41362840,
-    "sha256": "397545cd96d19eca946a14888faa7182a5febd613bc4f475da07f1c08dd5d7f8",
+    "size": 41383840,
+    "sha256": "c45b0ccff40fb712cfa40a10d806999ec062b770e926c62bd8b9476fa0d0b336",
     "mouthSync": true
   },
   {
     "id": "nangong-que",
     "label": "南宫阙",
     "file": "assets/models/nangong-que/Nangong-Que.vrm",
-    "size": 37088244,
-    "sha256": "fe2c4362a2d4a43f5b31208c2ff75d0403105508af834268345a61162d12152d",
+    "size": 37107792,
+    "sha256": "47847373eb9818de66ad7985d10540c2fc31e935616a9a332d050f19cddaf88a",
     "mouthSync": true
   },
   {
     "id": "feng-bing",
     "label": "凤冰",
     "file": "assets/models/feng-bing/Feng-Bing.vrm",
-    "size": 37072300,
-    "sha256": "9ff5ed6a0d2896dd9fe545d8eb9eb51dd7cd45f588f775d641c5811e4944d707",
+    "size": 37091824,
+    "sha256": "7f2d89386784fcf34525c70ed7d40b675e1a910fda44a85a2f2bba9ac88a2798",
     "mouthSync": true
   },
   {
     "id": "bai-ning",
     "label": "白凝",
     "file": "assets/models/bai-ning/Bai-Ning.vrm",
-    "size": 41318116,
-    "sha256": "4af4dc618561a56daaa2d2ebe263d137c7ab7b2d1776681625eac9f8747ae324",
+    "size": 41338256,
+    "sha256": "774db323a432f5427f6c62a8d888ffeb78a3d591c803bf05c99bea2ba427d761",
     "mouthSync": true
   },
   {
     "id": "lu-furen",
     "label": "陆夫人",
     "file": "assets/models/lu-furen/Lu-Furen.vrm",
-    "size": 50216980,
-    "sha256": "ee75d58adf69ea031cd72188a420867ad178119c53b39e8ed4630298daa2e870",
+    "size": 50235772,
+    "sha256": "881c15bf7a5b3b99ff334f8af37ef5b1e1865ff026226080bc96f816f287b9f5",
     "mouthSync": true
   },
   {
