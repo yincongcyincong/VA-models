@@ -305,16 +305,16 @@
     "id": "nangong-wan",
     "label": "南宫婉",
     "file": "assets/models/nangong-wan/Nangong-Wan.vrm",
-    "size": 37773540,
-    "sha256": "f9ef2c65096dfe9669f3e4bbbc2fb5be9caa426ea17b43b2294668d03fffe5b8",
+    "size": 38743012,
+    "sha256": "1a9fedfe84e58f0c0260a5091c645d74b7563cac18d9fbd8898bb2e4c1188696",
     "mouthSync": true
   },
   {
     "id": "mu-peiling",
     "label": "慕沛灵",
     "file": "assets/models/mu-peiling/Mu-Peiling.vrm",
-    "size": 34032276,
-    "sha256": "3a58f461f35bfc53bc8dadb5e26bb11faee1b458db6326ea6a43ace796f8de94",
+    "size": 34942368,
+    "sha256": "e3744d1588a836d35e07949d2e3b84b4a5de3bcfce8f5270d32caca603bfe421",
     "mouthSync": true
   },
   {
