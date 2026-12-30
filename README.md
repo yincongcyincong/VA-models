@@ -481,11 +481,20 @@
   </tr>
   <tr>
     <th scope="row" width="10%">陆夫人</th>
-    <td align="center" valign="top" colspan="3">
-      <a href="assets/fronts/lu-furen.jpg"><img src="assets/fronts/lu-furen.jpg" alt="陆夫人 · 正面" height="280"></a>
-      <a href="assets/models/lu-furen/Preview.jpg"><img src="assets/models/lu-furen/Preview.jpg" alt="陆夫人 · 多角度" height="280"></a><br>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/lu-furen.jpg"><img src="assets/fronts/lu-furen.jpg" alt="陆夫人 · 正面" width="242"></a><br>
       黑金长袍与面纱<br>
-      <a href="assets/models/lu-furen/Lu-Furen.vrm?raw=true">下载 VRM</a> · <a href="assets/models/lu-furen/Preview.jpg">多角度</a>
+      <a href="assets/models/lu-furen/Lu-Furen.vrm?raw=true">下载 VRM</a> · <a href="assets/models/lu-furen/Preview.jpg">多角度</a><br><a href="assets/models/lu-furen/Lu-Furen-Reference.wav?raw=true">参考录音</a> · <a href="assets/models/lu-furen/Lu-Furen.voice.json?raw=true">音色配置</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/lu-furen-swim.jpg"><img src="assets/fronts/lu-furen-swim.jpg" alt="陆夫人 · 泳装 · 碧海鎏金 · 正面" width="242"></a><br>
+      碧海鎏金<br>
+      <a href="assets/optional-models/swimwear/Lu-Furen-Swim.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/swimwear/Lu-Furen-Swim.jpg">多角度</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/lu-furen-lace.jpg"><img src="assets/fronts/lu-furen-lace.jpg" alt="陆夫人 · 珍珠蕾丝 · 曜黑 · 正面" width="242"></a><br>
+      曜黑<br>
+      <a href="assets/optional-models/pearl-lace/Lu-Furen-Pearl.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/pearl-lace/Lu-Furen-Pearl.jpg">多角度</a>
     </td>
   </tr>
 </table>
@@ -512,10 +521,10 @@
 <details>
 <summary>造型与动作说明</summary>
 
-- 九位角色的泳装与珍珠蕾丝内衣共用各自的头部、身体比例和骨架，支持眨眼、说话口型与带脚步的舞蹈。
-- 九位角色的两套换装都按各自的脸部肤色调整了肩颈和身体，并修整了下颌两侧与脖子的衔接。点击「多角度」可查看正面、斜侧面和侧面的近景。
+- 十位角色的泳装与珍珠蕾丝内衣共用各自的头部、身体比例和骨架，支持眨眼、说话口型与带脚步的舞蹈。
+- 十位角色的两套换装都按各自的脸部肤色调整了肩颈和身体，并修整了下颌两侧与脖子的衔接。点击「多角度」可查看正面、斜侧面和侧面的近景。
 - 青衣宋玉、紫衣紫灵与银月的常服使用混元四视图重建。宋玉的前臂从侧面看更接近自然下垂。
-- 有换装的九位角色共 28 款模型，使用同一套手型，每只手有 15 个手指关节。常服版按袖口和前臂比例调整手腕，翻掌时袖口跟随前臂转动。
+- 十位角色的 20 款换装模型使用同一套手型，每只手有 15 个手指关节。常服版按袖口和前臂比例调整手腕，翻掌时袖口跟随前臂转动。
 - 白衣紫灵的下巴更圆润，颈部与腰臀的侧面轮廓更纤细。
 - 凤冰的上颈收窄，白凝保留了修正后的鼻梁和耳前肤色。梅凝和南宫婉的长发适配了换装骨架。
 

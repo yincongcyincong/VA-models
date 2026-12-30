@@ -486,11 +486,20 @@ Each row shows the available outfits for one character. Click a portrait to enla
   </tr>
   <tr>
     <th scope="row" width="10%">Madam Lu</th>
-    <td align="center" valign="top" colspan="3">
-      <a href="assets/fronts/lu-furen.jpg"><img src="assets/fronts/lu-furen.jpg" alt="Madam Lu · Front view" height="280"></a>
-      <a href="assets/models/lu-furen/Preview.jpg"><img src="assets/models/lu-furen/Preview.jpg" alt="Madam Lu · More angles" height="280"></a><br>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/lu-furen.jpg"><img src="assets/fronts/lu-furen.jpg" alt="Madam Lu · Front view" width="242"></a><br>
       Black and gold robes with a veil<br>
-      <a href="assets/models/lu-furen/Lu-Furen.vrm?raw=true">Download VRM</a> · <a href="assets/models/lu-furen/Preview.jpg">More angles</a>
+      <a href="assets/models/lu-furen/Lu-Furen.vrm?raw=true">Download VRM</a> · <a href="assets/models/lu-furen/Preview.jpg">More angles</a><br><a href="assets/models/lu-furen/Lu-Furen-Reference.wav?raw=true">Reference audio</a> · <a href="assets/models/lu-furen/Lu-Furen.voice.json?raw=true">Voice settings</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/lu-furen-swim.jpg"><img src="assets/fronts/lu-furen-swim.jpg" alt="Madam Lu · Swimwear · Teal and gold · Front view" width="242"></a><br>
+      Teal and gold<br>
+      <a href="assets/optional-models/swimwear/Lu-Furen-Swim.vrm?raw=true">Download VRM</a> · <a href="assets/optional-models/swimwear/Lu-Furen-Swim.jpg">More angles</a>
+    </td>
+    <td align="center" valign="top" width="30%">
+      <a href="assets/fronts/lu-furen-lace.jpg"><img src="assets/fronts/lu-furen-lace.jpg" alt="Madam Lu · Pearl lace · Onyx black · Front view" width="242"></a><br>
+      Onyx black<br>
+      <a href="assets/optional-models/pearl-lace/Lu-Furen-Pearl.vrm?raw=true">Download VRM</a> · <a href="assets/optional-models/pearl-lace/Lu-Furen-Pearl.jpg">More angles</a>
     </td>
   </tr>
 </table>
@@ -510,7 +519,7 @@ Ten characters have voice clips from the animated series in the standard outfit 
 | Nangong Que | [WAV](assets/models/nangong-que/Nangong-Que-Reference.wav?raw=true) · [JSON](assets/models/nangong-que/Nangong-Que.voice.json?raw=true) | 吴鹏，你可知自己在说什么？本宗主岂是那种、那种可随意交易的女子！ | [Nangong Que’s bargain](https://www.bilibili.com/video/BV1e6Ks6CE8Q) 1:36–1:44 |
 | Feng Bing | [WAV](assets/models/feng-bing/Feng-Bing-Reference.wav?raw=true) · [JSON](assets/models/feng-bing/Feng-Bing.voice.json?raw=true) | 想必这位就是声名鹊起的韩道友吧？ | [Feng Bing’s debut](https://www.bilibili.com/video/BV1Wtxr6xETQ) 0:26–0:32 |
 | Bai Ning | [WAV](assets/models/bai-ning/Bai-Ning-Reference.wav?raw=true) · [JSON](assets/models/bai-ning/Bai-Ning.voice.json?raw=true) | 我还真以为至阳师兄是个榆木疙瘩，没想到还是能解风情。 | [Bai Ning questions her senior](https://www.bilibili.com/video/BV1zASEzoE72) 1:12–1:19 |
-| Lu Furen | [WAV](assets/models/lu-furen/Lu-Furen-Reference.wav?raw=true) · [JSON](assets/models/lu-furen/Lu-Furen.voice.json?raw=true) | 只是天哭长老身死，这笔账，我宗总是要讨个说法的。 | [Lu Furen appears](https://www.bilibili.com/video/BV1waxr6XEbn) 2:08–2:17 |
+| Madam Lu | [WAV](assets/models/lu-furen/Lu-Furen-Reference.wav?raw=true) · [JSON](assets/models/lu-furen/Lu-Furen.voice.json?raw=true) | 只是天哭长老身死，这笔账，我宗总是要讨个说法的。 | [Lu Furen appears](https://www.bilibili.com/video/BV1waxr6XEbn) 2:08–2:17 |
 
 [Swimwear and sandals](assets/optional-models/swimwear/) · [Pearl lace and matching stockings](assets/optional-models/pearl-lace/) · [Making Zi Ling’s white robes](docs/hunyuan3d-ziling-white.md) · [Character sources and credits](assets/models/ATTRIBUTION.md)
 
@@ -520,7 +529,7 @@ Ten characters have voice clips from the animated series in the standard outfit 
 - Each character’s swimwear and pearl lace versions share the same head, proportions, and skeleton. Both support blinking, lip sync, and dance steps.
 - On both outfits, the shoulders, neck, and body match the character’s complexion. The jawline blends into the neck on both sides. Select **More angles** for close-ups from the front, three-quarter view, and side.
 - The standard outfits for Song Yu in teal, Zi Ling in purple, and Yin Yue were reconstructed from four views with Hunyuan. Song Yu’s forearms hang more naturally in profile.
-- The 28 models for the nine characters with alternate outfits share a hand design with 15 finger joints per hand. On the standard outfits, the wrists fit the cuffs and forearms, and the cuffs rotate with the forearms as the palms turn.
+- All 20 swimwear and pearl lace models share a hand design with 15 finger joints per hand. On the standard outfits, the wrists fit the cuffs and forearms, and the cuffs rotate with the forearms as the palms turn.
 - Zi Ling in white has a rounder chin and a slimmer neck, waist, and hip profile.
 - Feng Bing has a narrower upper neck. Bai Ning retains the corrected nose bridge and skin tone in front of her ears. Mei Ning’s and Nangong Wan’s long hair fits the alternate outfit rigs.
 

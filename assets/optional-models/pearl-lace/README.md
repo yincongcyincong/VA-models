@@ -54,6 +54,13 @@
       <a href="Bai-Ning-Pearl.vrm?raw=true">下载 VRM</a> · <a href="Bai-Ning-Pearl.jpg">多角度</a>
     </td>
   </tr>
+  <tr>
+    <td align="center" colspan="3">
+      <a href="Lu-Furen-Pearl.jpg"><img src="../../fronts/lu-furen-lace.jpg" alt="陆夫人 · 珍珠蕾丝 · 曜黑" width="240"></a><br>
+      <strong>陆夫人</strong> · 曜黑<br>
+      <a href="Lu-Furen-Pearl.vrm?raw=true">下载 VRM</a> · <a href="Lu-Furen-Pearl.jpg">多角度</a>
+    </td>
+  </tr>
 </table>
 
 在 VA 的「设置 → 模型库 → 预览本机文件」中打开下载的 VRM。macOS 和 Windows 使用同一份文件。[文件大小与 SHA-256](../../../catalog.json)
@@ -104,6 +111,6 @@
 
 ## 署名与来源
 
-- 九位角色的头部来自 VA 用混元制作的[《凡人修仙传》同人模型](../../models/ATTRIBUTION.md)，原作与角色设计归原权利人。
+- 十位角色的头部来自 VA 用混元制作的[《凡人修仙传》同人模型](../../models/ATTRIBUTION.md)，原作与角色设计归原权利人。
 - 身体、蕾丝服装和骨架由 VA 基于 [DeepSeek 珍珠白蕾丝混元 V3](../deepseek-hunyuan-v3/) 改编。上善无形原设，ZipZipPipe 二次设计，ApprenTice 制作原模型。该部分沿用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。[原包署名及许可](../../models/ai-girls/LICENSE.md)
-- 新增六款以宋玉版的混元身体与骨架为基础，适配各自的常服头部、表情、口型、肤色和配色。预览由 VA 渲染。使用范围以各 VRM 内嵌的条款为准。
+- 新增六款以宋玉版的混元身体与骨架为基础，适配各自的常服头部、表情、口型、肤色和配色。陆夫人沿用常服的金冠和面纱，使用按她的比例与肤色调整的白凝换装版身体和骨架。预览由 VA 渲染。使用范围以各 VRM 内嵌的条款为准。

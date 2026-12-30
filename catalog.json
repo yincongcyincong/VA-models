@@ -430,6 +430,14 @@
     "mouthSync": true
   },
   {
+    "id": "lu-furen-swim",
+    "label": "陆夫人 · 泳装 · 碧海鎏金",
+    "file": "assets/optional-models/swimwear/Lu-Furen-Swim.vrm",
+    "size": 34453072,
+    "sha256": "8bf5b0eb200533c556ed759e07c038dabebb67af54d37084d6dcf3d70554206f",
+    "mouthSync": true
+  },
+  {
     "id": "zi-ling-lace",
     "label": "紫灵 · 珍珠蕾丝 · 莓果玫瑰",
     "file": "assets/optional-models/pearl-lace/Ziling-Pearl-Amethyst.vrm",
@@ -499,6 +507,14 @@
     "file": "assets/optional-models/pearl-lace/Bai-Ning-Pearl.vrm",
     "size": 35964208,
     "sha256": "2a214a5e4b92a4d4537590449e3900b470ddd1c6a6500a90817014a7a6d166fd",
+    "mouthSync": true
+  },
+  {
+    "id": "lu-furen-lace",
+    "label": "陆夫人 · 珍珠蕾丝 · 曜黑",
+    "file": "assets/optional-models/pearl-lace/Lu-Furen-Pearl.vrm",
+    "size": 34908548,
+    "sha256": "12398375e00d509ea9a4909f92ac3d07f36590f0f66e3b0c37b98ceafc6f61ba",
     "mouthSync": true
   },
   {
