@@ -8,7 +8,7 @@
 
 ## 模型下载
 
-[AI 娘与 DeepSeek 换装](#ai-girls) · [超级飞侠](#super-wings) · [宇宙护卫队](#universe-guardians) · [安全警长啦咘啦哆](#sheriff-labrador) · [凡人修仙传](#fanren) · [音色使用说明](#voice-reference-audio)
+[AI 娘与 DeepSeek 换装](#ai-girls) · [超级飞侠](#super-wings) · [宇宙护卫队与彩虹护卫队](#universe-guardians) · [安全警长啦咘啦哆](#sheriff-labrador) · [凡人修仙传](#fanren) · [音色使用说明](#voice-reference-audio)
 
 点击角色正面图可查看大图。图片下方提供模型下载链接。需要角色音色时，请一并下载对应的参考录音和音色配置。
 
@@ -154,7 +154,7 @@
 
 <a name="universe-guardians--宇宙护卫队"></a>
 
-### 宇宙护卫队
+### 宇宙护卫队与彩虹护卫队
 
 在 VA 里使用角色动作、眨眼和说话口型时，请下载 VRM。静态 GLB 可用来查看造型和贴图。
 
@@ -196,6 +196,51 @@
 </table>
 
 [六位角色的多角度预览](assets/models/universe-guardians/Preview.jpg) · [VA 动作预览](assets/models/universe-guardians/Actions.jpg) · [晴天与飞行器组合版（静态 GLB）](assets/models/universe-guardians/Qingtian-Cruiser.glb?raw=true)
+
+#### 彩虹护卫队
+
+三位公主手持法杖，危月带有暗能量球。四款 VRM 均支持眨眼、说话口型和肢体动作，并各附一段原声参考；彩虹沿用上方宇宙护卫队的录音。
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <a href="assets/fronts/hanlu.jpg"><img src="assets/fronts/hanlu.jpg" alt="寒露 · 正面" width="220"></a><br>
+      <strong>寒露</strong><br>
+      <a href="assets/models/universe-guardians/Hanlu.vrm?raw=true">下载 VRM</a> · <a href="assets/models/universe-guardians/Hanlu.glb?raw=true">下载静态 GLB</a><br><a href="assets/models/universe-guardians/Hanlu-Reference.wav?raw=true">参考录音</a> · <a href="assets/models/universe-guardians/Hanlu.voice.json?raw=true">音色配置</a>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="assets/fronts/chenxi.jpg"><img src="assets/fronts/chenxi.jpg" alt="晨曦 · 正面" width="220"></a><br>
+      <strong>晨曦</strong><br>
+      <a href="assets/models/universe-guardians/Chenxi.vrm?raw=true">下载 VRM</a> · <a href="assets/models/universe-guardians/Chenxi.glb?raw=true">下载静态 GLB</a><br><a href="assets/models/universe-guardians/Chenxi-Reference.wav?raw=true">参考录音</a> · <a href="assets/models/universe-guardians/Chenxi.voice.json?raw=true">音色配置</a>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="assets/fronts/baiyun.jpg"><img src="assets/fronts/baiyun.jpg" alt="白云 · 正面" width="220"></a><br>
+      <strong>白云</strong><br>
+      <a href="assets/models/universe-guardians/Baiyun.vrm?raw=true">下载 VRM</a> · <a href="assets/models/universe-guardians/Baiyun.glb?raw=true">下载静态 GLB</a><br><a href="assets/models/universe-guardians/Baiyun-Reference.wav?raw=true">参考录音</a> · <a href="assets/models/universe-guardians/Baiyun.voice.json?raw=true">音色配置</a>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="assets/fronts/weiyue.jpg"><img src="assets/fronts/weiyue.jpg" alt="危月 · 正面" width="220"></a><br>
+      <strong>危月</strong><br>
+      <a href="assets/models/universe-guardians/Weiyue.vrm?raw=true">下载 VRM</a> · <a href="assets/models/universe-guardians/Weiyue.glb?raw=true">下载静态 GLB</a><br><a href="assets/models/universe-guardians/Weiyue-Reference.wav?raw=true">参考录音</a> · <a href="assets/models/universe-guardians/Weiyue.voice.json?raw=true">音色配置</a>
+    </td>
+  </tr>
+</table>
+
+[四位角色的六面预览](assets/models/universe-guardians/Rainbow-Preview.jpg) · [VA 动作预览](assets/models/universe-guardians/Rainbow-Actions.jpg)
+
+
+#### 彩虹护卫队角色原声参考
+
+寒露、晨曦、白云和危月各附一段角色原声；彩虹沿用上方的 [Caihong-Reference.wav](assets/models/universe-guardians/Caihong-Reference.wav)。四段新录音来自《彩虹护卫队》的官方短片、预告和第一集，经 HDemucs 分离人声后按台词裁剪，时长为 2.71 至 5.03 秒。默认使用 ZipVoice，切换到 CosyVoice2 时共用同一份录音和台词。
+
+| 角色 | 参考录音 | 台词 | 原视频片段 |
+| --- | --- | --- | --- |
+| 寒露 | [WAV](assets/models/universe-guardians/Hanlu-Reference.wav?raw=true) · [Voice JSON](assets/models/universe-guardians/Hanlu.voice.json?raw=true) | 哇，好先进的设备！ | [当宇宙护卫队基地闯入四位神秘公主……](https://www.bilibili.com/video/BV1xmKn6pEv2) 约 0:19–0:22 |
+| 晨曦 | [WAV](assets/models/universe-guardians/Chenxi-Reference.wav?raw=true) · [Voice JSON](assets/models/universe-guardians/Chenxi.voice.json?raw=true) | 欢迎光临，晨曦为您服务。要不要试试这件衣服？ | [欢迎光临晨曦的服装店！](https://www.bilibili.com/video/BV1byxsegET2) 约 0:00–0:05 |
+| 白云 | [WAV](assets/models/universe-guardians/Baiyun-Reference.wav?raw=true) · [Voice JSON](assets/models/universe-guardians/Baiyun.voice.json?raw=true) | 爸爸，不要这么说。在我心里，你是天底下最好的爸爸。 | [白云用童年回忆唤醒爸爸](https://www.bilibili.com/video/BV18oxa6yEDY) 约 0:13–0:18 |
+| 危月 | [WAV](assets/models/universe-guardians/Weiyue-Reference.wav?raw=true) · [Voice JSON](assets/models/universe-guardians/Weiyue.voice.json?raw=true) | 恭喜你，获得了控制黑暗能量的能力。 | [彩虹护卫队第一集](https://www.bilibili.com/video/BV14L1pYcEUx) 约 3:30–3:34 |
+
+处理与质检记录见 [docs/rainbow-guard-voice-references.md](docs/rainbow-guard-voice-references.md)。
 
 
 #### 宇宙护卫队角色原声参考
@@ -479,6 +524,7 @@
 - 在 **安全警长啦咘啦哆** 中，[啦咘啦哆警长和杜兵警员](assets/models/sheriff-team/)的 ZipVoice 录音由 Kokoro 合成。杜兵警员的 CosyVoice2 录音取自 6.0 秒的动画原声。
 - **凡人修仙传** 的台词、录音和来源见[九位角色的原声参考](#角色原声参考)。
 - **宇宙护卫队** 的六位角色也附有原声参考，台词、录音和来源见[宇宙护卫队角色原声参考](#宇宙护卫队角色原声参考)与[录音处理与质检记录](docs/universe-guardians-voice-references.md)。
+- **彩虹护卫队** 的寒露、晨曦、白云和危月也附有原声参考，台词、录音和来源见[彩虹护卫队角色原声参考](#彩虹护卫队角色原声参考)与[录音处理与质检记录](docs/rainbow-guard-voice-references.md)。
 
 <a name="credits-and-licenses"></a>
 
@@ -486,6 +532,6 @@
 
 AI 娘和 DeepSeek V3 模型采用 CC BY-NC-SA 4.0 许可。详见[AI 娘许可协议](assets/models/ai-girls/LICENSE.md)和[DeepSeek V3 制作说明](assets/optional-models/README.md)。
 
-《超级飞侠》《宇宙护卫队》《安全警长啦咘啦哆》和《凡人修仙传》的角色模型以及晴天的飞行器均为同人作品。《安全警长啦咘啦哆》的角色原型来自宝宝巴士。角色原声的表演及录音权利归原权利人所有。详见[模型署名与来源](assets/models/ATTRIBUTION.md)。
+《超级飞侠》《宇宙护卫队》《彩虹护卫队》《安全警长啦咘啦哆》和《凡人修仙传》的角色模型以及晴天的飞行器均为同人作品。《安全警长啦咘啦哆》的角色原型来自宝宝巴士。角色原声的表演及录音权利归原权利人所有。详见[模型署名与来源](assets/models/ATTRIBUTION.md)。
 
 [模型清单](catalog.json)列出了各模型的文件大小和 SHA-256 校验值。

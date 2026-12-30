@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Chenxi-Reference.wav",
+    "referenceText": "欢迎光临，晨曦为您服务。要不要试试这件衣服？"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Chenxi-Reference.wav",
+    "referenceText": "欢迎光临，晨曦为您服务。要不要试试这件衣服？"
+  }
+}

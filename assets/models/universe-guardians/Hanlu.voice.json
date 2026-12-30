@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Hanlu-Reference.wav",
+    "referenceText": "哇，好先进的设备！"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Hanlu-Reference.wav",
+    "referenceText": "哇，好先进的设备！"
+  }
+}

@@ -8,7 +8,7 @@ Open **Settings → Model Library** in [VA Desktop](https://github.com/yincongcy
 
 ## Download models
 
-[AI Girls and DeepSeek outfits](#ai-girls) · [Super Wings](#super-wings) · [Universe Guardians](#universe-guardians) · [Sheriff Labrador](#sheriff-labrador) · [A Record of a Mortal’s Journey to Immortality](#fanren) · [Voice setup](#voice-reference-audio) · [Credits](#credits-and-licenses)
+[AI Girls and DeepSeek outfits](#ai-girls) · [Super Wings](#super-wings) · [Universe Guardians & Rainbow Guardians](#universe-guardians) · [Sheriff Labrador](#sheriff-labrador) · [A Record of a Mortal’s Journey to Immortality](#fanren) · [Voice setup](#voice-reference-audio) · [Credits](#credits-and-licenses)
 
 Click a portrait to see the full-size image. Use the links below it to download the model. To use a character’s voice, also download the voice settings and all matching audio clips.
 
@@ -156,7 +156,7 @@ The tables below keep the original Mandarin transcripts so you can copy the exac
 
 <a name="universe-guardians--宇宙护卫队"></a>
 
-### Universe Guardians
+### Universe Guardians & Rainbow Guardians
 
 Choose the VRM for movement, blinking, and lip sync in VA. Use the static GLB to inspect the model and textures.
 
@@ -199,6 +199,37 @@ Choose the VRM for movement, blinking, and lip sync in VA. Use the static GLB to
 
 [All six characters from multiple angles](assets/models/universe-guardians/Preview.jpg) · [Actions in VA](assets/models/universe-guardians/Actions.jpg) · [Qingtian with the cruiser (static GLB)](assets/models/universe-guardians/Qingtian-Cruiser.glb?raw=true)
 
+#### Rainbow Guardians
+
+In VA, the three princesses carry their wands and Weiyue carries an energy orb. All four VRMs support gestures, blinking and lip sync, and each has a reference voice clip. Caihong reuses the recording from the Universe Guardians above.
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <a href="assets/fronts/hanlu.jpg"><img src="assets/fronts/hanlu.jpg" alt="Hanlu · Front view" width="220"></a><br>
+      <strong>Hanlu</strong><br>
+      <a href="assets/models/universe-guardians/Hanlu.vrm?raw=true">Download VRM</a> · <a href="assets/models/universe-guardians/Hanlu.glb?raw=true">Static GLB</a><br><a href="assets/models/universe-guardians/Hanlu-Reference.wav?raw=true">Reference audio</a> · <a href="assets/models/universe-guardians/Hanlu.voice.json?raw=true">Voice settings</a>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="assets/fronts/chenxi.jpg"><img src="assets/fronts/chenxi.jpg" alt="Chenxi · Front view" width="220"></a><br>
+      <strong>Chenxi</strong><br>
+      <a href="assets/models/universe-guardians/Chenxi.vrm?raw=true">Download VRM</a> · <a href="assets/models/universe-guardians/Chenxi.glb?raw=true">Static GLB</a><br><a href="assets/models/universe-guardians/Chenxi-Reference.wav?raw=true">Reference audio</a> · <a href="assets/models/universe-guardians/Chenxi.voice.json?raw=true">Voice settings</a>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="assets/fronts/baiyun.jpg"><img src="assets/fronts/baiyun.jpg" alt="Baiyun · Front view" width="220"></a><br>
+      <strong>Baiyun</strong><br>
+      <a href="assets/models/universe-guardians/Baiyun.vrm?raw=true">Download VRM</a> · <a href="assets/models/universe-guardians/Baiyun.glb?raw=true">Static GLB</a><br><a href="assets/models/universe-guardians/Baiyun-Reference.wav?raw=true">Reference audio</a> · <a href="assets/models/universe-guardians/Baiyun.voice.json?raw=true">Voice settings</a>
+    </td>
+    <td align="center" valign="top" width="25%">
+      <a href="assets/fronts/weiyue.jpg"><img src="assets/fronts/weiyue.jpg" alt="Weiyue · Front view" width="220"></a><br>
+      <strong>Weiyue</strong><br>
+      <a href="assets/models/universe-guardians/Weiyue.vrm?raw=true">Download VRM</a> · <a href="assets/models/universe-guardians/Weiyue.glb?raw=true">Static GLB</a><br><a href="assets/models/universe-guardians/Weiyue-Reference.wav?raw=true">Reference audio</a> · <a href="assets/models/universe-guardians/Weiyue.voice.json?raw=true">Voice settings</a>
+    </td>
+  </tr>
+</table>
+
+[Six views per character](assets/models/universe-guardians/Rainbow-Preview.jpg) · [Actions in VA](assets/models/universe-guardians/Rainbow-Actions.jpg)
+
 
 #### Universe Guardians voice clips
 
@@ -212,6 +243,21 @@ These six clips come from official trailers and promos. After vocal isolation, n
 | Liuxing | [WAV](assets/models/universe-guardians/Liuxing-Reference.wav?raw=true) · [JSON](assets/models/universe-guardians/Liuxing.voice.json?raw=true) | 这次，我一定会抓住你的！ | [Liuxing trailer](https://www.bilibili.com/video/BV1b5rMBgEmf) 0:35–0:38 |
 | Pili | [WAV](assets/models/universe-guardians/Pili-Reference.wav?raw=true) · [JSON](assets/models/universe-guardians/Pili.voice.json?raw=true) | 霹雳生气了，你们要倒霉了！ | [Armored T. rex trailer](https://www.bilibili.com/video/BV1i6421c7HA) 0:43–0:47 |
 | Qingtian | [WAV](assets/models/universe-guardians/Qingtian-Reference.wav?raw=true) · [JSON](assets/models/universe-guardians/Qingtian.voice.json?raw=true) | 终于完成了，我的最新发明！ | [Armored T. rex trailer](https://www.bilibili.com/video/BV1i6421c7HA) 0:03–0:06 |
+
+
+#### Rainbow Guardians voice clips
+
+Hanlu, Chenxi, Baiyun and Weiyue each have a reference clip; Caihong reuses the [Caihong-Reference.wav](assets/models/universe-guardians/Caihong-Reference.wav). The four new clips come from official Rainbow Guardians shorts, a trailer and episode 1. After HDemucs vocal isolation and trimming they run from 2.71 to 5.03 seconds. ZipVoice is the default. CosyVoice2 uses the same audio and transcripts.
+
+| Character | Files | Original Mandarin transcript | Source and approximate time |
+| --- | --- | --- | --- |
+| Hanlu | [WAV](assets/models/universe-guardians/Hanlu-Reference.wav?raw=true) · [JSON](assets/models/universe-guardians/Hanlu.voice.json?raw=true) | 哇，好先进的设备！ | [Four mysterious princesses visit the base](https://www.bilibili.com/video/BV1xmKn6pEv2) 0:19–0:22 |
+| Chenxi | [WAV](assets/models/universe-guardians/Chenxi-Reference.wav?raw=true) · [JSON](assets/models/universe-guardians/Chenxi.voice.json?raw=true) | 欢迎光临，晨曦为您服务。要不要试试这件衣服？ | [Welcome to Chenxi's clothing shop](https://www.bilibili.com/video/BV1byxsegET2) 0:00–0:05 |
+| Baiyun | [WAV](assets/models/universe-guardians/Baiyun-Reference.wav?raw=true) · [JSON](assets/models/universe-guardians/Baiyun.voice.json?raw=true) | 爸爸，不要这么说。在我心里，你是天底下最好的爸爸。 | [Baiyun wakes her father with a childhood memory](https://www.bilibili.com/video/BV18oxa6yEDY) 0:13–0:18 |
+| Weiyue | [WAV](assets/models/universe-guardians/Weiyue-Reference.wav?raw=true) · [JSON](assets/models/universe-guardians/Weiyue.voice.json?raw=true) | 恭喜你，获得了控制黑暗能量的能力。 | [Rainbow Guardians episode 1](https://www.bilibili.com/video/BV14L1pYcEUx) 3:30–3:34 |
+
+See [audio processing and quality checks](docs/rainbow-guard-voice-references.md).
+
 
 <a name="sheriff-labrador"></a>
 <a name="xiaodie-and-linglingyang--小蝶警员与羚羚羊"></a>
@@ -484,7 +530,8 @@ Every character with a voice settings file supports **ZipVoice** and **CosyVoice
 - **Super Wings** — [Paul’s clip](assets/models/paul/Paul-Reference.wav?raw=true) starts around 0:47 in [Bai Wenxian’s voice acting reel](https://www.bilibili.com/video/BV1pTHLzJEbZ/). Keep [Paul’s voice settings](assets/models/paul/Paul.voice.json?raw=true) and the WAV beside `Paul.vrm`. See [all six voice clips](#super-wings-voice-clips) and [audio processing notes](docs/super-wings-voice-references.md).
 - **Sheriff Labrador** — Kokoro generated the ZipVoice recordings for [Sheriff Labrador and Officer Doberman](assets/models/sheriff-team/). Officer Doberman’s CosyVoice2 recording is a six-second clip from the show.
 - **A Record of a Mortal’s Journey to Immortality** — [Recordings, transcripts, and sources for all nine characters](#fanren-voice-clips).
-- **Universe Guardians** — [Recordings, transcripts, and sources for all six characters](#universe-guardians-voice-clips) · [Audio processing and quality checks](docs/universe-guardians-voice-references.md).
+- **Universe Guardians** — [Recordings, transcripts, and sources for the six original characters](#universe-guardians-voice-clips) · [Audio processing and quality checks](docs/universe-guardians-voice-references.md).
+- **Rainbow Guardians** — [Recordings, transcripts, and sources for Hanlu, Chenxi, Baiyun and Weiyue](#rainbow-guard-voice-clips) · [Audio processing and quality checks](docs/rainbow-guard-voice-references.md).
 
 <a name="credits-and-licenses"></a>
 
@@ -492,6 +539,6 @@ Every character with a voice settings file supports **ZipVoice** and **CosyVoice
 
 The AI Girls and DeepSeek V3 models are licensed under CC BY-NC-SA 4.0. See the [AI Girls license](assets/models/ai-girls/LICENSE.md) and [DeepSeek V3 production notes](assets/optional-models/README.md).
 
-The models for *Super Wings*, *Universe Guardians*, *Sheriff Labrador*, and *A Record of a Mortal’s Journey to Immortality*, including Qingtian’s cruiser, are fan works. The original *Sheriff Labrador* characters are from BabyBus. The original rights holders retain the rights to the voice performances and recordings. See [model credits and sources](assets/models/ATTRIBUTION.md).
+The models for *Super Wings*, *Universe Guardians*, *Rainbow Guardians*, *Sheriff Labrador*, and *A Record of a Mortal’s Journey to Immortality*, including Qingtian’s cruiser, are fan works. The original *Sheriff Labrador* characters are from BabyBus. The original rights holders retain the rights to the voice performances and recordings. See [model credits and sources](assets/models/ATTRIBUTION.md).
 
 The [model catalog](catalog.json) lists file sizes and SHA-256 checksums.

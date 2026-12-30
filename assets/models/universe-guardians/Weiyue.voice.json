@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Weiyue-Reference.wav",
+    "referenceText": "恭喜你，获得了控制黑暗能量的能力。"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Weiyue-Reference.wav",
+    "referenceText": "恭喜你，获得了控制黑暗能量的能力。"
+  }
+}

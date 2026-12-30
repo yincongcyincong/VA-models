@@ -198,6 +198,46 @@
     "rigged": true
   },
   {
+    "id": "hanlu",
+    "label": "寒露",
+    "file": "assets/models/universe-guardians/Hanlu.vrm",
+    "size": 8398376,
+    "sha256": "899ec66dc81052af982955312dc5f082f39b0be79cc64a598c6ae4301b24b736",
+    "mouthSync": true,
+    "format": "vrm",
+    "rigged": true
+  },
+  {
+    "id": "chenxi",
+    "label": "晨曦",
+    "file": "assets/models/universe-guardians/Chenxi.vrm",
+    "size": 9059088,
+    "sha256": "236d00fd0fa2f60e1cfaacb9104c7dd6e28dee6733037cf7dfd8eca76d0e8d18",
+    "mouthSync": true,
+    "format": "vrm",
+    "rigged": true
+  },
+  {
+    "id": "baiyun",
+    "label": "白云",
+    "file": "assets/models/universe-guardians/Baiyun.vrm",
+    "size": 9147248,
+    "sha256": "733d5de23a34725faa7f3c9db8198d936b5f7f85f88177351161d3ba0f87d502",
+    "mouthSync": true,
+    "format": "vrm",
+    "rigged": true
+  },
+  {
+    "id": "weiyue",
+    "label": "危月",
+    "file": "assets/models/universe-guardians/Weiyue.vrm",
+    "size": 6202936,
+    "sha256": "a08017faa889f3dd8b8a1b2feb1feb72e22ea4aca10589eb6a57cad6e1226b2b",
+    "mouthSync": true,
+    "format": "vrm",
+    "rigged": true
+  },
+  {
     "id": "13_DeepSeek泳装混元_V3",
     "label": "DeepSeek泳装混元 V3",
     "file": "assets/optional-models/deepseek-hunyuan-v3/DeepSeek-Swimwear-Hunyuan-V3.vrm",
