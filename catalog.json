@@ -273,8 +273,8 @@
     "id": "zi-ling",
     "label": "紫灵",
     "file": "assets/models/zi-ling/Ziling.vrm",
-    "size": 37262520,
-    "sha256": "2c5dd133d22820037237a2e4804c24b55dd2f2d59c5de830cc609e66f6989ff8",
+    "size": 37262524,
+    "sha256": "5a396ba7bb9be19f6a510a410ac4f4baa733a7d59d4e33fbf691fe9bea8b655e",
     "mouthSync": true
   },
   {
@@ -298,7 +298,7 @@
     "label": "宋玉",
     "file": "assets/models/song-yu/Song-Yu.vrm",
     "size": 35421580,
-    "sha256": "624780664b15fba646059a9e3a78970da91f07df11395c37c63ee006b3c05066",
+    "sha256": "c20a067517a547d3b21bd9b4961a8dc6217a30b5d9adc2e4ac2ca754f8caf05f",
     "mouthSync": true
   },
   {
