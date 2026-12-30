@@ -137,11 +137,11 @@
 
 ## 凡人修仙传角色的原声参考
 
-九位角色各附一段供 VA 音色合成使用的参考录音。录音是《凡人修仙传》动画原声的公开剪辑，不是配音演员新录制的素材；配音表演与录音的权利归原权利人，仅供个人非商用参考。紫灵的白衣版复用紫灵同一段录音，另存于 [zi-ling-white](zi-ling-white/)。
+十位角色各附一段供 VA 音色合成使用的参考录音。录音是《凡人修仙传》动画原声的公开剪辑，不是配音演员新录制的素材；配音表演与录音的权利归原权利人，仅供个人非商用参考。紫灵的白衣版复用紫灵同一段录音，另存于 [zi-ling-white](zi-ling-white/)。
 
 每段录音先用 HDemucs（htdemucs）对原混音做两轨分离并取人声轨，再按台词起止裁剪，加 12 ms 淡入淡出、去除直流分量并把 RMS 归一到约 −18 dBFS（峰值不超过 0.92），保存为 24 kHz 单声道 16-bit PCM WAV。作为检查，对初次分离后的 WAV 再次做 HDemucs 分离，被分出的伴奏轨电平比人声低约 26–49 dB。
 
-| 角色 | 参考录音（4.50–9.03 秒） | 原视频与位置 | 台词 |
+| 角色 | 参考录音（4.50–9.25 秒） | 原视频与位置 | 台词 |
 | --- | --- | --- | --- |
 | 紫灵 | [Ziling-Reference.wav](zi-ling/Ziling-Reference.wav) · [Ziling.voice.json](zi-ling/Ziling.voice.json) | [BV1VBWC6zExE](https://www.bilibili.com/video/BV1VBWC6zExE) 约 2:03–2:09 | 还要多谢韩兄助我稳固道心，紫灵自有分寸，请韩兄放心吧。 |
 | 银月 | [Yin-Yue-Reference.wav](yin-yue/Yin-Yue-Reference.wav) · [Yin-Yue.voice.json](yin-yue/Yin-Yue.voice.json) | [BV1JYJp6mEkk](https://www.bilibili.com/video/BV1JYJp6mEkk) 约 0:46–0:52 | 这掩月宗欺人太甚！主人，我们去砸场子救人吧！ |
@@ -152,6 +152,7 @@
 | 南宫阙 | [Nangong-Que-Reference.wav](nangong-que/Nangong-Que-Reference.wav) · [Nangong-Que.voice.json](nangong-que/Nangong-Que.voice.json) | [BV1e6Ks6CE8Q](https://www.bilibili.com/video/BV1e6Ks6CE8Q) 约 1:36–1:44 | 吴鹏，你可知自己在说什么？本宗主岂是那种、那种可随意交易的女子！ |
 | 凤冰 | [Feng-Bing-Reference.wav](feng-bing/Feng-Bing-Reference.wav) · [Feng-Bing.voice.json](feng-bing/Feng-Bing.voice.json) | [BV1Wtxr6xETQ](https://www.bilibili.com/video/BV1Wtxr6xETQ) 约 0:26–0:32 | 想必这位就是声名鹊起的韩道友吧？ |
 | 白凝 | [Bai-Ning-Reference.wav](bai-ning/Bai-Ning-Reference.wav) · [Bai-Ning.voice.json](bai-ning/Bai-Ning.voice.json) | [BV1zASEzoE72](https://www.bilibili.com/video/BV1zASEzoE72) 约 1:12–1:19 | 我还真以为至阳师兄是个榆木疙瘩，没想到还是能解风情。 |
+| 陆夫人 | [Lu-Furen-Reference.wav](lu-furen/Lu-Furen-Reference.wav) · [Lu-Furen.voice.json](lu-furen/Lu-Furen.voice.json) | [BV1waxr6XEbn](https://www.bilibili.com/video/BV1waxr6XEbn) 约 2:08–2:17 | 只是天哭长老身死，这笔账，我宗总是要讨个说法的。 |
 
 表中角色的 ZipVoice 和 CosyVoice2 配置共用同一段录音和台词。
 

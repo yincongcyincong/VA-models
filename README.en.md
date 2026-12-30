@@ -497,7 +497,7 @@ Each row shows the available outfits for one character. Click a portrait to enla
 
 #### Fanren voice clips
 
-Nine characters have voice clips from the animated series in the standard outfit column. Both versions of Zi Ling use the same line. The clips run from 4.50 to 9.03 seconds after vocal isolation with HDemucs and trimming. ZipVoice is the default, and CosyVoice2 uses the same recording. For swimwear and pearl lace outfits, select the character’s recording manually in VA’s voice settings. [Audio processing and quality checks](docs/fanren-voice-references.md).
+Ten characters have voice clips from the animated series in the standard outfit column. Both versions of Zi Ling use the same line. The clips run from 4.50 to 9.25 seconds after vocal isolation with HDemucs and trimming. ZipVoice is the default, and CosyVoice2 uses the same recording. For swimwear and pearl lace outfits, select the character’s recording manually in VA’s voice settings. [Audio processing and quality checks](docs/fanren-voice-references.md).
 
 | Character | Files | Original Mandarin transcript | Source and approximate time |
 | --- | --- | --- | --- |
@@ -510,6 +510,7 @@ Nine characters have voice clips from the animated series in the standard outfit
 | Nangong Que | [WAV](assets/models/nangong-que/Nangong-Que-Reference.wav?raw=true) · [JSON](assets/models/nangong-que/Nangong-Que.voice.json?raw=true) | 吴鹏，你可知自己在说什么？本宗主岂是那种、那种可随意交易的女子！ | [Nangong Que’s bargain](https://www.bilibili.com/video/BV1e6Ks6CE8Q) 1:36–1:44 |
 | Feng Bing | [WAV](assets/models/feng-bing/Feng-Bing-Reference.wav?raw=true) · [JSON](assets/models/feng-bing/Feng-Bing.voice.json?raw=true) | 想必这位就是声名鹊起的韩道友吧？ | [Feng Bing’s debut](https://www.bilibili.com/video/BV1Wtxr6xETQ) 0:26–0:32 |
 | Bai Ning | [WAV](assets/models/bai-ning/Bai-Ning-Reference.wav?raw=true) · [JSON](assets/models/bai-ning/Bai-Ning.voice.json?raw=true) | 我还真以为至阳师兄是个榆木疙瘩，没想到还是能解风情。 | [Bai Ning questions her senior](https://www.bilibili.com/video/BV1zASEzoE72) 1:12–1:19 |
+| Lu Furen | [WAV](assets/models/lu-furen/Lu-Furen-Reference.wav?raw=true) · [JSON](assets/models/lu-furen/Lu-Furen.voice.json?raw=true) | 只是天哭长老身死，这笔账，我宗总是要讨个说法的。 | [Lu Furen appears](https://www.bilibili.com/video/BV1waxr6XEbn) 2:08–2:17 |
 
 [Swimwear and sandals](assets/optional-models/swimwear/) · [Pearl lace and matching stockings](assets/optional-models/pearl-lace/) · [Making Zi Ling’s white robes](docs/hunyuan3d-ziling-white.md) · [Character sources and credits](assets/models/ATTRIBUTION.md)
 
@@ -538,7 +539,7 @@ Every character with a voice settings file supports **ZipVoice** and **CosyVoice
 - **AI Girls** — Select the [shared recording](assets/audio/AI-Girls-Reference.wav?raw=true) manually in ZipVoice or CosyVoice2. It comes from Cici Fyre’s [Bright Female voice pack](https://cicifyre.itch.io/free-voice-clips-pack-bright-female), released under CC0. Enter `Good morning. How are you? I’m good, thank you.` as the reference text.
 - **Super Wings** — [Paul’s clip](assets/models/paul/Paul-Reference.wav?raw=true) starts around 0:47 in [Bai Wenxian’s voice acting reel](https://www.bilibili.com/video/BV1pTHLzJEbZ/). Keep [Paul’s voice settings](assets/models/paul/Paul.voice.json?raw=true) and the WAV beside `Paul.vrm`. See [all six voice clips](#super-wings-voice-clips) and [audio processing notes](docs/super-wings-voice-references.md).
 - **Sheriff Labrador** — Kokoro generated the ZipVoice recordings for [Sheriff Labrador and Officer Doberman](assets/models/sheriff-team/). Officer Doberman’s CosyVoice2 recording is a six-second clip from the show.
-- **A Record of a Mortal’s Journey to Immortality** — [Recordings, transcripts, and sources for nine characters](#fanren-voice-clips).
+- **A Record of a Mortal’s Journey to Immortality** — [Recordings, transcripts, and sources for ten characters](#fanren-voice-clips).
 - **Universe Guardians** — [Recordings, transcripts, and sources for the six original characters](#universe-guardians-voice-clips) · [Audio processing and quality checks](docs/universe-guardians-voice-references.md).
 - **Rainbow Guardians** — [Recordings, transcripts, and sources for Hanlu, Chenxi, Baiyun and Weiyue](#rainbow-guard-voice-clips) · [Audio processing and quality checks](docs/rainbow-guard-voice-references.md).
 

@@ -1,0 +1,11 @@
+{
+  "provider": "zipvoice",
+  "zipvoice": {
+    "referenceAudio": "Lu-Furen-Reference.wav",
+    "referenceText": "只是天哭长老身死，这笔账，我宗总是要讨个说法的。"
+  },
+  "cosyvoice2": {
+    "referenceAudio": "Lu-Furen-Reference.wav",
+    "referenceText": "只是天哭长老身死，这笔账，我宗总是要讨个说法的。"
+  }
+}
