@@ -290,7 +290,7 @@
     "label": "银月",
     "file": "assets/models/yin-yue/Yin-Yue.vrm",
     "size": 36089352,
-    "sha256": "d6f932c29f0b10f80fea5d12c9c836f220ba031a81cd573ee9a6c33dc8c9d918",
+    "sha256": "304534c1b3095ba4f9108cb5d2e6fa3310707a73b20f61e36de9c1ceba28214a",
     "mouthSync": true
   },
   {
@@ -298,23 +298,23 @@
     "label": "宋玉",
     "file": "assets/models/song-yu/Song-Yu.vrm",
     "size": 35421580,
-    "sha256": "db77efdb5b7d476dfacb9a6ff5a55736554ba21b07e5cf2d631700a3cf9731f3",
+    "sha256": "624780664b15fba646059a9e3a78970da91f07df11395c37c63ee006b3c05066",
     "mouthSync": true
   },
   {
     "id": "nangong-wan",
     "label": "南宫婉",
     "file": "assets/models/nangong-wan/Nangong-Wan.vrm",
-    "size": 37613200,
-    "sha256": "351665b189f051962d3f8bf35c784e4b8b628ca81cd31b28fb32bf2fcde176ff",
+    "size": 37773540,
+    "sha256": "f9ef2c65096dfe9669f3e4bbbc2fb5be9caa426ea17b43b2294668d03fffe5b8",
     "mouthSync": true
   },
   {
     "id": "mu-peiling",
     "label": "慕沛灵",
     "file": "assets/models/mu-peiling/Mu-Peiling.vrm",
-    "size": 33800992,
-    "sha256": "bb084b4f077166cd00ef0142256b8f7f83f26dca64c72401ee399d25ee5c3f6b",
+    "size": 34032276,
+    "sha256": "3a58f461f35bfc53bc8dadb5e26bb11faee1b458db6326ea6a43ace796f8de94",
     "mouthSync": true
   },
   {
