@@ -273,120 +273,120 @@
     "id": "zi-ling",
     "label": "紫灵",
     "file": "assets/models/zi-ling/Ziling.vrm",
-    "size": 36453568,
-    "sha256": "da699056f66b7edf15135228169c2484c523b91c40d7ed08a955b4bc4e154f14",
+    "size": 43314112,
+    "sha256": "b59ac4661f5bc6cdef5501301970c90e162933c7a90c10db8538479b4f00767e",
     "mouthSync": true
   },
   {
     "id": "zi-ling-white",
     "label": "紫灵 · 白衣",
     "file": "assets/models/zi-ling-white/Ziling-White.vrm",
-    "size": 34775996,
-    "sha256": "7bdc1adf377e4ef96fbdfd861c1d3379093bc013958522b16a224d19baa2a91e",
+    "size": 36175036,
+    "sha256": "9f0028c464278704d93ec8d089a33210051e7230a4120d172218d8577780e81b",
     "mouthSync": true
   },
   {
     "id": "yin-yue",
     "label": "银月",
     "file": "assets/models/yin-yue/Yin-Yue.vrm",
-    "size": 36089676,
-    "sha256": "8810de1b5dd7ec336519d3eaa3ed0cd641659818f455846b7fdbce53337a596d",
+    "size": 42400512,
+    "sha256": "1e9570166cd0ef93edfd7f7f34d3ef9a89af2c7d0297d47557f51670aa050dd9",
     "mouthSync": true
   },
   {
     "id": "song-yu",
     "label": "宋玉",
     "file": "assets/models/song-yu/Song-Yu.vrm",
-    "size": 35421580,
-    "sha256": "c20a067517a547d3b21bd9b4961a8dc6217a30b5d9adc2e4ac2ca754f8caf05f",
+    "size": 41709388,
+    "sha256": "ccce84319e4e8a3ddd6ca0ca7fe671ec2a2c12b036828dc49a57afa0f4dd9e59",
     "mouthSync": true
   },
   {
     "id": "nangong-wan",
     "label": "南宫婉",
     "file": "assets/models/nangong-wan/Nangong-Wan.vrm",
-    "size": 38743012,
-    "sha256": "1a9fedfe84e58f0c0260a5091c645d74b7563cac18d9fbd8898bb2e4c1188696",
+    "size": 45652492,
+    "sha256": "eb16133d4ca45343a4c94c89ab8268ee66f65f7acea4d61410ec59fc9d4d1613",
     "mouthSync": true
   },
   {
     "id": "mu-peiling",
     "label": "慕沛灵",
     "file": "assets/models/mu-peiling/Mu-Peiling.vrm",
-    "size": 34942368,
-    "sha256": "e3744d1588a836d35e07949d2e3b84b4a5de3bcfce8f5270d32caca603bfe421",
+    "size": 34977436,
+    "sha256": "77668863b3aa7ca5082636f73545961b40a93f605037a2cfa2037aba11a4a3c0",
     "mouthSync": true
   },
   {
     "id": "mei-ning",
     "label": "梅凝",
     "file": "assets/models/mei-ning/Mei-Ning.vrm",
-    "size": 35340292,
-    "sha256": "4f467b198b5085f7f799c26715c81ace823f71578faa6d9c423aceb5d2cac40f",
+    "size": 41362840,
+    "sha256": "397545cd96d19eca946a14888faa7182a5febd613bc4f475da07f1c08dd5d7f8",
     "mouthSync": true
   },
   {
     "id": "nangong-que",
     "label": "南宫阙",
     "file": "assets/models/nangong-que/Nangong-Que.vrm",
-    "size": 37061040,
-    "sha256": "2a0bf7271450a06ed0255b9f4ae037ea3f58965ac92597cc61b6811ca60f3471",
+    "size": 37088244,
+    "sha256": "fe2c4362a2d4a43f5b31208c2ff75d0403105508af834268345a61162d12152d",
     "mouthSync": true
   },
   {
     "id": "feng-bing",
     "label": "凤冰",
     "file": "assets/models/feng-bing/Feng-Bing.vrm",
-    "size": 37044936,
-    "sha256": "00e831d118a753430916f7452755114ec0cf75e2e8e0958beb4661c84e1118ab",
+    "size": 37072300,
+    "sha256": "9ff5ed6a0d2896dd9fe545d8eb9eb51dd7cd45f588f775d641c5811e4944d707",
     "mouthSync": true
   },
   {
     "id": "bai-ning",
     "label": "白凝",
     "file": "assets/models/bai-ning/Bai-Ning.vrm",
-    "size": 37932404,
-    "sha256": "3fe627aec8cb732c0e6e5a48b504cda146d798d11683b341e8387839d4cbc777",
+    "size": 41318116,
+    "sha256": "4af4dc618561a56daaa2d2ebe263d137c7ab7b2d1776681625eac9f8747ae324",
     "mouthSync": true
   },
   {
     "id": "lu-furen",
     "label": "陆夫人",
     "file": "assets/models/lu-furen/Lu-Furen.vrm",
-    "size": 45104988,
-    "sha256": "ce21cf1d78b277f9523ba3e6b5d3499fbdea0bf932637861e2457e5866a91e70",
+    "size": 50216980,
+    "sha256": "ee75d58adf69ea031cd72188a420867ad178119c53b39e8ed4630298daa2e870",
     "mouthSync": true
   },
   {
     "id": "song-yu-swim",
     "label": "宋玉 · 泳装 · 珊瑚蜜桃",
     "file": "assets/optional-models/swimwear/Song-Yu-Swim.vrm",
-    "size": 36010160,
-    "sha256": "d186f982e9269c30967490e85a994d6a9c0552f7fb12d0f8b2f4e898d2d409d4",
+    "size": 38178696,
+    "sha256": "8c666451a43b5b71576bf78e68c88607468227f86e88bd51bda8bbdcea0d9817",
     "mouthSync": true
   },
   {
     "id": "zi-ling-swim",
     "label": "紫灵 · 泳装 · 紫藤花雨",
     "file": "assets/optional-models/swimwear/Ziling-Swim.vrm",
-    "size": 36162800,
-    "sha256": "cab9117d338b014cea984ef733e3e57ac1d55d0622ed516ea12b2333a8d8e2fa",
+    "size": 38424956,
+    "sha256": "18790c0c5cca2176eed2095b4cfa673095861189f0edb5c3b3c66c82d42ea2b8",
     "mouthSync": true
   },
   {
     "id": "yin-yue-swim",
     "label": "银月 · 泳装 · 海盐蓝",
     "file": "assets/optional-models/swimwear/Yin-Yue-Swim.vrm",
-    "size": 37416256,
-    "sha256": "eb283a1e98753850f75e6a7142bd3446e7858c4888b345bf82d463f8193cba4c",
+    "size": 39581820,
+    "sha256": "2c49b1ab1d2fe79eee3591caadf8e477b4694048cce789bffe186107f4e0f404",
     "mouthSync": true
   },
   {
     "id": "nangong-wan-swim",
     "label": "南宫婉 · 泳装 · 晴雪蓝",
     "file": "assets/optional-models/swimwear/Nangong-Wan-Swim.vrm",
-    "size": 38224828,
-    "sha256": "e4139491aa1ec4d8c79573e8303719cbfb43bbffcf9ab08c42caece16e319481",
+    "size": 40537372,
+    "sha256": "3012864d8dca69144823a822a7d9f11436ce27938d3ee902d73d71f64728f160",
     "mouthSync": true
   },
   {
@@ -401,8 +401,8 @@
     "id": "mei-ning-swim",
     "label": "梅凝 · 泳装 · 青梅薄荷",
     "file": "assets/optional-models/swimwear/Mei-Ning-Swim.vrm",
-    "size": 36315940,
-    "sha256": "0b8ec95e85617771de428e7fadb7ba6f0f96dec22e313e909e2af55cff019b4e",
+    "size": 38434676,
+    "sha256": "a4dff80f23f9a62a51f4276ad4b1080d61f384db7edc20c5e61afaf2e208fe6d",
     "mouthSync": true
   },
   {
@@ -425,48 +425,48 @@
     "id": "bai-ning-swim",
     "label": "白凝 · 泳装 · 碧海晴空",
     "file": "assets/optional-models/swimwear/Bai-Ning-Swim.vrm",
-    "size": 35243364,
-    "sha256": "fe17f064abcc4bfb86db104736d4be11a4579b7026d2a281c2e5e200b0482b1c",
+    "size": 35894428,
+    "sha256": "d862f78910b2d24f0809dda6bc344aa7b6b5e4d6b71b42c59b70fbf2581bc7a2",
     "mouthSync": true
   },
   {
     "id": "lu-furen-swim",
     "label": "陆夫人 · 泳装 · 碧海鎏金",
     "file": "assets/optional-models/swimwear/Lu-Furen-Swim.vrm",
-    "size": 34453072,
-    "sha256": "8bf5b0eb200533c556ed759e07c038dabebb67af54d37084d6dcf3d70554206f",
+    "size": 34889428,
+    "sha256": "89294c20a8dfd2f9dc2a24ae843660a005cc5d8b6f537ce59ccc5e166939de62",
     "mouthSync": true
   },
   {
     "id": "zi-ling-lace",
     "label": "紫灵 · 珍珠蕾丝 · 莓果玫瑰",
     "file": "assets/optional-models/pearl-lace/Ziling-Pearl-Amethyst.vrm",
-    "size": 36897116,
-    "sha256": "552dd0a8c39cbb95458ffebf4835082b801ad7b03438a3000a2c03f9c285701c",
+    "size": 39159272,
+    "sha256": "8d9149a91d917c954543ebfadb7dcc60571f51d3777509e9523bd73835c7933d",
     "mouthSync": true
   },
   {
     "id": "yin-yue-lace",
     "label": "银月 · 珍珠蕾丝 · 月光蓝",
     "file": "assets/optional-models/pearl-lace/Yin-Yue-Pearl-Moonstone.vrm",
-    "size": 38172132,
-    "sha256": "36f646e135e7beddb0426d98feec731a2061818960141d80cd161bf4264c5dac",
+    "size": 40337696,
+    "sha256": "957c07335234b07cf5e03bc01bb6c813c73b724240a73ee7244ec328acd9e798",
     "mouthSync": true
   },
   {
     "id": "song-yu-lace",
     "label": "宋玉 · 珍珠蕾丝 · 青瓷绿",
     "file": "assets/optional-models/pearl-lace/Song-Yu-Pearl-Jade.vrm",
-    "size": 36752240,
-    "sha256": "56e151939bdb2cf71c8be0d408232dc67ddaeee5b0aa5f8fbdb8dd678749a23d",
+    "size": 38920780,
+    "sha256": "585dcba2363e1c4d6862fa08371523be132c8859b7269f68f480cdcf27a51cae",
     "mouthSync": true
   },
   {
     "id": "nangong-wan-lace",
     "label": "南宫婉 · 珍珠蕾丝 · 冰川蓝",
     "file": "assets/optional-models/pearl-lace/Nangong-Wan-Pearl.vrm",
-    "size": 38933008,
-    "sha256": "c89c7311908501206f0c743f16f43eeab6d2cc058eef0690cb341e2755cb1198",
+    "size": 41245552,
+    "sha256": "c6ba5ad8cd93d91242d66fe3cebc295e6ba32f2d293849ea2e927dac093f8f6a",
     "mouthSync": true
   },
   {
@@ -481,8 +481,8 @@
     "id": "mei-ning-lace",
     "label": "梅凝 · 珍珠蕾丝 · 竹青",
     "file": "assets/optional-models/pearl-lace/Mei-Ning-Pearl.vrm",
-    "size": 37016716,
-    "sha256": "a085bc00c12a7cd6eeb507d4e73cb5ec3dd8b6b59ca5070530b5921f39c9d23e",
+    "size": 39135452,
+    "sha256": "d121416d0f6adfa8cc134a119c456077b678b51f628cfd1f47326aa060e0077c",
     "mouthSync": true
   },
   {
@@ -505,16 +505,16 @@
     "id": "bai-ning-lace",
     "label": "白凝 · 珍珠蕾丝 · 烟紫",
     "file": "assets/optional-models/pearl-lace/Bai-Ning-Pearl.vrm",
-    "size": 35964208,
-    "sha256": "2a214a5e4b92a4d4537590449e3900b470ddd1c6a6500a90817014a7a6d166fd",
+    "size": 36615272,
+    "sha256": "73b2941450e53e6b77da33374a1d31f921e504bfe1b0e394ee25649ba7abea0f",
     "mouthSync": true
   },
   {
     "id": "lu-furen-lace",
     "label": "陆夫人 · 珍珠蕾丝 · 曜黑",
     "file": "assets/optional-models/pearl-lace/Lu-Furen-Pearl.vrm",
-    "size": 34908548,
-    "sha256": "12398375e00d509ea9a4909f92ac3d07f36590f0f66e3b0c37b98ceafc6f61ba",
+    "size": 35344904,
+    "sha256": "625003cd3ad2fca3e7e34a0e092f977acb34add32932038bede2d7f294bca99f",
     "mouthSync": true
   },
   {
