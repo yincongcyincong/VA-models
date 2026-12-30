@@ -311,9 +311,9 @@ In version 1.1, Sheriff Labrador and Officer Doberman use one mouth mesh for smi
 
 ### A Record of a Mortal’s Journey to Immortality
 
-Each row shows one character in three outfits. Click a portrait to enlarge it, or choose **More angles** for side and back views and facial close-ups. Zi Ling’s white robes are also available in the standard outfit column.
+Each row shows the available outfits for one character. Click a portrait to enlarge it, or choose **More angles** for side and back views and facial close-ups. Zi Ling’s white robes are also available in the standard outfit column.
 
-[Hand close-ups and waving poses for all nine characters in their standard outfits](assets/fronts/fanren-hands.jpg)
+[Hand close-ups and waving poses for nine characters in their standard outfits](assets/fronts/fanren-hands.jpg)
 
 <table>
   <tr>
@@ -484,11 +484,20 @@ Each row shows one character in three outfits. Click a portrait to enlarge it, o
       <a href="assets/optional-models/pearl-lace/Bai-Ning-Pearl.vrm?raw=true">Download VRM</a> · <a href="assets/optional-models/pearl-lace/Bai-Ning-Pearl.jpg">More angles</a>
     </td>
   </tr>
+  <tr>
+    <th scope="row" width="10%">Madam Lu</th>
+    <td align="center" valign="top" colspan="3">
+      <a href="assets/fronts/lu-furen.jpg"><img src="assets/fronts/lu-furen.jpg" alt="Madam Lu · Front view" height="280"></a>
+      <a href="assets/models/lu-furen/Preview.jpg"><img src="assets/models/lu-furen/Preview.jpg" alt="Madam Lu · More angles" height="280"></a><br>
+      Black and gold robes with a veil<br>
+      <a href="assets/models/lu-furen/Lu-Furen.vrm?raw=true">Download VRM</a> · <a href="assets/models/lu-furen/Preview.jpg">More angles</a>
+    </td>
+  </tr>
 </table>
 
 #### Fanren voice clips
 
-The standard outfit column includes a voice clip from the animated series for each of the nine characters. Both versions of Zi Ling use the same line. The clips run from 4.50 to 9.03 seconds after vocal isolation with HDemucs and trimming. ZipVoice is the default, and CosyVoice2 uses the same recording. For swimwear and pearl lace outfits, select the character’s recording manually in VA’s voice settings. [Audio processing and quality checks](docs/fanren-voice-references.md).
+Nine characters have voice clips from the animated series in the standard outfit column. Both versions of Zi Ling use the same line. The clips run from 4.50 to 9.03 seconds after vocal isolation with HDemucs and trimming. ZipVoice is the default, and CosyVoice2 uses the same recording. For swimwear and pearl lace outfits, select the character’s recording manually in VA’s voice settings. [Audio processing and quality checks](docs/fanren-voice-references.md).
 
 | Character | Files | Original Mandarin transcript | Source and approximate time |
 | --- | --- | --- | --- |
@@ -510,7 +519,7 @@ The standard outfit column includes a voice clip from the animated series for ea
 - Each character’s swimwear and pearl lace versions share the same head, proportions, and skeleton. Both support blinking, lip sync, and dance steps.
 - On both outfits, the shoulders, neck, and body match the character’s complexion. The jawline blends into the neck on both sides. Select **More angles** for close-ups from the front, three-quarter view, and side.
 - The standard outfits for Song Yu in teal, Zi Ling in purple, and Yin Yue were reconstructed from four views with Hunyuan. Song Yu’s forearms hang more naturally in profile.
-- All 28 models share a hand design with 15 finger joints per hand. On the standard outfits, the wrists fit the cuffs and forearms, and the cuffs rotate with the forearms as the palms turn.
+- The 28 models for the nine characters with alternate outfits share a hand design with 15 finger joints per hand. On the standard outfits, the wrists fit the cuffs and forearms, and the cuffs rotate with the forearms as the palms turn.
 - Zi Ling in white has a rounder chin and a slimmer neck, waist, and hip profile.
 - Feng Bing has a narrower upper neck. Bai Ning retains the corrected nose bridge and skin tone in front of her ears. Mei Ning’s and Nangong Wan’s long hair fits the alternate outfit rigs.
 
@@ -529,7 +538,7 @@ Every character with a voice settings file supports **ZipVoice** and **CosyVoice
 - **AI Girls** — Select the [shared recording](assets/audio/AI-Girls-Reference.wav?raw=true) manually in ZipVoice or CosyVoice2. It comes from Cici Fyre’s [Bright Female voice pack](https://cicifyre.itch.io/free-voice-clips-pack-bright-female), released under CC0. Enter `Good morning. How are you? I’m good, thank you.` as the reference text.
 - **Super Wings** — [Paul’s clip](assets/models/paul/Paul-Reference.wav?raw=true) starts around 0:47 in [Bai Wenxian’s voice acting reel](https://www.bilibili.com/video/BV1pTHLzJEbZ/). Keep [Paul’s voice settings](assets/models/paul/Paul.voice.json?raw=true) and the WAV beside `Paul.vrm`. See [all six voice clips](#super-wings-voice-clips) and [audio processing notes](docs/super-wings-voice-references.md).
 - **Sheriff Labrador** — Kokoro generated the ZipVoice recordings for [Sheriff Labrador and Officer Doberman](assets/models/sheriff-team/). Officer Doberman’s CosyVoice2 recording is a six-second clip from the show.
-- **A Record of a Mortal’s Journey to Immortality** — [Recordings, transcripts, and sources for all nine characters](#fanren-voice-clips).
+- **A Record of a Mortal’s Journey to Immortality** — [Recordings, transcripts, and sources for nine characters](#fanren-voice-clips).
 - **Universe Guardians** — [Recordings, transcripts, and sources for the six original characters](#universe-guardians-voice-clips) · [Audio processing and quality checks](docs/universe-guardians-voice-references.md).
 - **Rainbow Guardians** — [Recordings, transcripts, and sources for Hanlu, Chenxi, Baiyun and Weiyue](#rainbow-guard-voice-clips) · [Audio processing and quality checks](docs/rainbow-guard-voice-references.md).
 

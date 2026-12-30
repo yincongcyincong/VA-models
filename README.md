@@ -306,7 +306,7 @@
 
 ### 凡人修仙传
 
-每行展示同一角色的三套造型。点击图片查看大图，选择「多角度」查看侧面、背面和面部细节。紫灵的白衣版收在常服一栏。
+每行展示一位角色的可用造型。点击图片查看大图，选择「多角度」查看侧面、背面和面部细节。紫灵的白衣版收在常服一栏。
 
 [查看九位角色的常服手部近景和挥手动作](assets/fronts/fanren-hands.jpg)
 
@@ -479,6 +479,15 @@
       <a href="assets/optional-models/pearl-lace/Bai-Ning-Pearl.vrm?raw=true">下载 VRM</a> · <a href="assets/optional-models/pearl-lace/Bai-Ning-Pearl.jpg">多角度</a>
     </td>
   </tr>
+  <tr>
+    <th scope="row" width="10%">陆夫人</th>
+    <td align="center" valign="top" colspan="3">
+      <a href="assets/fronts/lu-furen.jpg"><img src="assets/fronts/lu-furen.jpg" alt="陆夫人 · 正面" height="280"></a>
+      <a href="assets/models/lu-furen/Preview.jpg"><img src="assets/models/lu-furen/Preview.jpg" alt="陆夫人 · 多角度" height="280"></a><br>
+      黑金长袍与面纱<br>
+      <a href="assets/models/lu-furen/Lu-Furen.vrm?raw=true">下载 VRM</a> · <a href="assets/models/lu-furen/Preview.jpg">多角度</a>
+    </td>
+  </tr>
 </table>
 
 #### 角色原声参考
@@ -505,7 +514,7 @@
 - 九位角色的泳装与珍珠蕾丝内衣共用各自的头部、身体比例和骨架，支持眨眼、说话口型与带脚步的舞蹈。
 - 九位角色的两套换装都按各自的脸部肤色调整了肩颈和身体，并修整了下颌两侧与脖子的衔接。点击「多角度」可查看正面、斜侧面和侧面的近景。
 - 青衣宋玉、紫衣紫灵与银月的常服使用混元四视图重建。宋玉的前臂从侧面看更接近自然下垂。
-- 28 款模型使用同一套手型，每只手有 15 个手指关节。常服版按袖口和前臂比例调整手腕，翻掌时袖口跟随前臂转动。
+- 有换装的九位角色共 28 款模型，使用同一套手型，每只手有 15 个手指关节。常服版按袖口和前臂比例调整手腕，翻掌时袖口跟随前臂转动。
 - 白衣紫灵的下巴更圆润，颈部与腰臀的侧面轮廓更纤细。
 - 凤冰的上颈收窄，白凝保留了修正后的鼻梁和耳前肤色。梅凝和南宫婉的长发适配了换装骨架。
 

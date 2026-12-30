@@ -112,6 +112,12 @@
 - 凤冰 · [VRM](feng-bing/Feng-Bing.vrm) · [预览](feng-bing/Preview.jpg)
 - 白凝 · [VRM](bai-ning/Bai-Ning.vrm) · [预览](bai-ning/Preview.jpg)
 
+## 陆夫人
+
+角色原型来自[《凡人修仙传》动画](https://www.bilibili.com/bangumi/media/md28223043/)，原作及角色设计权利归原权利人。此同人模型依据提供的正面和背面设定图，用本机 Hunyuan3D-2mv 分别重建头部和身体。手部沿用凤冰的分指网格，腿和脚分别取自紫灵泳装版和白衣版，并按陆夫人的身形重新适配。预览图由 VA 渲染。使用范围以模型内嵌的 VRM 条款为准。
+
+- 陆夫人 · [VRM](lu-furen/Lu-Furen.vrm) · [预览](lu-furen/Preview.jpg)
+
 ## 白衣紫灵
 
 角色原型来自[《凡人修仙传》动画](https://www.bilibili.com/bangumi/media/md28223043/)，原作权利归原权利人。VA 使用本机 Hunyuan3D-2mv 重建头部，保留白衣版身体和骨骼。使用范围以 VRM 内嵌条款为准，限作者使用，个人非营利，须署名，禁止再分发。[模型](zi-ling-white/Ziling-White.vrm) · [头部预览](zi-ling-white/Preview.jpg)

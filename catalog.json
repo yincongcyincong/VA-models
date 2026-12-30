@@ -350,6 +350,14 @@
     "mouthSync": true
   },
   {
+    "id": "lu-furen",
+    "label": "陆夫人",
+    "file": "assets/models/lu-furen/Lu-Furen.vrm",
+    "size": 45104988,
+    "sha256": "ce21cf1d78b277f9523ba3e6b5d3499fbdea0bf932637861e2457e5866a91e70",
+    "mouthSync": true
+  },
+  {
     "id": "song-yu-swim",
     "label": "宋玉 · 泳装 · 珊瑚蜜桃",
     "file": "assets/optional-models/swimwear/Song-Yu-Swim.vrm",
