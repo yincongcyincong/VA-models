@@ -2,6 +2,8 @@
 
 [简体中文](README.md) · **English**
 
+Community link · [LINUX DO](https://linux.do/)
+
 Open **Settings → Model Library** in [VA Desktop](https://github.com/yincongcyincong/VA). Pick an avatar and select **Download and preview** to see it in 3D, or **Download and use** to put it on your desktop. If you already have a VRM or GLB file, select **Preview local file…**.
 
 <a name="downloads"></a>
