@@ -1,0 +1,172 @@
+{
+  "fixedSha256": "93044b6e4a2562b9aad8f8d9ccfb7395a27b81f3c50e853ee873f4a25e01e25b",
+  "originalSha256": "68d45e31d4537fab19872629b2363b9971a7461e77d6a0c432fda4a5ea2a2f0c",
+  "fixedBytes": 22693548,
+  "changedBytes": 10418,
+  "modes": {
+    "type": {
+      "poseEquivalence": [
+        {
+          "time": 0,
+          "maxDiffM": 4.76837158203125e-7
+        },
+        {
+          "time": 0.37,
+          "maxDiffM": 4.76837158203125e-7
+        },
+        {
+          "time": 0.83,
+          "maxDiffM": 4.76837158203125e-7
+        }
+      ],
+      "chin": [
+        {
+          "time": 0,
+          "baseMeanDroopCm": 0.21,
+          "baseMaxDroopCm": 0.387,
+          "fixedMeanDroopCm": 0,
+          "fixedMaxDroopCm": 0,
+          "fixedHeadMin": 0.99958,
+          "samples": 85
+        },
+        {
+          "time": 0.37,
+          "baseMeanDroopCm": 0.21,
+          "baseMaxDroopCm": 0.387,
+          "fixedMeanDroopCm": 0,
+          "fixedMaxDroopCm": 0,
+          "fixedHeadMin": 0.99958,
+          "samples": 85
+        },
+        {
+          "time": 0.83,
+          "baseMeanDroopCm": 0.21,
+          "baseMaxDroopCm": 0.387,
+          "fixedMeanDroopCm": 0,
+          "fixedMaxDroopCm": 0,
+          "fixedHeadMin": 0.99958,
+          "samples": 85
+        }
+      ],
+      "baseMeanDroopCm": 0.21,
+      "fixedMeanDroopCm": 0
+    },
+    "sit": {
+      "poseEquivalence": [
+        {
+          "time": 0,
+          "maxDiffM": 4.76837158203125e-7
+        },
+        {
+          "time": 0.37,
+          "maxDiffM": 4.76837158203125e-7
+        },
+        {
+          "time": 0.83,
+          "maxDiffM": 4.76837158203125e-7
+        }
+      ],
+      "chin": [
+        {
+          "time": 0,
+          "baseMeanDroopCm": 0.057,
+          "baseMaxDroopCm": 0.106,
+          "fixedMeanDroopCm": 0,
+          "fixedMaxDroopCm": 0,
+          "fixedHeadMin": 0.99958,
+          "samples": 85
+        },
+        {
+          "time": 0.37,
+          "baseMeanDroopCm": 0.057,
+          "baseMaxDroopCm": 0.106,
+          "fixedMeanDroopCm": 0,
+          "fixedMaxDroopCm": 0,
+          "fixedHeadMin": 0.99958,
+          "samples": 85
+        },
+        {
+          "time": 0.83,
+          "baseMeanDroopCm": 0.057,
+          "baseMaxDroopCm": 0.106,
+          "fixedMeanDroopCm": 0,
+          "fixedMaxDroopCm": 0,
+          "fixedHeadMin": 0.99958,
+          "samples": 85
+        }
+      ],
+      "baseMeanDroopCm": 0.057,
+      "fixedMeanDroopCm": 0
+    }
+  },
+  "headTurn": [
+    {
+      "yawDeg": 31,
+      "baseMeanDroopCm": 0.277,
+      "baseMaxDroopCm": 0.518,
+      "fixedMeanDroopCm": 0,
+      "fixedMaxDroopCm": 0,
+      "fixedHeadMin": 0.99958
+    },
+    {
+      "yawDeg": -31,
+      "baseMeanDroopCm": 0.274,
+      "baseMaxDroopCm": 0.517,
+      "fixedMeanDroopCm": 0,
+      "fixedMaxDroopCm": 0,
+      "fixedHeadMin": 0.99958
+    }
+  ],
+  "repairReportOnFixed": {
+    "faceCoreCount": 0,
+    "faceCoreBefore": 0,
+    "faceCoreAfter": 0,
+    "jawGeometryVertices": 0,
+    "jawGeometryLiftMax": 0,
+    "jawCandidateCount": 440,
+    "jawFixVertices": 0,
+    "jawWeightMaxDelta": 0,
+    "jawHeadWeightBefore": 0.7857676643200896,
+    "jawHeadWeightAfter": 0.7857676643200896,
+    "chinCoreCount": 85,
+    "chinCoreHeadWeightBefore": 0.9999950023258434,
+    "chinCoreHeadWeightAfter": 0.9999950023258434,
+    "chinCoreHeadWeightMinAfter": 0.9995751976966858,
+    "morphFaceVertices": 1497,
+    "morphFaceHeadWeightBefore": 0.999784727094965,
+    "morphFaceHeadWeightAfter": 0.999784727094965,
+    "morphFaceWeightMaxDelta": 0,
+    "upperArmSleeveLeftBefore": 0.8572537828059423,
+    "upperArmSleeveLeftAfter": 0.8572537828059423,
+    "upperArmSleeveRightBefore": 0.8997088330132621,
+    "upperArmSleeveRightAfter": 0.8997088330132621,
+    "upperArmSleeveStrayLeftBefore": 0.02126077229401008,
+    "upperArmSleeveStrayLeftAfter": 0.02126077229401008,
+    "upperArmSleeveStrayRightBefore": 0.03077331996921982,
+    "upperArmSleeveStrayRightAfter": 0.03077331996921982,
+    "upperArmSleeveCountLeft": 84,
+    "upperArmSleeveCountRight": 84,
+    "forearmStrayBefore": 0.01329474175251644,
+    "forearmStrayAfter": 0.01329474175251644,
+    "forearmStrayBandCount": 2282,
+    "forearmStrayHighBefore": 105,
+    "forearmStrayHighAfter": 105,
+    "hairArmWeightBefore": 0.6588423598262917,
+    "hairArmWeightAfter": 0.6588423598262917,
+    "hairCandidateCount": 496,
+    "hairInnerArmWeightBefore": 0.007810487642465198,
+    "hairInnerArmWeightAfter": 0.007810487642465198,
+    "colorRejectedVertices": 3530,
+    "modifiedVertices": 0,
+    "removedArmWeight": 0,
+    "creamSleeveTouched": 0,
+    "hairFixVertices": 0,
+    "hairApplied": true,
+    "upperArmStrayRemovedWeight": 0,
+    "forearmStrayRemovedWeight": 0,
+    "ok": true,
+    "emissiveIntensity": 0.62
+  },
+  "originalFileUnchanged": true,
+  "failures": []
+}
