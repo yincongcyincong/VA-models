@@ -545,80 +545,80 @@
     "id": "zi-ling-rose",
     "label": "紫灵 · 蔷薇连体衣 · 莓果玫瑰",
     "file": "assets/optional-models/rose-lace/Ziling-Rose.vrm",
-    "size": 46510120,
-    "sha256": "b5debb852701d58993d890bbf3eaa9ac8c00bbf175f5d7790f8f5b305e431d9e",
+    "size": 47903660,
+    "sha256": "fd0afc2a813d7d736e72f531fb87ecf8505129f558d1411a2bc3341efd680da4",
     "mouthSync": true
   },
   {
     "id": "yin-yue-rose",
     "label": "银月 · 蔷薇连体衣 · 月光蓝",
     "file": "assets/optional-models/rose-lace/Yin-Yue-Rose.vrm",
-    "size": 47703304,
-    "sha256": "e2e09d8b044bd1fa129937158613cb60e9a2124a9fac0cf1c1caa5cf109036ff",
+    "size": 48608244,
+    "sha256": "396a339bcd7523881a99a2abb4d0e4266c7c4a075ca0b524865fcfc13f76a7e6",
     "mouthSync": true
   },
   {
     "id": "song-yu-rose",
     "label": "宋玉 · 蔷薇连体衣 · 青瓷绿",
     "file": "assets/optional-models/rose-lace/Song-Yu-Rose.vrm",
-    "size": 46192428,
-    "sha256": "eb9c36aa94c8afe0b5b075b86a6461c195c09bf107dccea5220d887eacbdee82",
+    "size": 46740252,
+    "sha256": "f90179e47202144bfb0bca441e8154bb444ac3d0d598b7fa244713df370a7f1e",
     "mouthSync": true
   },
   {
     "id": "nangong-wan-rose",
     "label": "南宫婉 · 蔷薇连体衣 · 冰川蓝",
     "file": "assets/optional-models/rose-lace/Nangong-Wan-Rose.vrm",
-    "size": 48654752,
-    "sha256": "7f745cf697260c8ec69a908c66de3b517bc218fc4d06fb54d813cabc12d9527f",
+    "size": 50507740,
+    "sha256": "7e2a281d76877b5e111a2ec0621453e6e5f316bed512d265df1efe3a61d26bed",
     "mouthSync": true
   },
   {
     "id": "mu-peiling-rose",
     "label": "慕沛灵 · 蔷薇连体衣 · 胭脂红",
     "file": "assets/optional-models/rose-lace/Mu-Peiling-Rose.vrm",
-    "size": 41489348,
-    "sha256": "14a181f48d1913d913632df26389a7eb1b2f6197ad82256b15076a02dc6a57cd",
+    "size": 42650932,
+    "sha256": "17e48220689cda5c9ef8ed84474a99ba3ca313b9ee34075efa80f513dd6179b0",
     "mouthSync": true
   },
   {
     "id": "mei-ning-rose",
     "label": "梅凝 · 蔷薇连体衣 · 竹青",
     "file": "assets/optional-models/rose-lace/Mei-Ning-Rose.vrm",
-    "size": 45958288,
-    "sha256": "913fa2137cb8ee4e16b0d8ce7fd1a1bd68042b8df49592e9fcfbb7144d25aa26",
+    "size": 47852796,
+    "sha256": "b81d001a66630d3c9e5bdc5f21687d674df3f76e26bc8ce8c186bd00be3fd48b",
     "mouthSync": true
   },
   {
     "id": "nangong-que-rose",
     "label": "南宫阙 · 蔷薇连体衣 · 靛蓝",
     "file": "assets/optional-models/rose-lace/Nangong-Que-Rose.vrm",
-    "size": 43379156,
-    "sha256": "380059bc71735042f5c6a8d0b62a5d993cc51907c54e500ce4096364ad7369f0",
+    "size": 43344448,
+    "sha256": "86605168a0b88674342e99c6ed9f3a984180ae9ca47a7da71584ed98d4998ae3",
     "mouthSync": true
   },
   {
     "id": "feng-bing-rose",
     "label": "凤冰 · 蔷薇连体衣 · 孔雀蓝",
     "file": "assets/optional-models/rose-lace/Feng-Bing-Rose.vrm",
-    "size": 43046172,
-    "sha256": "950d370c211e90028a36192f1a5198c821f58cca0fce6d8121f7ea095d074c19",
+    "size": 43815384,
+    "sha256": "7d2aa078af2c957763e18b0b79568ff7f676579ea6a586321c89671584ea26e4",
     "mouthSync": true
   },
   {
     "id": "bai-ning-rose",
     "label": "白凝 · 蔷薇连体衣 · 烟紫",
     "file": "assets/optional-models/rose-lace/Bai-Ning-Rose.vrm",
-    "size": 43992256,
-    "sha256": "28219dcbd00bb06624d8c33017d511612e593713913371b951d7c433c7d4647c",
+    "size": 45421632,
+    "sha256": "c43387488684d76b673b0a179c58ee9a66dc620db54e8dff9cbd8be77870b158",
     "mouthSync": true
   },
   {
     "id": "lu-furen-rose",
     "label": "陆夫人 · 蔷薇连体衣 · 曜黑",
     "file": "assets/optional-models/rose-lace/Lu-Furen-Rose.vrm",
-    "size": 42374792,
-    "sha256": "fdde6a1b69a453affbd8cdc8726285ebe49e426fc0139466b390122604decaaa",
+    "size": 44602700,
+    "sha256": "12f1d1221c7323f11b9a0d7d5d09b29123a1652ca45cc108973790721497c706",
     "mouthSync": true
   },
   {
