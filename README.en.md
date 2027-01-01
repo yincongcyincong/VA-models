@@ -10,6 +10,8 @@ Open **Settings → Model Library** in [VA Desktop](https://github.com/yincongcy
 
 ## Download models
 
+[Xiao Nuomi · Download VRM](assets/models/sunbeam/Sunbeam.vrm?raw=true)
+
 [AI Girls and DeepSeek outfits](#ai-girls) · [Super Wings](#super-wings) · [Universe Guardians & Rainbow Guardians](#universe-guardians) · [Sheriff Labrador](#sheriff-labrador) · [A Record of a Mortal’s Journey to Immortality](#fanren) · [Chainsaw Man](#chainsaw-man) · [Voice setup](#voice-reference-audio) · [Credits](#credits-and-licenses)
 
 Click a portrait to see the full-size image. Use the links below it to download the model. To use a character’s voice, also download the voice settings and all matching audio clips.
@@ -315,7 +317,7 @@ In version 1.1, Sheriff Labrador and Officer Doberman use one mouth mesh for smi
 
 Each row shows the available outfits for one character. Click a portrait to enlarge it, or choose **More angles** for side and back views and facial close-ups. Zi Ling’s white robes are also available in the standard outfit column.
 
-[Hand close-ups and waving poses for nine characters in their standard outfits](assets/fronts/fanren-hands.jpg)
+[Rose lace bodysuits for ten characters](assets/optional-models/rose-lace/) · [Hand close-ups and waving poses for nine characters in their standard outfits](assets/fronts/fanren-hands.jpg)
 
 <table>
   <tr>
@@ -528,10 +530,10 @@ Ten characters have voice clips from the animated series in the standard outfit 
 <details>
 <summary>Outfit and animation notes</summary>
 
-- Each character’s swimwear and pearl lace versions share the same head, proportions, and skeleton. Both support blinking, lip sync, and dance steps.
-- On both outfits, the shoulders, neck, and body match the character’s complexion. The jawline blends into the neck on both sides. Select **More angles** for close-ups from the front, three-quarter view, and side.
+- Each character’s swimwear, pearl lace and rose lace versions share the same head, proportions, and skeleton. All three support blinking, lip sync, and dance steps.
+- On all three outfits, the shoulders, neck, and body match the character’s complexion. The jawline blends into the neck on both sides. Select **More angles** for close-ups from the front, three-quarter view, and side.
 - The standard outfits for Song Yu in teal, Zi Ling in purple, and Yin Yue were reconstructed from four views with Hunyuan. Song Yu’s forearms hang more naturally in profile.
-- All 20 swimwear and pearl lace models share a hand design with 15 finger joints per hand. On the standard outfits, the wrists fit the cuffs and forearms, and the cuffs rotate with the forearms as the palms turn.
+- All 30 alternate outfits share a hand design with 15 finger joints per hand. On the standard outfits, the wrists fit the cuffs and forearms, and the cuffs rotate with the forearms as the palms turn.
 - Zi Ling in white has a rounder chin and a slimmer neck, waist, and hip profile.
 - Feng Bing has a narrower upper neck. Bai Ning retains the corrected nose bridge and skin tone in front of her ears. Mei Ning’s and Nangong Wan’s long hair fits the alternate outfit rigs.
 
