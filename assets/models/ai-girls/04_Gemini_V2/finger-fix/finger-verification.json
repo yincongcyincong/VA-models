@@ -1,0 +1,1435 @@
+{
+  "allChecksPassed": true,
+  "generatedAt": "2027-01-01",
+  "model": {
+    "upstreamBase": {
+      "path": "assets/models/ai-girls/04_Gemini_V2/model.vrm",
+      "size": 59798384,
+      "sha256": "c3ad47c001fb1e0b4dfcad4549ef85a8dabe010510e208922e2587264bf6fccf",
+      "gitBlobSha": "64110e1d40b8a87ce2a9c5d5dd41b92579cdb133"
+    },
+    "newModel": {
+      "path": "assets/models/ai-girls/04_Gemini_V2/model.vrm",
+      "size": 59807492,
+      "sha256": "c2bf8206902a7b9ec08d654b2aa531ea2947f66ad4567f310ea107c35089904b",
+      "gitBlobSha": "2a4c41ae8bcf0470ed0e26520dac5581fa591d51",
+      "sizeDeltaBytes": 9108
+    },
+    "humanBones": {
+      "before": 22,
+      "after": 52
+    },
+    "skinJoints": {
+      "before": 22,
+      "after": 52
+    },
+    "modifiedFingerVertices": 3160,
+    "unchangedVerticesByteIdentical": 138098
+  },
+  "reproducibility": {
+    "pureNodeBuildOnlyZeroDependencies": true,
+    "buildCommand": "node build_finger_model.mjs <upstream-model.vrm> finger-rig-data.json out.vrm",
+    "consecutiveBuildsByteIdentical": true,
+    "run1Sha256": "c2bf8206902a7b9ec08d654b2aa531ea2947f66ad4567f310ea107c35089904b",
+    "run2Sha256": "c2bf8206902a7b9ec08d654b2aa531ea2947f66ad4567f310ea107c35089904b",
+    "weightsGeneratorDeterministic": true,
+    "fingerRigDataSha256": "dc3b828d4ec9bc47bc879528016736a4f539c3163d1ee30f1d0f8bb05e9cea98",
+    "verifiedFromPristineUpstreamFile": "/root/autodl-tmp/repo-master/AI-Avatars/VRM/04_Gemini_V2.vrm (SHA-256 c3ad47c001fb1e0b4dfcad4549ef85a8dabe010510e208922e2587264bf6fccf)"
+  },
+  "checksSummary": [
+    {
+      "name": "base_model_sha256_matches_upstream_catalog",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "byte_level_verifier_all_passed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reproducible_node_build_identical_sha_run1_run2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "compute_finger_weights_regenerates_identical_finger_rig_data",
+      "passed": true,
+      "detail": {
+        "fingerRigDataSha256": "dc3b828d4ec9bc47bc879528016736a4f539c3163d1ee30f1d0f8bb05e9cea98",
+        "regeneratedIdenticalVerifiedOnAutoDL": true
+      }
+    },
+    {
+      "name": "three_vrm_loads_zero_errors_zero_warnings_0_unknown_bone",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "humanBones_22_to_52_and_all_nodes_found",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "va_findFinger_0_to_30_and_handrig_init_0_to_14",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "30_raw_and_30_normalized_bones_move_own_skin_with_zero_outside_leak",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unmodified_vertices_rest_skin_diff_exact_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "expression_render_pixel_diff_exact_zero_4_presets",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all_modified_vertex_weights_valid_and_normalized",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "zero_sleeve_or_non_skin_vertices_modified",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all_poses_no_nan_skinned_vertices",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all_4_evidence_pngs_under_2MB_and_reviewed_with_read_image",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "byteLevelReport": {
+    "base_upstream": {
+      "sha256": "c3ad47c001fb1e0b4dfcad4549ef85a8dabe010510e208922e2587264bf6fccf",
+      "size": 59798384
+    },
+    "new_model": {
+      "sha256": "c2bf8206902a7b9ec08d654b2aa531ea2947f66ad4567f310ea107c35089904b",
+      "size": 59807492,
+      "sizeDeltaBytes": 9108,
+      "nodesCount": 54,
+      "humanBonesCount": 52,
+      "skinJointsCount": 52,
+      "ibmAccessorCount": 52
+    },
+    "nodes_hierarchy_ibm": {
+      "original24NodesUnchangedExceptHandChildrenAppend": true,
+      "newNodesAppendedAtIndices24To53": true,
+      "duplicateParentLinks": 0,
+      "all30NewNodesReachableFromSceneRootsAndAcyclic": true,
+      "newFingerParentLinksMatchFingerRigData": true,
+      "skinJointsFirst22Identical": true,
+      "skinJointsTotal52": true,
+      "first22IBMBytesIdentical": true,
+      "last30IBMMatchFingerRigDataFloat32": true,
+      "new30JointsRestWorldMatrixTimesIBMMaxAbsErrorFromIdentity": 1.0807655870248567e-07,
+      "original22HumanBonesUnchanged": true,
+      "new30HumanBoneKeysExactVRM1Standard": true,
+      "new30HumanBoneNodeIndicesAndNamesValid": true
+    },
+    "geometry_material_texture_json": {
+      "originalBinPrefixBytesOutsideMainJWIdentical": true,
+      "diffBytesOutsideMainJW": 0,
+      "allNonMainJWAttributesIndicesMorphTargetsIdentical": true,
+      "mouthInteriorJOINTS0WEIGHTS0Identical": true,
+      "allAttributesReport": {
+        "m0p0:JOINTS_0": true,
+        "m0p0:NORMAL": true,
+        "m0p0:POSITION": true,
+        "m0p0:WEIGHTS_0": true,
+        "m1p0:COLOR_0": true,
+        "m1p0:COLOR_1": true,
+        "m1p0:JOINTS_0": false,
+        "m1p0:NORMAL": true,
+        "m1p0:POSITION": true,
+        "m1p0:TEXCOORD_0": true,
+        "m1p0:WEIGHTS_0": false
+      },
+      "meshesJsonUnchanged": true,
+      "originalAccessorsUnchanged": true,
+      "originalBufferViewsUnchanged": true,
+      "onlyOneNewAccessorAndBufferViewAppended": true,
+      "topLevelJsonFieldsUnchanged": true,
+      "topLevelJsonFieldsDetail": {
+        "materials": true,
+        "meshes": true,
+        "images": true,
+        "scenes": true,
+        "asset": true,
+        "samplers": true,
+        "extensionsUsed": true,
+        "scene": true,
+        "textures": true
+      },
+      "skinsNonJointIbmFieldsUnchanged": true,
+      "vrmExtensionNonHumanBonesUnchanged": true,
+      "humanoidNonHumanBonesUnchanged": true,
+      "metaAuthors": [
+        "ApprenTice (model source)",
+        "ZipZipPipe (character design)",
+        "VA contributors (VRM adaptation)"
+      ],
+      "expressionPresetCount": 18
+    },
+    "weights_regression": {
+      "changedVerticesTotal": 3160,
+      "expectedModifiedVerticesFromData": 3160,
+      "changedSetMatchesDataExactly": true,
+      "unchangedVerticesCount": 138098,
+      "unchangedVerticesJOINTS0WEIGHTS0_100pctByteIdentical": true,
+      "protectedSleeveAndNonSkinVertexCount": 2361,
+      "protectedSleeveAndNonSkinOverlapCount": 0,
+      "modifiedVerticesNonHandForeArmUpstreamWeightMax": 0.0,
+      "modifiedVerticesYRangeMeters": [
+        0.24929198622703552,
+        0.2852659523487091
+      ],
+      "all141258VerticesWeightSumMaxAbsErrorVs1": 5.21540641784668e-08,
+      "allVerticesNaNOrInfCount": 0,
+      "allVerticesOutOfRangeOrNegativeJointCount": 0,
+      "allVerticesDuplicatePositiveJointSlotCount": 0
+    },
+    "all_byte_level_checks_passed": true,
+    "failed_check_indices": []
+  },
+  "threeVrmAndVaRuntime": {
+    "generatedAtUtc": "2026-12-31T21:30:14.482Z",
+    "runtime": {
+      "three": "0.188.0",
+      "threeVrm": "3.7.0",
+      "webgl": {
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "elapsedMs": 41605
+    },
+    "initInfo": {
+      "baseSha256": "c3ad47c001fb1e0b4dfcad4549ef85a8dabe010510e208922e2587264bf6fccf",
+      "candSha256": "c2bf8206902a7b9ec08d654b2aa531ea2947f66ad4567f310ea107c35089904b",
+      "baseBytes": 59798384,
+      "candBytes": 59807492,
+      "baseWarnings": [],
+      "candWarnings": [],
+      "baseErrors": [],
+      "candErrors": []
+    },
+    "numeric": {
+      "load": {
+        "baseWarnings": [],
+        "candWarnings": [],
+        "baseErrors": [],
+        "candErrors": [],
+        "baseHumanBones": 22,
+        "candHumanBones": 52,
+        "baseSkinBones": 22,
+        "candSkinBones": 52,
+        "candFingerNormalizedFound": 30,
+        "candFingerRawFound": 30,
+        "baseFingerNormalizedFound": 0,
+        "candAll52NormalizedFound": true,
+        "candAll52RawFound": true
+      },
+      "restIdentity": {
+        "unmodifiedVerticesMaxSkinDiffMeters": 0,
+        "mainMeshMaxVertexDiffMeters": 8.940696716308594e-08,
+        "mouthMeshMaxVertexDiffMeters": 0,
+        "restVertexCountChecked": 141258
+      },
+      "skeletonLoadedChecks": {
+        "maxBoneMatrixWorldTimesIBMMinusIdentityErrorAtRest52": 6.098454651769112e-06,
+        "first22BoneInversesMaxDiffLoaded": 0,
+        "original22RawBoneTRSMaxDiffAtRest": 0.0007769701201032559,
+        "perBoneOrig22Diff": {
+          "chest": [
+            0,
+            0,
+            0
+          ],
+          "head": [
+            0,
+            0.000461,
+            0.000461
+          ],
+          "hips": [
+            0,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0.000407,
+            0.000407
+          ],
+          "leftHand": [
+            0,
+            0.000465,
+            0.000465
+          ],
+          "leftLowerArm": [
+            0,
+            0,
+            0
+          ],
+          "leftLowerLeg": [
+            0,
+            1.11e-05,
+            1.11e-05
+          ],
+          "leftShoulder": [
+            0,
+            0,
+            0
+          ],
+          "leftToes": [
+            0,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            0,
+            0.000356,
+            0.000356
+          ],
+          "leftUpperLeg": [
+            0,
+            0,
+            0
+          ],
+          "neck": [
+            0,
+            0,
+            0
+          ],
+          "rightFoot": [
+            0,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ],
+          "rightLowerArm": [
+            0,
+            0.000777,
+            0.000777
+          ],
+          "rightLowerLeg": [
+            0,
+            0,
+            0
+          ],
+          "rightShoulder": [
+            0,
+            0,
+            0
+          ],
+          "rightToes": [
+            0,
+            0.000403,
+            0.000403
+          ],
+          "rightUpperArm": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperLeg": [
+            0,
+            0.000156,
+            0.000156
+          ],
+          "spine": [
+            0,
+            0,
+            0
+          ],
+          "upperChest": [
+            0,
+            0.000569,
+            0.000569
+          ]
+        }
+      },
+      "vaFindFinger": {
+        "base": {
+          "validVRM1FingerCallsTotal": 30,
+          "foundCount": 0,
+          "handRigInitCallsTotal": 14,
+          "handRigInitCallsFound": 0,
+          "createHandRigKnucklesNonNull": 0,
+          "createHandRigKnucklesTotal": 8
+        },
+        "cand": {
+          "validVRM1FingerCallsTotal": 30,
+          "foundCount": 30,
+          "handRigInitCallsTotal": 14,
+          "handRigInitCallsFound": 14,
+          "createHandRigKnucklesNonNull": 8,
+          "createHandRigKnucklesTotal": 8
+        }
+      },
+      "vaHandGesturesLive": [
+        {
+          "key": "pose-heart",
+          "settings": {
+            "mode": "aim",
+            "mirror": {
+              "from": {
+                "anchor": "center",
+                "offset": [
+                  0,
+                  -0.28,
+                  0.66
+                ],
+                "gap": 0.5
+              },
+              "bend": [
+                1,
+                -1,
+                0
+              ],
+              "fingers": [
+                -0.29,
+                1,
+                0
+              ],
+              "palm": [
+                0.18,
+                0,
+                1
+              ],
+              "curl": [
+                0.73,
+                0.14
+              ]
+            }
+          },
+          "elapsed": 0.6,
+          "base": {
+            "knucklesNonNull": 0,
+            "intermediateRawLocalAngleDeg": [],
+            "proximalRawLocalAngleDeg": [],
+            "maxFingerResidualVsRigidWristMeters": 0.038767,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "maxEdgeStretchRatio": 3.522,
+              "meanEdgeStretchRatio": 1.0576,
+              "edgeCount": 10039,
+              "minOriginalEdgeLengthMeters": 0.0008
+            }
+          },
+          "cand": {
+            "knucklesNonNull": 8,
+            "intermediateRawLocalAngleDeg": [
+              41.83,
+              49.85,
+              57.87,
+              65.89,
+              41.83,
+              49.85,
+              57.87,
+              65.89
+            ],
+            "proximalRawLocalAngleDeg": [
+              0.02,
+              0.04,
+              0.04,
+              0.05,
+              0.02,
+              0,
+              0,
+              0
+            ],
+            "maxFingerResidualVsRigidWristMeters": 0.021326,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "maxEdgeStretchRatio": 1.821,
+              "meanEdgeStretchRatio": 1.0399,
+              "edgeCount": 10039,
+              "minOriginalEdgeLengthMeters": 0.0008
+            }
+          }
+        },
+        {
+          "key": "palmup-curl",
+          "settings": {
+            "mode": "aim",
+            "mirror": {
+              "from": {
+                "anchor": "center",
+                "offset": [
+                  0,
+                  -0.1,
+                  0.76
+                ],
+                "gap": 0.85
+              },
+              "bend": [
+                0.9,
+                -0.5,
+                0.2
+              ],
+              "fingers": [
+                0.88,
+                0.3,
+                0
+              ],
+              "palm": [
+                0,
+                1,
+                0
+              ],
+              "curl": [
+                0.85,
+                0.1
+              ]
+            }
+          },
+          "elapsed": 0.5,
+          "base": {
+            "knucklesNonNull": 0,
+            "intermediateRawLocalAngleDeg": [],
+            "proximalRawLocalAngleDeg": [],
+            "maxFingerResidualVsRigidWristMeters": 0.055925,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "maxEdgeStretchRatio": 14.509,
+              "meanEdgeStretchRatio": 1.1323,
+              "edgeCount": 10039,
+              "minOriginalEdgeLengthMeters": 0.0008
+            }
+          },
+          "cand": {
+            "knucklesNonNull": 8,
+            "intermediateRawLocalAngleDeg": [
+              48.7,
+              54.43,
+              60.16,
+              65.89,
+              48.7,
+              54.43,
+              60.16,
+              65.89
+            ],
+            "proximalRawLocalAngleDeg": [
+              0.02,
+              0.04,
+              0.04,
+              0.05,
+              0.02,
+              0,
+              0,
+              0
+            ],
+            "maxFingerResidualVsRigidWristMeters": 0.021785,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "maxEdgeStretchRatio": 1.756,
+              "meanEdgeStretchRatio": 1.0387,
+              "edgeCount": 10039,
+              "minOriginalEdgeLengthMeters": 0.0008
+            }
+          }
+        },
+        {
+          "key": "soft-curl",
+          "settings": {
+            "mode": "aim",
+            "right": {
+              "from": {
+                "anchor": "shoulder",
+                "offset": [
+                  -0.32,
+                  0.04,
+                  1.35
+                ]
+              },
+              "bend": [
+                0.7,
+                -0.5,
+                0.1
+              ],
+              "fingers": [
+                0.9,
+                0.32,
+                0
+              ],
+              "palm": [
+                0,
+                0.85,
+                0.5
+              ],
+              "curl": [
+                0.38,
+                0.045
+              ]
+            }
+          },
+          "elapsed": 0.5,
+          "base": {
+            "knucklesNonNull": 0,
+            "intermediateRawLocalAngleDeg": [],
+            "proximalRawLocalAngleDeg": [],
+            "maxFingerResidualVsRigidWristMeters": 0.051274,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "maxEdgeStretchRatio": 4.941,
+              "meanEdgeStretchRatio": 1.0469,
+              "edgeCount": 10039,
+              "minOriginalEdgeLengthMeters": 0.0008
+            }
+          },
+          "cand": {
+            "knucklesNonNull": 8,
+            "intermediateRawLocalAngleDeg": [
+              0,
+              0,
+              0.03,
+              0.04,
+              21.77,
+              24.35,
+              26.93,
+              29.51
+            ],
+            "proximalRawLocalAngleDeg": [
+              0.02,
+              0.04,
+              0.04,
+              0.05,
+              0.02,
+              0,
+              0,
+              0
+            ],
+            "maxFingerResidualVsRigidWristMeters": 0.009828,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "maxEdgeStretchRatio": 1.25,
+              "meanEdgeStretchRatio": 1.0076,
+              "edgeCount": 10039,
+              "minOriginalEdgeLengthMeters": 0.0008
+            }
+          }
+        },
+        {
+          "key": "wave",
+          "settings": {
+            "mode": "aim",
+            "right": {
+              "from": {
+                "anchor": "shoulder",
+                "offset": [
+                  -0.53,
+                  0.46,
+                  0.32
+                ],
+                "swing": [
+                  0.065,
+                  0,
+                  0
+                ]
+              },
+              "bend": [
+                -0.8,
+                -0.7,
+                0.05
+              ],
+              "fingers": [
+                -0.24,
+                1,
+                0
+              ],
+              "fingerSwing": [
+                0.32,
+                0,
+                0
+              ],
+              "palm": [
+                0,
+                0,
+                1
+              ]
+            },
+            "frequency": 8.5
+          },
+          "elapsed": 0.22,
+          "base": {
+            "knucklesNonNull": 0,
+            "intermediateRawLocalAngleDeg": [],
+            "proximalRawLocalAngleDeg": [],
+            "maxFingerResidualVsRigidWristMeters": 0.041973,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "maxEdgeStretchRatio": 4.33,
+              "meanEdgeStretchRatio": 1.0336,
+              "edgeCount": 10039,
+              "minOriginalEdgeLengthMeters": 0.0008
+            }
+          },
+          "cand": {
+            "knucklesNonNull": 8,
+            "intermediateRawLocalAngleDeg": [
+              0,
+              0,
+              0.03,
+              0.04,
+              0.02,
+              0.02,
+              0,
+              0
+            ],
+            "proximalRawLocalAngleDeg": [
+              0.02,
+              0.04,
+              0.04,
+              0.05,
+              0.02,
+              0,
+              0,
+              0
+            ],
+            "maxFingerResidualVsRigidWristMeters": 0.000254,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "maxEdgeStretchRatio": 1.026,
+              "meanEdgeStretchRatio": 1,
+              "edgeCount": 10039,
+              "minOriginalEdgeLengthMeters": 0.0008
+            }
+          }
+        },
+        {
+          "key": "kiss",
+          "settings": {
+            "mode": "aim",
+            "right": {
+              "from": {
+                "anchor": "head",
+                "offset": [
+                  -0.13,
+                  -0.09,
+                  0.36
+                ]
+              },
+              "to": {
+                "anchor": "shoulder",
+                "offset": [
+                  -0.55,
+                  0.24,
+                  0.54
+                ]
+              },
+              "bend": [
+                -1,
+                -0.75,
+                0
+              ],
+              "fingers": [
+                0.24,
+                1,
+                0
+              ],
+              "fingerRelease": [
+                -0.58,
+                -0.75,
+                0.58
+              ],
+              "palm": [
+                0,
+                0.35,
+                -0.94
+              ],
+              "palmRelease": [
+                0,
+                0.65,
+                0.88
+              ]
+            },
+            "release": [
+              0.42,
+              0.24
+            ]
+          },
+          "elapsed": 0.3,
+          "base": {
+            "knucklesNonNull": 0,
+            "intermediateRawLocalAngleDeg": [],
+            "proximalRawLocalAngleDeg": [],
+            "maxFingerResidualVsRigidWristMeters": 0.028157,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "maxEdgeStretchRatio": 3.447,
+              "meanEdgeStretchRatio": 1.0227,
+              "edgeCount": 10039,
+              "minOriginalEdgeLengthMeters": 0.0008
+            }
+          },
+          "cand": {
+            "knucklesNonNull": 8,
+            "intermediateRawLocalAngleDeg": [
+              0,
+              0,
+              0.03,
+              0.04,
+              0.02,
+              0.02,
+              0,
+              0
+            ],
+            "proximalRawLocalAngleDeg": [
+              0.02,
+              0.04,
+              0.04,
+              0.05,
+              0.02,
+              0,
+              0,
+              0
+            ],
+            "maxFingerResidualVsRigidWristMeters": 0.00071,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "maxEdgeStretchRatio": 1.107,
+              "meanEdgeStretchRatio": 1.0001,
+              "edgeCount": 10039,
+              "minOriginalEdgeLengthMeters": 0.0008
+            }
+          }
+        },
+        {
+          "key": "dance",
+          "settings": {
+            "mode": "follow",
+            "frequency": 4,
+            "phase": 0.9,
+            "roll": 0.13,
+            "flex": 0.12,
+            "restFlex": -0.065
+          },
+          "elapsed": 0.45,
+          "base": {
+            "knucklesNonNull": 0,
+            "intermediateRawLocalAngleDeg": [],
+            "proximalRawLocalAngleDeg": [],
+            "maxFingerResidualVsRigidWristMeters": 0.000691,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "maxEdgeStretchRatio": 1.056,
+              "meanEdgeStretchRatio": 1.0008,
+              "edgeCount": 10039,
+              "minOriginalEdgeLengthMeters": 0.0008
+            }
+          },
+          "cand": {
+            "knucklesNonNull": 8,
+            "intermediateRawLocalAngleDeg": [
+              0,
+              0,
+              0.03,
+              0.04,
+              0.02,
+              0.02,
+              0,
+              0
+            ],
+            "proximalRawLocalAngleDeg": [
+              0.02,
+              0.04,
+              0.04,
+              0.05,
+              0.02,
+              0,
+              0,
+              0
+            ],
+            "maxFingerResidualVsRigidWristMeters": 9.2e-05,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "maxEdgeStretchRatio": 1.014,
+              "meanEdgeStretchRatio": 1,
+              "edgeCount": 10039,
+              "minOriginalEdgeLengthMeters": 0.0008
+            }
+          }
+        }
+      ],
+      "singleBoneIsolation30": {
+        "perBone": [
+          {
+            "bone": "leftThumbMetacarpal",
+            "maxOverallDispMeters": 0.015373,
+            "movedVertexCount": 351,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "leftThumbProximal",
+            "maxOverallDispMeters": 0.008433,
+            "movedVertexCount": 303,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "leftThumbDistal",
+            "maxOverallDispMeters": 0.00359,
+            "movedVertexCount": 229,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "leftIndexProximal",
+            "maxOverallDispMeters": 0.016206,
+            "movedVertexCount": 451,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "leftIndexIntermediate",
+            "maxOverallDispMeters": 0.009046,
+            "movedVertexCount": 243,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "leftIndexDistal",
+            "maxOverallDispMeters": 0.003862,
+            "movedVertexCount": 148,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "leftMiddleProximal",
+            "maxOverallDispMeters": 0.018142,
+            "movedVertexCount": 731,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "leftMiddleIntermediate",
+            "maxOverallDispMeters": 0.010146,
+            "movedVertexCount": 375,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "leftMiddleDistal",
+            "maxOverallDispMeters": 0.004688,
+            "movedVertexCount": 253,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "leftRingProximal",
+            "maxOverallDispMeters": 0.017092,
+            "movedVertexCount": 593,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "leftRingIntermediate",
+            "maxOverallDispMeters": 0.009572,
+            "movedVertexCount": 285,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "leftRingDistal",
+            "maxOverallDispMeters": 0.004376,
+            "movedVertexCount": 197,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "leftLittleProximal",
+            "maxOverallDispMeters": 0.009599,
+            "movedVertexCount": 342,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "leftLittleIntermediate",
+            "maxOverallDispMeters": 0.005182,
+            "movedVertexCount": 214,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "leftLittleDistal",
+            "maxOverallDispMeters": 0.001707,
+            "movedVertexCount": 110,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "rightThumbMetacarpal",
+            "maxOverallDispMeters": 0.01571,
+            "movedVertexCount": 348,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "rightThumbProximal",
+            "maxOverallDispMeters": 0.008746,
+            "movedVertexCount": 298,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "rightThumbDistal",
+            "maxOverallDispMeters": 0.003697,
+            "movedVertexCount": 224,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "rightIndexProximal",
+            "maxOverallDispMeters": 0.015817,
+            "movedVertexCount": 481,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "rightIndexIntermediate",
+            "maxOverallDispMeters": 0.008884,
+            "movedVertexCount": 253,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "rightIndexDistal",
+            "maxOverallDispMeters": 0.00401,
+            "movedVertexCount": 165,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "rightMiddleProximal",
+            "maxOverallDispMeters": 0.017319,
+            "movedVertexCount": 635,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "rightMiddleIntermediate",
+            "maxOverallDispMeters": 0.009588,
+            "movedVertexCount": 261,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "rightMiddleDistal",
+            "maxOverallDispMeters": 0.004004,
+            "movedVertexCount": 178,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "rightRingProximal",
+            "maxOverallDispMeters": 0.016607,
+            "movedVertexCount": 640,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "rightRingIntermediate",
+            "maxOverallDispMeters": 0.009272,
+            "movedVertexCount": 291,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "rightRingDistal",
+            "maxOverallDispMeters": 0.004065,
+            "movedVertexCount": 193,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "rightLittleProximal",
+            "maxOverallDispMeters": 0.010881,
+            "movedVertexCount": 384,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "rightLittleIntermediate",
+            "maxOverallDispMeters": 0.005935,
+            "movedVertexCount": 241,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          },
+          {
+            "bone": "rightLittleDistal",
+            "maxOverallDispMeters": 0.002338,
+            "movedVertexCount": 124,
+            "nonModifiedVerticesMaxDispMeters": 0,
+            "oppositeHandMaxDispMeters": 0
+          }
+        ],
+        "minMaxOverallDispMeters": 0.001707,
+        "maxNonModifiedVerticesDispMeters": 0,
+        "maxOppositeHandDispMeters": 0,
+        "all30MoveOwnSkin": true
+      },
+      "normalizedChannel30": {
+        "bonesMovingSkinWithZeroOutsideLeak": 30,
+        "total": 30,
+        "maxUnmodifiedVertexDispMeters": 4.316356117373879e-08
+      },
+      "articulationPosesNumeric": {
+        "spread": {
+          "maxVertexDispMeters": 0.01915,
+          "nanSkinnedComponents": 0,
+          "edgeStretchHandRegion": {
+            "maxEdgeStretchRatio": 1.652,
+            "meanEdgeStretchRatio": 1.0288,
+            "edgeCount": 10039,
+            "minOriginalEdgeLengthMeters": 0.0008
+          },
+          "otherFingerCoreMaxDispMeters": null
+        },
+        "half": {
+          "maxVertexDispMeters": 0.04476,
+          "nanSkinnedComponents": 0,
+          "edgeStretchHandRegion": {
+            "maxEdgeStretchRatio": 2.714,
+            "meanEdgeStretchRatio": 1.0763,
+            "edgeCount": 10039,
+            "minOriginalEdgeLengthMeters": 0.0008
+          },
+          "otherFingerCoreMaxDispMeters": null
+        },
+        "fist": {
+          "maxVertexDispMeters": 0.05776,
+          "nanSkinnedComponents": 0,
+          "edgeStretchHandRegion": {
+            "maxEdgeStretchRatio": 4.23,
+            "meanEdgeStretchRatio": 1.1274,
+            "edgeCount": 10039,
+            "minOriginalEdgeLengthMeters": 0.0008
+          },
+          "otherFingerCoreMaxDispMeters": null
+        },
+        "opposition": {
+          "maxVertexDispMeters": 0.03002,
+          "nanSkinnedComponents": 0,
+          "edgeStretchHandRegion": {
+            "maxEdgeStretchRatio": 3.399,
+            "meanEdgeStretchRatio": 1.029,
+            "edgeCount": 10039,
+            "minOriginalEdgeLengthMeters": 0.0008
+          },
+          "otherFingerCoreMaxDispMeters": null
+        },
+        "single_index": {
+          "maxVertexDispMeters": 0.0472,
+          "nanSkinnedComponents": 0,
+          "edgeStretchHandRegion": {
+            "maxEdgeStretchRatio": 1.609,
+            "meanEdgeStretchRatio": 1.0205,
+            "edgeCount": 10039,
+            "minOriginalEdgeLengthMeters": 0.0008
+          },
+          "otherFingerCoreMaxDispMeters": 0.001501
+        },
+        "single_middle": {
+          "maxVertexDispMeters": 0.0528,
+          "nanSkinnedComponents": 0,
+          "edgeStretchHandRegion": {
+            "maxEdgeStretchRatio": 2.305,
+            "meanEdgeStretchRatio": 1.0384,
+            "edgeCount": 10039,
+            "minOriginalEdgeLengthMeters": 0.0008
+          },
+          "otherFingerCoreMaxDispMeters": 0.002609
+        },
+        "single_ring": {
+          "maxVertexDispMeters": 0.05008,
+          "nanSkinnedComponents": 0,
+          "edgeStretchHandRegion": {
+            "maxEdgeStretchRatio": 2.411,
+            "meanEdgeStretchRatio": 1.0352,
+            "edgeCount": 10039,
+            "minOriginalEdgeLengthMeters": 0.0008
+          },
+          "otherFingerCoreMaxDispMeters": 0.002836
+        },
+        "single_little": {
+          "maxVertexDispMeters": 0.03206,
+          "nanSkinnedComponents": 0,
+          "edgeStretchHandRegion": {
+            "maxEdgeStretchRatio": 2.031,
+            "meanEdgeStretchRatio": 1.0169,
+            "edgeCount": 10039,
+            "minOriginalEdgeLengthMeters": 0.0008
+          },
+          "otherFingerCoreMaxDispMeters": 0.001654
+        },
+        "single_thumb": {
+          "maxVertexDispMeters": 0.01406,
+          "nanSkinnedComponents": 0,
+          "edgeStretchHandRegion": {
+            "maxEdgeStretchRatio": 1.518,
+            "meanEdgeStretchRatio": 1.0135,
+            "edgeCount": 10039,
+            "minOriginalEdgeLengthMeters": 0.0008
+          },
+          "otherFingerCoreMaxDispMeters": 0
+        }
+      },
+      "expressionRegression": {
+        "happy": {
+          "maxVertexDiffMeters": 8.940696716308594e-08
+        },
+        "surprised": {
+          "maxVertexDiffMeters": 8.940696716308594e-08
+        },
+        "aa": {
+          "maxVertexDiffMeters": 8.940696716308594e-08
+        },
+        "blink": {
+          "maxVertexDiffMeters": 8.940696716308594e-08
+        },
+        "sad": {
+          "maxVertexDiffMeters": 8.940696716308594e-08
+        }
+      }
+    },
+    "pageErrors": [],
+    "consoleErrors": [],
+    "consoleWarnings": []
+  },
+  "singleFingerInterference": {
+    "single_index": {
+      "maxVertexDispOutsideTargetFingerWeightsBelow05_mm": 0.433,
+      "maxDispVerticesWithTargetFingerWeightBelow0001_mm": 0.014
+    },
+    "single_middle": {
+      "maxVertexDispOutsideTargetFingerWeightsBelow05_mm": 0.513,
+      "maxDispVerticesWithTargetFingerWeightBelow0001_mm": 0.007
+    },
+    "single_ring": {
+      "maxVertexDispOutsideTargetFingerWeightsBelow05_mm": 0.534,
+      "maxDispVerticesWithTargetFingerWeightBelow0001_mm": 0.017
+    },
+    "single_little": {
+      "maxVertexDispOutsideTargetFingerWeightsBelow05_mm": 0.43,
+      "maxDispVerticesWithTargetFingerWeightBelow0001_mm": 0.013
+    },
+    "single_thumb": {
+      "maxVertexDispOutsideTargetFingerWeightsBelow05_mm": 0.299,
+      "maxDispVerticesWithTargetFingerWeightBelow0001_mm": 0.002
+    }
+  },
+  "restAndExpressionPixelDiffs": {
+    "rest": [
+      {
+        "id": "rest_left_palm",
+        "maxChannelDiff": 1,
+        "diffPixelCount": 7,
+        "totalPixels": 935000
+      },
+      {
+        "id": "rest_left_back",
+        "maxChannelDiff": 7,
+        "diffPixelCount": 50,
+        "totalPixels": 935000
+      },
+      {
+        "id": "rest_right_palm",
+        "maxChannelDiff": 2,
+        "diffPixelCount": 39,
+        "totalPixels": 935000
+      },
+      {
+        "id": "rest_right_back",
+        "maxChannelDiff": 2,
+        "diffPixelCount": 94,
+        "totalPixels": 935000
+      }
+    ],
+    "expressions": [
+      {
+        "expr": "happy",
+        "spec": {
+          "target": [
+            -1.670832615047585e-08,
+            0.3236000189124609,
+            -0.01663958432410418
+          ],
+          "right": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "halfW": 0.075
+        },
+        "files": {
+          "base": "expr_happy__base.png",
+          "cand": "expr_happy__cand.png"
+        },
+        "pixelDiffMSAA": {
+          "maxChannelDiff": 0,
+          "diffPixelCount": 0,
+          "totalPixels": 935000
+        }
+      },
+      {
+        "expr": "surprised",
+        "spec": {
+          "target": [
+            -1.670832615047585e-08,
+            0.3236000189124609,
+            -0.01663958432410418
+          ],
+          "right": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "halfW": 0.075
+        },
+        "files": {
+          "base": "expr_surprised__base.png",
+          "cand": "expr_surprised__cand.png"
+        },
+        "pixelDiffMSAA": {
+          "maxChannelDiff": 0,
+          "diffPixelCount": 0,
+          "totalPixels": 935000
+        }
+      },
+      {
+        "expr": "aa",
+        "spec": {
+          "target": [
+            -1.670832615047585e-08,
+            0.3236000189124609,
+            -0.01663958432410418
+          ],
+          "right": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "halfW": 0.075
+        },
+        "files": {
+          "base": "expr_aa__base.png",
+          "cand": "expr_aa__cand.png"
+        },
+        "pixelDiffMSAA": {
+          "maxChannelDiff": 0,
+          "diffPixelCount": 0,
+          "totalPixels": 935000
+        }
+      },
+      {
+        "expr": "blink",
+        "spec": {
+          "target": [
+            -1.670832615047585e-08,
+            0.3236000189124609,
+            -0.01663958432410418
+          ],
+          "right": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "halfW": 0.075
+        },
+        "files": {
+          "base": "expr_blink__base.png",
+          "cand": "expr_blink__cand.png"
+        },
+        "pixelDiffMSAA": {
+          "maxChannelDiff": 0,
+          "diffPixelCount": 0,
+          "totalPixels": 935000
+        }
+      }
+    ]
+  },
+  "visualReviewNotes": {
+    "method": "Each evidence PNG was opened with the read_image tool and cold-read by the author before packaging; three earlier weight/composition defects (cross-finger web weight jumps causing up to 16x edge stretch, foreshortened thumb pose directions, and board panel crop overflow) were fixed and re-inspected.",
+    "finalBoards": [
+      {
+        "file": "01-rest-skeleton-and-byte-boundary.png",
+        "sizeBytes": 670545,
+        "sha256": "de3047ba5c711fd394cd539df181a9c3ea3468acf3de28a42083621810e5477b",
+        "under2MB": true
+      },
+      {
+        "file": "02-full-articulation-ab.png",
+        "sizeBytes": 712031,
+        "sha256": "125b9de4f40bae0debb0f54bdb922578659b091ada23f0cb21ed7d5fe31797a2",
+        "under2MB": true
+      },
+      {
+        "file": "03-single-finger-isolation-ab.png",
+        "sizeBytes": 566221,
+        "sha256": "7c02660cce2e054fa43f21362e74bfd85234aeb0fb7ecc8a9ed695398b3bbb41",
+        "under2MB": true
+      },
+      {
+        "file": "04-va-hand-gestures-and-expr-ab.png",
+        "sizeBytes": 1447162,
+        "sha256": "28cd559a9518a5eb9c27ee9d006c5cb31bbed7eda21d52223058cb29a8346f70",
+        "under2MB": true
+      }
+    ]
+  },
+  "licenseAndAttribution": {
+    "license": "CC BY-NC-SA 4.0",
+    "licenseFileInRepo": "assets/models/ai-girls/LICENSE.md",
+    "vrmMetaLicenseUrl": "https://vrm.dev/licenses/1.0/",
+    "vrmMetaOtherLicenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "vrmMetaAuthors": [
+      "ApprenTice (model source)",
+      "ZipZipPipe (character design)",
+      "VA contributors (VRM adaptation)"
+    ],
+    "characterDesign": "ZipZipPipe《大 AI 与小 AI 们》",
+    "modelSource": "ApprenTice「AI 娘全家桶」",
+    "vrmAdaptation": "VA 项目贡献者",
+    "modificationDate": "2027-01-01",
+    "modifiedBy": "wobenshiwomu",
+    "modificationSummary": "Added 30 VRM 1.0 finger human bones and finger-region smooth skin weights only; original geometry, textures, expressions, 22 human bones and non-finger weights unchanged. Derivative model remains under CC BY-NC-SA 4.0."
+  }
+}
