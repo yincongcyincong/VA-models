@@ -158,6 +158,10 @@
 
 表中角色的 ZipVoice 和 CosyVoice2 配置共用同一段录音和台词。
 
+## 电锯人
+
+[电次](chainsaw-man/denji/)、[雷塞](chainsaw-man/reze/)和[玛奇玛](chainsaw-man/makima/)是《电锯人》的同人模型，角色原型来自藤本树的原作。三款 VRM 均署名为 `VA local adaptation`，保留文件内的使用限制。
+
 ## 原包署名说明
 
 ## 作者：

@@ -10,7 +10,7 @@
 
 ## 模型下载
 
-[AI 娘与 DeepSeek 换装](#ai-girls) · [超级飞侠](#super-wings) · [宇宙护卫队与彩虹护卫队](#universe-guardians) · [安全警长啦咘啦哆](#sheriff-labrador) · [凡人修仙传](#fanren) · [音色使用说明](#voice-reference-audio)
+[AI 娘与 DeepSeek 换装](#ai-girls) · [超级飞侠](#super-wings) · [宇宙护卫队与彩虹护卫队](#universe-guardians) · [安全警长啦咘啦哆](#sheriff-labrador) · [凡人修仙传](#fanren) · [电锯人](#chainsaw-man) · [音色使用说明](#voice-reference-audio)
 
 点击角色正面图可查看大图。图片下方提供模型下载链接。需要角色音色时，请一并下载对应的参考录音和音色配置。
 
@@ -531,6 +531,18 @@
 - 凤冰的上颈收窄，白凝保留了修正后的鼻梁和耳前肤色。梅凝和南宫婉的长发适配了换装骨架。
 
 </details>
+
+<a name="chainsaw-man"></a>
+
+### 电锯人
+
+| 角色 | 多角度预览 | 模型 |
+| --- | --- | --- |
+| 电次 | [![电次](assets/models/chainsaw-man/denji/Preview.jpg)](assets/models/chainsaw-man/denji/Preview.jpg) | [下载 VRM](assets/models/chainsaw-man/denji/Denji.vrm?raw=true) |
+| 雷塞 | [![雷塞](assets/models/chainsaw-man/reze/Preview.jpg)](assets/models/chainsaw-man/reze/Preview.jpg) | [下载 VRM](assets/models/chainsaw-man/reze/Reze.vrm?raw=true) |
+| 玛奇玛 | [![玛奇玛](assets/models/chainsaw-man/makima/Preview.jpg)](assets/models/chainsaw-man/makima/Preview.jpg) | [下载 VRM](assets/models/chainsaw-man/makima/Makima.vrm?raw=true) |
+
+这三款同人模型的 VRM 元数据标注为仅限作者使用，禁止再分发。
 
 <a name="voice-reference-audio"></a>
 

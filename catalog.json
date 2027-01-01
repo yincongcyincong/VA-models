@@ -358,6 +358,30 @@
     "mouthSync": true
   },
   {
+    "id": "makima",
+    "label": "玛奇玛",
+    "file": "assets/models/chainsaw-man/makima/Makima.vrm",
+    "size": 27209212,
+    "sha256": "9b9da562a8aec857ca2558a1d653ce4ca88e020d10843bc35e864032655f71c5",
+    "mouthSync": true
+  },
+  {
+    "id": "reze",
+    "label": "雷塞",
+    "file": "assets/models/chainsaw-man/reze/Reze.vrm",
+    "size": 27633720,
+    "sha256": "5ed505ef3e13b0f2c1ea0be2d799561d83532cff71ecf66423dc0403a35470c9",
+    "mouthSync": true
+  },
+  {
+    "id": "denji",
+    "label": "电次",
+    "file": "assets/models/chainsaw-man/denji/Denji.vrm",
+    "size": 36660708,
+    "sha256": "7b2be4b30746b6ee26e71327cf662f06e61ec292a18e0f4f150f2a664dcd2146",
+    "mouthSync": true
+  },
+  {
     "id": "song-yu-swim",
     "label": "宋玉 · 泳装 · 珊瑚蜜桃",
     "file": "assets/optional-models/swimwear/Song-Yu-Swim.vrm",

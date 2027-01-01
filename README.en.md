@@ -10,7 +10,7 @@ Open **Settings → Model Library** in [VA Desktop](https://github.com/yincongcy
 
 ## Download models
 
-[AI Girls and DeepSeek outfits](#ai-girls) · [Super Wings](#super-wings) · [Universe Guardians & Rainbow Guardians](#universe-guardians) · [Sheriff Labrador](#sheriff-labrador) · [A Record of a Mortal’s Journey to Immortality](#fanren) · [Voice setup](#voice-reference-audio) · [Credits](#credits-and-licenses)
+[AI Girls and DeepSeek outfits](#ai-girls) · [Super Wings](#super-wings) · [Universe Guardians & Rainbow Guardians](#universe-guardians) · [Sheriff Labrador](#sheriff-labrador) · [A Record of a Mortal’s Journey to Immortality](#fanren) · [Chainsaw Man](#chainsaw-man) · [Voice setup](#voice-reference-audio) · [Credits](#credits-and-licenses)
 
 Click a portrait to see the full-size image. Use the links below it to download the model. To use a character’s voice, also download the voice settings and all matching audio clips.
 
@@ -536,6 +536,18 @@ Ten characters have voice clips from the animated series in the standard outfit 
 - Feng Bing has a narrower upper neck. Bai Ning retains the corrected nose bridge and skin tone in front of her ears. Mei Ning’s and Nangong Wan’s long hair fits the alternate outfit rigs.
 
 </details>
+
+<a name="chainsaw-man"></a>
+
+### Chainsaw Man
+
+| Character | Preview | Model |
+| --- | --- | --- |
+| Denji | [![Denji](assets/models/chainsaw-man/denji/Preview.jpg)](assets/models/chainsaw-man/denji/Preview.jpg) | [Download VRM](assets/models/chainsaw-man/denji/Denji.vrm?raw=true) |
+| Reze | [![Reze](assets/models/chainsaw-man/reze/Preview.jpg)](assets/models/chainsaw-man/reze/Preview.jpg) | [Download VRM](assets/models/chainsaw-man/reze/Reze.vrm?raw=true) |
+| Makima | [![Makima](assets/models/chainsaw-man/makima/Preview.jpg)](assets/models/chainsaw-man/makima/Preview.jpg) | [Download VRM](assets/models/chainsaw-man/makima/Makima.vrm?raw=true) |
+
+These fan models are marked for author-only use. Their VRM metadata prohibits redistribution.
 
 <a name="voice-reference-audio"></a>
 
