@@ -1,0 +1,2262 @@
+{
+  "schemaVersion": "1.0",
+  "model": "assets/models/ai-girls/02_Claude_V3/model.vrm",
+  "generatedDateUtc": "2026-12-31",
+  "summary": {
+    "allChecksPassed": true,
+    "upstreamMainBaseCommit": "6e07d3cef78f767bc6d60f72700c7f43bc4ba752",
+    "baseUpstreamModelSha256": "93044b6e4a2562b9aad8f8d9ccfb7395a27b81f3c50e853ee873f4a25e01e25b",
+    "baseUpstreamModelSize": 22693548,
+    "originalPrePr1ModelSha256": "68d45e31d4537fab19872629b2363b9971a7461e77d6a0c432fda4a5ea2a2f0c",
+    "newModelSha256": "7cbbbf787258bca516a3781b95242b19e5e7cddc74ba44a0ac272785f6321476",
+    "newModelSize": 22705056,
+    "sizeDeltaBytes": 11508,
+    "modifiedFingerVerticesCount": 1118,
+    "modifiedVerticesChangedRegionNote": "1118 个上游权重 100% 由同侧 Hand 主导（Hand 权重 min=0.5804、mean=0.9962，其中 1088 个上游 0 ForeArm 或极小过渡、仅 30 个手腕过渡包络顶点含 <=0.42 ForeArm，全部 Hand>=0.58）的手指区域顶点；位于 |x|>=0.338 的双手指区。",
+    "P1Semantic624VerticesPreserved100pct": true,
+    "P1ByteDiff1178VerticesPreserved100pct": true,
+    "skirtLowerBodyWeightsChangedCount": 0,
+    "geometryNormalUvColorMorphIndicesMaterialsTexturesByteIdentical": true,
+    "original22BonesAndFirst22IBMByteIdentical": true,
+    "humanBonesCountBaseToNew": [
+      22,
+      52
+    ],
+    "vaFindFingerFoundBaseToNew": [
+      0,
+      30
+    ],
+    "vaFindFingerCreateHandRigInternalCallsBaseToNew": [
+      0,
+      14
+    ],
+    "expressionPresetCountUnchanged": [
+      18,
+      18
+    ],
+    "threeVrmErrorsAndUnknownBoneWarnings": 0,
+    "restAndExpressionPixelDiffZero": true
+  },
+  "byteLevelVerification": {
+    "base_upstream": {
+      "sha256": "93044b6e4a2562b9aad8f8d9ccfb7395a27b81f3c50e853ee873f4a25e01e25b",
+      "size": 22693548,
+      "orig_pre_pr1_sha256": "68d45e31d4537fab19872629b2363b9971a7461e77d6a0c432fda4a5ea2a2f0c",
+      "orig_pre_pr1_size": 22693548,
+      "json_identical_to_orig": true,
+      "p1_total_changed_file_bytes": 10418,
+      "p1_bin_bytes_changed_outside_JOINTS0_WEIGHTS0": 0,
+      "p1_semantic_changed_vertices_count": 624,
+      "p1_byte_diff_vertices_count": 1178,
+      "p1_semantic_threshold": "max per-component weight delta > 1e-6",
+      "p1_changed_verts_sha256": "d50734c54c234749e7486c9f293a7cdfecfe4e6d09fa0a3b374dc60794897731",
+      "p1_changed_verts_indices": [
+        6446,
+        6751,
+        6752,
+        6753,
+        6755,
+        6756,
+        6761,
+        6762,
+        7813,
+        7822,
+        7826,
+        7829,
+        10601,
+        13766,
+        13767,
+        13774,
+        13775,
+        13776,
+        13777,
+        13845,
+        13846,
+        13847,
+        14403,
+        14404,
+        14405,
+        14407,
+        14409,
+        14412,
+        14413,
+        14415,
+        14416,
+        14418,
+        14419,
+        14420,
+        14421,
+        14423,
+        14426,
+        14452,
+        14455,
+        14457,
+        14473,
+        14477,
+        14478,
+        14479,
+        14480,
+        14482,
+        14483,
+        14484,
+        14485,
+        14487,
+        14488,
+        14489,
+        14492,
+        14493,
+        14496,
+        14498,
+        14500,
+        14501,
+        14502,
+        14503,
+        14504,
+        14506,
+        14507,
+        14508,
+        14509,
+        14510,
+        14513,
+        14514,
+        14517,
+        14519,
+        14524,
+        14526,
+        14530,
+        14536,
+        14538,
+        14540,
+        14542,
+        14544,
+        14545,
+        14547,
+        14553,
+        14599,
+        14697,
+        14702,
+        14704,
+        14709,
+        14711,
+        14715,
+        14716,
+        14725,
+        14768,
+        14769,
+        14772,
+        14925,
+        14926,
+        15201,
+        15202,
+        15206,
+        15208,
+        15234,
+        15273,
+        15274,
+        15275,
+        15276,
+        15277,
+        15278,
+        15279,
+        15280,
+        15281,
+        15282,
+        15283,
+        15284,
+        15285,
+        15286,
+        15294,
+        15297,
+        15307,
+        15374,
+        15389,
+        15392,
+        15393,
+        15394,
+        15395,
+        15396,
+        15397,
+        15398,
+        15399,
+        15517,
+        15576,
+        15637,
+        15638,
+        15639,
+        15640,
+        15641,
+        15642,
+        15643,
+        15644,
+        15645,
+        15646,
+        15647,
+        15708,
+        15709,
+        15710,
+        15711,
+        15712,
+        15713,
+        15724,
+        15725,
+        15726,
+        16116,
+        16117,
+        16125,
+        16131,
+        16132,
+        16134,
+        16138,
+        16139,
+        16153,
+        16154,
+        16173,
+        16174,
+        16182,
+        16183,
+        16190,
+        16196,
+        16201,
+        16202,
+        16203,
+        16204,
+        16205,
+        16206,
+        16218,
+        16219,
+        16220,
+        16221,
+        16222,
+        16223,
+        16224,
+        16225,
+        16226,
+        16227,
+        16228,
+        16229,
+        16230,
+        16231,
+        16232,
+        16233,
+        16234,
+        16235,
+        16236,
+        16237,
+        16238,
+        16239,
+        16240,
+        16241,
+        16242,
+        16243,
+        16244,
+        16392,
+        16405,
+        16407,
+        16409,
+        16412,
+        16416,
+        16420,
+        16421,
+        16422,
+        16424,
+        16425,
+        16426,
+        16497,
+        16526,
+        16527,
+        16528,
+        16530,
+        16532,
+        16533,
+        16534,
+        16536,
+        16537,
+        21971,
+        22089,
+        22090,
+        37012,
+        37088,
+        37090,
+        37096,
+        37103,
+        37104,
+        37105,
+        37107,
+        37108,
+        37109,
+        37110,
+        37113,
+        37114,
+        37128,
+        37129,
+        37130,
+        37801,
+        37808,
+        37816,
+        37818,
+        37821,
+        37822,
+        37823,
+        37824,
+        37825,
+        37826,
+        37830,
+        37831,
+        37841,
+        37842,
+        38691,
+        38740,
+        40973,
+        40979,
+        40982,
+        40984,
+        40987,
+        40991,
+        41398,
+        41399,
+        41400,
+        41401,
+        41402,
+        41417,
+        41418,
+        41421,
+        41422,
+        41423,
+        41424,
+        41425,
+        41438,
+        41439,
+        41443,
+        41444,
+        41445,
+        41446,
+        41447,
+        41448,
+        41449,
+        41450,
+        41456,
+        41457,
+        41458,
+        41459,
+        41460,
+        41461,
+        41470,
+        41471,
+        41514,
+        41515,
+        41537,
+        41538,
+        41539,
+        41540,
+        41541,
+        41542,
+        41543,
+        41544,
+        41545,
+        41546,
+        41547,
+        41548,
+        41549,
+        41550,
+        41551,
+        41552,
+        41553,
+        41554,
+        41555,
+        41556,
+        41557,
+        41558,
+        41559,
+        41560,
+        41561,
+        41562,
+        41563,
+        41564,
+        41565,
+        41566,
+        41567,
+        41568,
+        41569,
+        41570,
+        41571,
+        41572,
+        41573,
+        41574,
+        41575,
+        41576,
+        41577,
+        41595,
+        41596,
+        41597,
+        41602,
+        41688,
+        41691,
+        41695,
+        41698,
+        41703,
+        41705,
+        41709,
+        41710,
+        41712,
+        41714,
+        41728,
+        41736,
+        41738,
+        41857,
+        41859,
+        41861,
+        41862,
+        41863,
+        41864,
+        41865,
+        41867,
+        41868,
+        41871,
+        41872,
+        41873,
+        41877,
+        41881,
+        41882,
+        41885,
+        41891,
+        42505,
+        42508,
+        42510,
+        42519,
+        42587,
+        42595,
+        42664,
+        42673,
+        42733,
+        42739,
+        42845,
+        43109,
+        43113,
+        43142,
+        43143,
+        43147,
+        43148,
+        43149,
+        43150,
+        43151,
+        43271,
+        43293,
+        43294,
+        43295,
+        43296,
+        43297,
+        43299,
+        43302,
+        43305,
+        43307,
+        43308,
+        43309,
+        43311,
+        43312,
+        43315,
+        43316,
+        43320,
+        43322,
+        44241,
+        44248,
+        44249,
+        44250,
+        44251,
+        44252,
+        44253,
+        44254,
+        44255,
+        44256,
+        44257,
+        44258,
+        44259,
+        44260,
+        44261,
+        44262,
+        44263,
+        44264,
+        44265,
+        44272,
+        44276,
+        44277,
+        44278,
+        44279,
+        44280,
+        44281,
+        44282,
+        44283,
+        44284,
+        44287,
+        44288,
+        44289,
+        44290,
+        44291,
+        44293,
+        44294,
+        44296,
+        44297,
+        44298,
+        44299,
+        44300,
+        44301,
+        44302,
+        44303,
+        44304,
+        44305,
+        44306,
+        44307,
+        44308,
+        44309,
+        44310,
+        44311,
+        44312,
+        44313,
+        44314,
+        44315,
+        44316,
+        44317,
+        44318,
+        44319,
+        44320,
+        44321,
+        44322,
+        44323,
+        44324,
+        44325,
+        44326,
+        44327,
+        44328,
+        44329,
+        44331,
+        44333,
+        44334,
+        44335,
+        44336,
+        44337,
+        44338,
+        44339,
+        44340,
+        44341,
+        44342,
+        44378,
+        44379,
+        44380,
+        44381,
+        44382,
+        44383,
+        44406,
+        44407,
+        44408,
+        44409,
+        44410,
+        44411,
+        44412,
+        44413,
+        44414,
+        44426,
+        44427,
+        44428,
+        44429,
+        44430,
+        44431,
+        44432,
+        44433,
+        44434,
+        44435,
+        44436,
+        44441,
+        44442,
+        44443,
+        44444,
+        44445,
+        44446,
+        44447,
+        44448,
+        44449,
+        44450,
+        44451,
+        44452,
+        44453,
+        44454,
+        44455,
+        44456,
+        44457,
+        44458,
+        44459,
+        44466,
+        44467,
+        44468,
+        44469,
+        44470,
+        44471,
+        44472,
+        44473,
+        44474,
+        44475,
+        44476,
+        44477,
+        44478,
+        44479,
+        44480,
+        44481,
+        44482,
+        44483,
+        44485,
+        44512,
+        44513,
+        44514,
+        44515,
+        44516,
+        44517,
+        44518,
+        44519,
+        44520,
+        44521,
+        44522,
+        44523,
+        44524,
+        44525,
+        44526,
+        44527,
+        44528,
+        44529,
+        44530,
+        44531,
+        44532,
+        44534,
+        44535,
+        44536,
+        47537,
+        47538,
+        47540,
+        47542,
+        47545,
+        51437,
+        51439,
+        51653,
+        51654,
+        51655,
+        51656,
+        51657,
+        51658,
+        51659,
+        51660,
+        51661,
+        51662,
+        51663,
+        51664,
+        51665,
+        51666,
+        51667,
+        51668,
+        51669,
+        51670,
+        51671,
+        51672,
+        51673,
+        51674,
+        51675,
+        51676,
+        51677,
+        51678,
+        51679,
+        51680,
+        51681,
+        51706,
+        51707,
+        51708,
+        51709,
+        51718,
+        51719,
+        51752,
+        51753,
+        51754,
+        51755,
+        51766,
+        51778,
+        51781
+      ]
+    },
+    "new_model": {
+      "sha256": "7cbbbf787258bca516a3781b95242b19e5e7cddc74ba44a0ac272785f6321476",
+      "size": 22705056,
+      "size_delta_vs_upstream": 11508,
+      "nodes_count": 54,
+      "humanBones_count": 52,
+      "skin_joints_count": 52,
+      "inverseBindMatrices_count": 52,
+      "expression_preset_count": 18,
+      "expression_custom_count": 0,
+      "expression_total_count": 18
+    },
+    "geometry_material_texture_preservation": {
+      "all_non_JW_bin_prefix_bytes_identical": true,
+      "non_JW_bin_prefix_diff_bytes_count": 0,
+      "appended_bin_bytes_count": 3328,
+      "attributes": {
+        "COLOR_0": {
+          "accessorIndex": 21,
+          "sha256_upstream": "6275f453dd1954d6a49c821fadbc6eae808e8ba005baa0b04b2841c8eb956a39",
+          "sha256_new": "6275f453dd1954d6a49c821fadbc6eae808e8ba005baa0b04b2841c8eb956a39",
+          "identical": true
+        },
+        "COLOR_1": {
+          "accessorIndex": 22,
+          "sha256_upstream": "3c634e19d5c765c05e80482dacadc8e0084c9dcac1c19706fb0bed0937084776",
+          "sha256_new": "3c634e19d5c765c05e80482dacadc8e0084c9dcac1c19706fb0bed0937084776",
+          "identical": true
+        },
+        "JOINTS_0": {
+          "accessorIndex": 53,
+          "sha256_upstream": "7324e38f88cfe188504942bce642f7efb688cbd727c33cd7185236f87880bd8e",
+          "sha256_new": "d5f19ed6f020bacbbb6c54db60154e8f79a993afb646fcc04e49a7d7804f4735",
+          "identical": false
+        },
+        "NORMAL": {
+          "accessorIndex": 19,
+          "sha256_upstream": "a8b32356cf8e2eacc129e2483e5930663bb340e8d67ab84d5c0034fcb976fb4c",
+          "sha256_new": "a8b32356cf8e2eacc129e2483e5930663bb340e8d67ab84d5c0034fcb976fb4c",
+          "identical": true
+        },
+        "POSITION": {
+          "accessorIndex": 18,
+          "sha256_upstream": "90b8b0cb61d3154341d709eeffa225bf2f881ac8476983b2176f251494fe40a7",
+          "sha256_new": "90b8b0cb61d3154341d709eeffa225bf2f881ac8476983b2176f251494fe40a7",
+          "identical": true
+        },
+        "TEXCOORD_0": {
+          "accessorIndex": 20,
+          "sha256_upstream": "97dff8263fdb3b1f52e44cb6a3383f2a08e7b6afcea717c756fd1b83428055e9",
+          "sha256_new": "97dff8263fdb3b1f52e44cb6a3383f2a08e7b6afcea717c756fd1b83428055e9",
+          "identical": true
+        },
+        "WEIGHTS_0": {
+          "accessorIndex": 54,
+          "sha256_upstream": "73b6b0240e8c53885d392b692ecfd2da7fe8dea7f9d46a788aa91629febd6b7d",
+          "sha256_new": "17b0721a542c0aa91050aba8e4c6043a05aafd3b9d5b3d30e6773ebc07082e62",
+          "identical": false
+        }
+      },
+      "morph_targets_all_identical": true,
+      "morph_target_mismatches": [],
+      "indices_and_mesh0_identical": true,
+      "top_level_json_fields_unchanged": {
+        "textures": true,
+        "scene": true,
+        "extensionsUsed": true,
+        "extras": true,
+        "meshes": true,
+        "images": true,
+        "materials": true,
+        "samplers": true,
+        "scenes": true,
+        "asset": true
+      },
+      "original_55_accessors_unchanged": true,
+      "original_56_bufferViews_unchanged": true,
+      "accessors_total_new": 56,
+      "bufferViews_total_new": 57,
+      "vrm_extension_non_humanBones_unchanged": true,
+      "original_22_humanBones_unchanged": true,
+      "new_30_humanBones_node_indices_valid_and_names_match": true,
+      "new_30_humanBone_keys": [
+        "leftIndexDistal",
+        "leftIndexIntermediate",
+        "leftIndexProximal",
+        "leftLittleDistal",
+        "leftLittleIntermediate",
+        "leftLittleProximal",
+        "leftMiddleDistal",
+        "leftMiddleIntermediate",
+        "leftMiddleProximal",
+        "leftRingDistal",
+        "leftRingIntermediate",
+        "leftRingProximal",
+        "leftThumbDistal",
+        "leftThumbMetacarpal",
+        "leftThumbProximal",
+        "rightIndexDistal",
+        "rightIndexIntermediate",
+        "rightIndexProximal",
+        "rightLittleDistal",
+        "rightLittleIntermediate",
+        "rightLittleProximal",
+        "rightMiddleDistal",
+        "rightMiddleIntermediate",
+        "rightMiddleProximal",
+        "rightRingDistal",
+        "rightRingIntermediate",
+        "rightRingProximal",
+        "rightThumbDistal",
+        "rightThumbMetacarpal",
+        "rightThumbProximal"
+      ]
+    },
+    "bone_hierarchy_and_ibm": {
+      "orig_nodes_0_to_23_preserved_except_hand_children_append": true,
+      "leftHand_node_index": 8,
+      "leftHand_children_names": [
+        "mixamorig:LeftThumbMetacarpal",
+        "mixamorig:LeftLittleProximal",
+        "mixamorig:LeftRingProximal",
+        "mixamorig:LeftMiddleProximal",
+        "mixamorig:LeftIndexProximal"
+      ],
+      "rightHand_node_index": 14,
+      "rightHand_children_names": [
+        "mixamorig:RightThumbMetacarpal",
+        "mixamorig:RightLittleProximal",
+        "mixamorig:RightRingProximal",
+        "mixamorig:RightMiddleProximal",
+        "mixamorig:RightIndexProximal"
+      ],
+      "new_finger_node_indices_in_skin_joints_22_to_51": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "first_22_skin_joints_identical": true,
+      "skin_joints_are_new_node_indices_appended": true,
+      "skirt_nodes_present": false,
+      "skirt_joints_present": false,
+      "first_22_IBM_bytes_identical": true,
+      "last_30_IBM_match_source_finger_rig": true,
+      "new_IBM_accessor_index": 55,
+      "new_IBM_bufferView_index": 56
+    },
+    "weights_regression": {
+      "changed_vertices_total": 1118,
+      "changed_vertices_exactly_expected_set": true,
+      "expected_changed_vertices_count": 1118,
+      "non_changed_vertices_count": 50806,
+      "non_changed_vertices_JOINTS0_WEIGHTS0_100pct_byte_identical": true,
+      "P1_semantic_624_overlap_with_changed": 0,
+      "P1_semantic_624_weights_100pct_unchanged": true,
+      "P1_byte_diff_1178_overlap_with_changed": 0,
+      "P1_byte_diff_1178_weights_100pct_unchanged": true,
+      "skirt_lower_body_weights_changed_vertices_count": 0,
+      "changed_verts_with_any_non_forearm_hand_bone_weight_in_upstream": 0,
+      "changed_verts_upstream_weight_stats": {
+        "dominant_bone_distribution": {
+          "mixamorig:RightHand": 548,
+          "mixamorig:LeftHand": 570
+        },
+        "Hand_weight_min_max_mean": [
+          0.5803921818733215,
+          1.0,
+          0.996188204915451
+        ],
+        "ForeArm_weight_max": 0.41960784792900085,
+        "ForeArm_weight_positive_count": 30,
+        "UpperArm_weight_max": 0.0,
+        "non_arm_hand_forearm_weight_max": 0.0
+      },
+      "changed_verts_bbox_left_hand_positive_x": {
+        "x": [
+          0.33795127272605896,
+          0.4228745102882385
+        ],
+        "y": [
+          0.25597524642944336,
+          0.2896609604358673
+        ],
+        "z": [
+          0.01182180643081665,
+          0.06930986046791077
+        ],
+        "count": 570
+      },
+      "changed_verts_bbox_right_hand_negative_x": {
+        "x": [
+          -0.4254066050052643,
+          -0.33997106552124023
+        ],
+        "y": [
+          0.25470811128616333,
+          0.2977488338947296
+        ],
+        "z": [
+          0.048362843692302704,
+          0.0910680815577507
+        ],
+        "count": 548
+      },
+      "all_vertices_weight_sum_max_abs_error_vs_1": 5.21540641784668e-08,
+      "all_vertices_NaN_or_Inf_count": 0,
+      "all_vertices_JOINTS0_out_of_0_51_count": 0,
+      "all_vertices_duplicate_positive_joint_slot_count": 0
+    },
+    "all_byte_level_checks_passed": true
+  },
+  "threeVrmAndVaRuntimeVerification": {
+    "runtime": {
+      "three": "0.188.0",
+      "threeVrm": "3.7.0",
+      "webgl": {
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "args": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/131.0.0.0 Safari/537.36"
+      },
+      "chromiumArgs": [
+        "--no-sandbox",
+        "--use-gl=angle",
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader"
+      ],
+      "elapsedMs": 35680
+    },
+    "inputModels": {
+      "baseSha256": "93044b6e4a2562b9aad8f8d9ccfb7395a27b81f3c50e853ee873f4a25e01e25b",
+      "candSha256": "7cbbbf787258bca516a3781b95242b19e5e7cddc74ba44a0ac272785f6321476"
+    },
+    "runtimeErrors": {
+      "pageErrors": [],
+      "consoleErrors": [],
+      "consoleWarnings": []
+    },
+    "numeric": {
+      "humanBones": {
+        "baseCount": 22,
+        "candCount": 52,
+        "candAll52NormalizedFound": true,
+        "candAll52RawFound": true,
+        "baseFingerNormalizedFound": 0,
+        "candFingerNormalizedFound": 30
+      },
+      "vaFindFinger": {
+        "base": {
+          "validVRM1FingerCallsTotal": 30,
+          "foundCount": 0,
+          "handRigInitCallsTotal": 14,
+          "handRigInitCallsFound": 0
+        },
+        "cand": {
+          "validVRM1FingerCallsTotal": 30,
+          "foundCount": 30,
+          "handRigInitCallsTotal": 14,
+          "handRigInitCallsFound": 14
+        }
+      },
+      "original22Bones": {
+        "maxLocalPositionDiffGLBAuthored": 0,
+        "maxLocalQuaternionComponentDiffGLBAuthored": 0,
+        "maxLocalScaleDiffGLBAuthored": 0,
+        "parentNameMismatchCount": 0,
+        "skeletonBonesCountBase": 22,
+        "skeletonBonesCountCand": 52,
+        "first22SkeletonBoneNamesAndOrderSame": true,
+        "first22BoneInversesMaxDiff": 0
+      },
+      "geometryAndMaterialsLoaded": {
+        "POSITIONMaxAbsDiff": 0,
+        "NORMALMaxAbsDiff": 0,
+        "TEXCOORD0MaxAbsDiff": 0,
+        "COLOR0MaxAbsDiff": 0,
+        "INDEXMaxAbsDiff": 0,
+        "morphTargetCountBase": 13,
+        "morphTargetCountCand": 13,
+        "morphTargetPositionMaxAbsDiff": 0,
+        "mainMaterialTypeSame": true
+      },
+      "restSkinning": {
+        "maxDeltaAllVertices": 6.006850114687196e-08,
+        "maxDeltaNonFingerVertices": 0
+      },
+      "fingerBoneIsolation": {
+        "bonesTested": 30,
+        "allBonesAffectFingerVertices": true,
+        "maxNonFingerDisplacementAcross30": 0,
+        "maxOppositeHandDisplacementAcross30": 0,
+        "maxDisplacementObserved": 0.009052620086318613,
+        "details": [
+          {
+            "humanBone": "leftThumbMetacarpal",
+            "movedFingerVertices": 106,
+            "maxFingerDisplacement": 0.0065990279909397724,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "leftThumbProximal",
+            "movedFingerVertices": 87,
+            "maxFingerDisplacement": 0.005149674656162179,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "leftThumbDistal",
+            "movedFingerVertices": 73,
+            "maxFingerDisplacement": 0.003707956367296695,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "leftIndexProximal",
+            "movedFingerVertices": 147,
+            "maxFingerDisplacement": 0.006191123666074025,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "leftIndexIntermediate",
+            "movedFingerVertices": 99,
+            "maxFingerDisplacement": 0.0038569648348999665,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "leftIndexDistal",
+            "movedFingerVertices": 53,
+            "maxFingerDisplacement": 0.0023686678677335093,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "leftMiddleProximal",
+            "movedFingerVertices": 178,
+            "maxFingerDisplacement": 0.005711986917538515,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "leftMiddleIntermediate",
+            "movedFingerVertices": 138,
+            "maxFingerDisplacement": 0.003973954865328475,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "leftMiddleDistal",
+            "movedFingerVertices": 62,
+            "maxFingerDisplacement": 0.003019969501754097,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "leftRingProximal",
+            "movedFingerVertices": 174,
+            "maxFingerDisplacement": 0.004981333391736508,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "leftRingIntermediate",
+            "movedFingerVertices": 140,
+            "maxFingerDisplacement": 0.002617474055338447,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "leftRingDistal",
+            "movedFingerVertices": 58,
+            "maxFingerDisplacement": 0.0024595857276112623,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "leftLittleProximal",
+            "movedFingerVertices": 179,
+            "maxFingerDisplacement": 0.009052620086318613,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "leftLittleIntermediate",
+            "movedFingerVertices": 148,
+            "maxFingerDisplacement": 0.006753601704210261,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "leftLittleDistal",
+            "movedFingerVertices": 76,
+            "maxFingerDisplacement": 0.002654858395335375,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "rightThumbMetacarpal",
+            "movedFingerVertices": 98,
+            "maxFingerDisplacement": 0.0069285093925412905,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "rightThumbProximal",
+            "movedFingerVertices": 83,
+            "maxFingerDisplacement": 0.005643417658402148,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "rightThumbDistal",
+            "movedFingerVertices": 74,
+            "maxFingerDisplacement": 0.004355793358965761,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "rightIndexProximal",
+            "movedFingerVertices": 140,
+            "maxFingerDisplacement": 0.008272543494875651,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "rightIndexIntermediate",
+            "movedFingerVertices": 91,
+            "maxFingerDisplacement": 0.004876394212848724,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "rightIndexDistal",
+            "movedFingerVertices": 50,
+            "maxFingerDisplacement": 0.002994172415662429,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "rightMiddleProximal",
+            "movedFingerVertices": 150,
+            "maxFingerDisplacement": 0.005724168430444235,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "rightMiddleIntermediate",
+            "movedFingerVertices": 108,
+            "maxFingerDisplacement": 0.002689851985230118,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "rightMiddleDistal",
+            "movedFingerVertices": 40,
+            "maxFingerDisplacement": 0.0021651864374863366,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "rightRingProximal",
+            "movedFingerVertices": 136,
+            "maxFingerDisplacement": 0.005749011162402577,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "rightRingIntermediate",
+            "movedFingerVertices": 102,
+            "maxFingerDisplacement": 0.002542285631147179,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "rightRingDistal",
+            "movedFingerVertices": 45,
+            "maxFingerDisplacement": 0.0019543088423309425,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "rightLittleProximal",
+            "movedFingerVertices": 121,
+            "maxFingerDisplacement": 0.005835139825417026,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "rightLittleIntermediate",
+            "movedFingerVertices": 90,
+            "maxFingerDisplacement": 0.003869987137021722,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          },
+          {
+            "humanBone": "rightLittleDistal",
+            "movedFingerVertices": 43,
+            "maxFingerDisplacement": 0.0018503872671638787,
+            "maxNonFingerDisplacement": 0,
+            "movedOppositeHandFingerVertices": 0
+          }
+        ]
+      },
+      "fullFingerCurlStretch": [
+        {
+          "preset": "natural",
+          "uniqueEdgesChecked": 4192,
+          "maxEdgeStretchRatio": 3.249,
+          "meanEdgeStretchRatio": 1.042,
+          "edgesOver2x": 16,
+          "edgesOver3x": 2
+        },
+        {
+          "preset": "grip",
+          "uniqueEdgesChecked": 4192,
+          "maxEdgeStretchRatio": 3.793,
+          "meanEdgeStretchRatio": 1.0639,
+          "edgesOver2x": 27,
+          "edgesOver3x": 9
+        }
+      ],
+      "expressions": {
+        "baseCount": 18,
+        "candCount": 18,
+        "namesIdentical": true,
+        "allManagerSetValueApplied": true,
+        "allWeightPropertyMatchesSetValue": true,
+        "threeVrmApiNote": "three-vrm 3.7: VRMExpressionManager.setValue(name, w) is the API for setting expression values; VRMExpression instances expose .weight (no per-instance .setValue method in 3.7). Both verified.",
+        "maxDiffVsBaseAcrossAll18": 0,
+        "details": [
+          {
+            "name": "aa",
+            "bindsCount": 2,
+            "managerSetValueWeight": 1,
+            "maxMorphInfluenceDeltaBase": 0,
+            "maxMorphInfluenceDeltaCand": 0,
+            "diffVsBaseManagerSetValue": 0,
+            "diffWeightPropertyVsManagerSetValue": 0
+          },
+          {
+            "name": "angry",
+            "bindsCount": 1,
+            "managerSetValueWeight": 1,
+            "maxMorphInfluenceDeltaBase": 0,
+            "maxMorphInfluenceDeltaCand": 0,
+            "diffVsBaseManagerSetValue": 0,
+            "diffWeightPropertyVsManagerSetValue": 0
+          },
+          {
+            "name": "blink",
+            "bindsCount": 1,
+            "managerSetValueWeight": 1,
+            "maxMorphInfluenceDeltaBase": 0,
+            "maxMorphInfluenceDeltaCand": 0,
+            "diffVsBaseManagerSetValue": 0,
+            "diffWeightPropertyVsManagerSetValue": 0
+          },
+          {
+            "name": "blinkLeft",
+            "bindsCount": 1,
+            "managerSetValueWeight": 1,
+            "maxMorphInfluenceDeltaBase": 0,
+            "maxMorphInfluenceDeltaCand": 0,
+            "diffVsBaseManagerSetValue": 0,
+            "diffWeightPropertyVsManagerSetValue": 0
+          },
+          {
+            "name": "blinkRight",
+            "bindsCount": 1,
+            "managerSetValueWeight": 1,
+            "maxMorphInfluenceDeltaBase": 0,
+            "maxMorphInfluenceDeltaCand": 0,
+            "diffVsBaseManagerSetValue": 0,
+            "diffWeightPropertyVsManagerSetValue": 0
+          },
+          {
+            "name": "ee",
+            "bindsCount": 2,
+            "managerSetValueWeight": 1,
+            "maxMorphInfluenceDeltaBase": 0,
+            "maxMorphInfluenceDeltaCand": 0,
+            "diffVsBaseManagerSetValue": 0,
+            "diffWeightPropertyVsManagerSetValue": 0
+          },
+          {
+            "name": "happy",
+            "bindsCount": 1,
+            "managerSetValueWeight": 1,
+            "maxMorphInfluenceDeltaBase": 0,
+            "maxMorphInfluenceDeltaCand": 0,
+            "diffVsBaseManagerSetValue": 0,
+            "diffWeightPropertyVsManagerSetValue": 0
+          },
+          {
+            "name": "ih",
+            "bindsCount": 2,
+            "managerSetValueWeight": 1,
+            "maxMorphInfluenceDeltaBase": 0,
+            "maxMorphInfluenceDeltaCand": 0,
+            "diffVsBaseManagerSetValue": 0,
+            "diffWeightPropertyVsManagerSetValue": 0
+          },
+          {
+            "name": "lookDown",
+            "bindsCount": 0,
+            "managerSetValueWeight": 1,
+            "maxMorphInfluenceDeltaBase": 0,
+            "maxMorphInfluenceDeltaCand": 0,
+            "diffVsBaseManagerSetValue": 0,
+            "diffWeightPropertyVsManagerSetValue": 0
+          },
+          {
+            "name": "lookLeft",
+            "bindsCount": 0,
+            "managerSetValueWeight": 1,
+            "maxMorphInfluenceDeltaBase": 0,
+            "maxMorphInfluenceDeltaCand": 0,
+            "diffVsBaseManagerSetValue": 0,
+            "diffWeightPropertyVsManagerSetValue": 0
+          },
+          {
+            "name": "lookRight",
+            "bindsCount": 0,
+            "managerSetValueWeight": 1,
+            "maxMorphInfluenceDeltaBase": 0,
+            "maxMorphInfluenceDeltaCand": 0,
+            "diffVsBaseManagerSetValue": 0,
+            "diffWeightPropertyVsManagerSetValue": 0
+          },
+          {
+            "name": "lookUp",
+            "bindsCount": 0,
+            "managerSetValueWeight": 1,
+            "maxMorphInfluenceDeltaBase": 0,
+            "maxMorphInfluenceDeltaCand": 0,
+            "diffVsBaseManagerSetValue": 0,
+            "diffWeightPropertyVsManagerSetValue": 0
+          },
+          {
+            "name": "neutral",
+            "bindsCount": 0,
+            "managerSetValueWeight": 1,
+            "maxMorphInfluenceDeltaBase": 0,
+            "maxMorphInfluenceDeltaCand": 0,
+            "diffVsBaseManagerSetValue": 0,
+            "diffWeightPropertyVsManagerSetValue": 0
+          },
+          {
+            "name": "oh",
+            "bindsCount": 2,
+            "managerSetValueWeight": 1,
+            "maxMorphInfluenceDeltaBase": 0,
+            "maxMorphInfluenceDeltaCand": 0,
+            "diffVsBaseManagerSetValue": 0,
+            "diffWeightPropertyVsManagerSetValue": 0
+          },
+          {
+            "name": "ou",
+            "bindsCount": 2,
+            "managerSetValueWeight": 1,
+            "maxMorphInfluenceDeltaBase": 0,
+            "maxMorphInfluenceDeltaCand": 0,
+            "diffVsBaseManagerSetValue": 0,
+            "diffWeightPropertyVsManagerSetValue": 0
+          },
+          {
+            "name": "relaxed",
+            "bindsCount": 1,
+            "managerSetValueWeight": 1,
+            "maxMorphInfluenceDeltaBase": 0,
+            "maxMorphInfluenceDeltaCand": 0,
+            "diffVsBaseManagerSetValue": 0,
+            "diffWeightPropertyVsManagerSetValue": 0
+          },
+          {
+            "name": "sad",
+            "bindsCount": 1,
+            "managerSetValueWeight": 1,
+            "maxMorphInfluenceDeltaBase": 0,
+            "maxMorphInfluenceDeltaCand": 0,
+            "diffVsBaseManagerSetValue": 0,
+            "diffWeightPropertyVsManagerSetValue": 0
+          },
+          {
+            "name": "surprised",
+            "bindsCount": 2,
+            "managerSetValueWeight": 1,
+            "maxMorphInfluenceDeltaBase": 0,
+            "maxMorphInfluenceDeltaCand": 0,
+            "diffVsBaseManagerSetValue": 0,
+            "diffWeightPropertyVsManagerSetValue": 0
+          }
+        ]
+      },
+      "vaHandGesturesLive": [
+        {
+          "key": "pose-heart",
+          "settings": {
+            "mode": "aim",
+            "mirror": {
+              "from": {
+                "anchor": "center",
+                "offset": [
+                  0,
+                  -0.28,
+                  0.66
+                ],
+                "gap": 0.5
+              },
+              "bend": [
+                1,
+                -1,
+                0
+              ],
+              "fingers": [
+                -0.29,
+                1,
+                0
+              ],
+              "palm": [
+                0.18,
+                0,
+                1
+              ],
+              "curl": [
+                0.73,
+                0.14
+              ]
+            }
+          },
+          "elapsed": 0.6,
+          "strength": 1,
+          "duration": 3.6,
+          "base": {
+            "knucklesNonNull": 0,
+            "knuckleLocalDeltaDeg": [],
+            "maxFingerResidualVsRigidWristMeters": 0.013767,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "uniqueEdgesChecked": 4192,
+              "maxEdgeStretchRatio": 19.863,
+              "meanEdgeStretchRatio": 1.2623,
+              "edgesOver2x": 220,
+              "edgesOver3x": 97
+            }
+          },
+          "cand": {
+            "knucklesNonNull": 8,
+            "knuckleLocalDeltaDeg": [
+              41.83,
+              49.85,
+              57.87,
+              65.89,
+              41.83,
+              49.85,
+              57.87,
+              65.89
+            ],
+            "maxFingerResidualVsRigidWristMeters": 0.027081,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "uniqueEdgesChecked": 4192,
+              "maxEdgeStretchRatio": 20.094,
+              "meanEdgeStretchRatio": 1.3614,
+              "edgesOver2x": 355,
+              "edgesOver3x": 111
+            }
+          }
+        },
+        {
+          "key": "wave",
+          "settings": {
+            "mode": "aim",
+            "right": {
+              "from": {
+                "anchor": "shoulder",
+                "offset": [
+                  -0.53,
+                  0.46,
+                  0.32
+                ],
+                "swing": [
+                  0.065,
+                  0,
+                  0
+                ]
+              },
+              "bend": [
+                -0.8,
+                -0.7,
+                0.05
+              ],
+              "fingers": [
+                -0.24,
+                1,
+                0
+              ],
+              "fingerSwing": [
+                0.32,
+                0,
+                0
+              ],
+              "palm": [
+                0,
+                0,
+                1
+              ]
+            },
+            "frequency": 8.5
+          },
+          "elapsed": 0.22,
+          "strength": 1,
+          "duration": 2.7,
+          "base": {
+            "knucklesNonNull": 0,
+            "knuckleLocalDeltaDeg": [],
+            "maxFingerResidualVsRigidWristMeters": 0.022373,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "uniqueEdgesChecked": 4192,
+              "maxEdgeStretchRatio": 4.656,
+              "meanEdgeStretchRatio": 1.1292,
+              "edgesOver2x": 140,
+              "edgesOver3x": 15
+            }
+          },
+          "cand": {
+            "knucklesNonNull": 8,
+            "knuckleLocalDeltaDeg": [
+              0.01,
+              0.01,
+              0.01,
+              0.01,
+              0.01,
+              0.01,
+              0.01,
+              0.01
+            ],
+            "maxFingerResidualVsRigidWristMeters": 0.014019,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "uniqueEdgesChecked": 4192,
+              "maxEdgeStretchRatio": 3.722,
+              "meanEdgeStretchRatio": 1.0728,
+              "edgesOver2x": 35,
+              "edgesOver3x": 10
+            }
+          }
+        },
+        {
+          "key": "kiss",
+          "settings": {
+            "mode": "aim",
+            "right": {
+              "from": {
+                "anchor": "head",
+                "offset": [
+                  -0.13,
+                  -0.09,
+                  0.36
+                ]
+              },
+              "to": {
+                "anchor": "shoulder",
+                "offset": [
+                  -0.55,
+                  0.24,
+                  0.54
+                ]
+              },
+              "bend": [
+                -1,
+                -0.75,
+                0
+              ],
+              "fingers": [
+                0.24,
+                1,
+                0
+              ],
+              "fingerRelease": [
+                -0.58,
+                -0.75,
+                0.58
+              ],
+              "palm": [
+                0,
+                0.35,
+                -0.94
+              ],
+              "palmRelease": [
+                0,
+                0.65,
+                0.88
+              ]
+            },
+            "release": [
+              0.42,
+              0.24
+            ]
+          },
+          "elapsed": 0.3,
+          "strength": 1,
+          "duration": 2.6,
+          "base": {
+            "knucklesNonNull": 0,
+            "knuckleLocalDeltaDeg": [],
+            "maxFingerResidualVsRigidWristMeters": 0.016259,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "uniqueEdgesChecked": 4192,
+              "maxEdgeStretchRatio": 5.307,
+              "meanEdgeStretchRatio": 1.0817,
+              "edgesOver2x": 48,
+              "edgesOver3x": 13
+            }
+          },
+          "cand": {
+            "knucklesNonNull": 8,
+            "knuckleLocalDeltaDeg": [
+              0.01,
+              0.01,
+              0.01,
+              0.01,
+              0.01,
+              0.01,
+              0.01,
+              0.01
+            ],
+            "maxFingerResidualVsRigidWristMeters": 0.020442,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "uniqueEdgesChecked": 4192,
+              "maxEdgeStretchRatio": 15.811,
+              "meanEdgeStretchRatio": 1.1483,
+              "edgesOver2x": 177,
+              "edgesOver3x": 28
+            }
+          }
+        },
+        {
+          "key": "dance",
+          "settings": {
+            "mode": "follow",
+            "frequency": 4,
+            "phase": 0.9,
+            "roll": 0.13,
+            "flex": 0.12,
+            "restFlex": -0.065
+          },
+          "elapsed": 0.45,
+          "strength": 1,
+          "duration": 7.6,
+          "base": {
+            "knucklesNonNull": 0,
+            "knuckleLocalDeltaDeg": [],
+            "maxFingerResidualVsRigidWristMeters": 0.000357,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "uniqueEdgesChecked": 4192,
+              "maxEdgeStretchRatio": 1.055,
+              "meanEdgeStretchRatio": 1.0021,
+              "edgesOver2x": 0,
+              "edgesOver3x": 0
+            }
+          },
+          "cand": {
+            "knucklesNonNull": 8,
+            "knuckleLocalDeltaDeg": [
+              0.01,
+              0.01,
+              0.01,
+              0.01,
+              0.01,
+              0.01,
+              0.01,
+              0.01
+            ],
+            "maxFingerResidualVsRigidWristMeters": 0.001608,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "uniqueEdgesChecked": 4192,
+              "maxEdgeStretchRatio": 1.346,
+              "meanEdgeStretchRatio": 1.0196,
+              "edgesOver2x": 0,
+              "edgesOver3x": 0
+            }
+          }
+        },
+        {
+          "key": "aim-curl-palmup",
+          "settings": {
+            "mode": "aim",
+            "mirror": {
+              "from": {
+                "anchor": "center",
+                "offset": [
+                  0,
+                  -0.12,
+                  0.78
+                ],
+                "gap": 0.95
+              },
+              "bend": [
+                1,
+                -0.6,
+                0
+              ],
+              "fingers": [
+                0.92,
+                0.28,
+                0
+              ],
+              "palm": [
+                0,
+                1,
+                0
+              ],
+              "curl": [
+                0.85,
+                0.1
+              ]
+            }
+          },
+          "elapsed": 0.5,
+          "strength": 1,
+          "duration": 3,
+          "base": {
+            "knucklesNonNull": 0,
+            "knuckleLocalDeltaDeg": [],
+            "maxFingerResidualVsRigidWristMeters": 0.017703,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "uniqueEdgesChecked": 4192,
+              "maxEdgeStretchRatio": 19.078,
+              "meanEdgeStretchRatio": 1.2684,
+              "edgesOver2x": 246,
+              "edgesOver3x": 92
+            }
+          },
+          "cand": {
+            "knucklesNonNull": 8,
+            "knuckleLocalDeltaDeg": [
+              48.7,
+              54.43,
+              60.16,
+              65.89,
+              48.7,
+              54.43,
+              60.16,
+              65.89
+            ],
+            "maxFingerResidualVsRigidWristMeters": 0.02966,
+            "nanSkinnedComponents": 0,
+            "edgeStretchHandRegion": {
+              "uniqueEdgesChecked": 4192,
+              "maxEdgeStretchRatio": 19.665,
+              "meanEdgeStretchRatio": 1.4237,
+              "edgesOver2x": 483,
+              "edgesOver3x": 207
+            }
+          }
+        }
+      ],
+      "vaCurlAxisAlignment": {
+        "pose-heart": {
+          "left": {
+            "Index": {
+              "angleDeg": 41.83,
+              "axisAlignmentToHingeDeg": 80.17
+            },
+            "Middle": {
+              "angleDeg": 49.85,
+              "axisAlignmentToHingeDeg": 80.22
+            },
+            "Ring": {
+              "angleDeg": 57.87,
+              "axisAlignmentToHingeDeg": 80.23
+            },
+            "Little": {
+              "angleDeg": 65.89,
+              "axisAlignmentToHingeDeg": 80.21
+            }
+          },
+          "right": {
+            "Index": {
+              "angleDeg": 41.83,
+              "axisAlignmentToHingeDeg": 80.47
+            },
+            "Middle": {
+              "angleDeg": 49.85,
+              "axisAlignmentToHingeDeg": 80.43
+            },
+            "Ring": {
+              "angleDeg": 57.87,
+              "axisAlignmentToHingeDeg": 80.48
+            },
+            "Little": {
+              "angleDeg": 65.89,
+              "axisAlignmentToHingeDeg": 80.41
+            }
+          }
+        },
+        "aim-curl-palmup": {
+          "left": {
+            "Index": {
+              "angleDeg": 48.7,
+              "axisAlignmentToHingeDeg": 3.16
+            },
+            "Middle": {
+              "angleDeg": 54.43,
+              "axisAlignmentToHingeDeg": 3.16
+            },
+            "Ring": {
+              "angleDeg": 60.16,
+              "axisAlignmentToHingeDeg": 3.19
+            },
+            "Little": {
+              "angleDeg": 65.89,
+              "axisAlignmentToHingeDeg": 3.18
+            }
+          },
+          "right": {
+            "Index": {
+              "angleDeg": 48.7,
+              "axisAlignmentToHingeDeg": 13.66
+            },
+            "Middle": {
+              "angleDeg": 54.43,
+              "axisAlignmentToHingeDeg": 13.67
+            },
+            "Ring": {
+              "angleDeg": 60.16,
+              "axisAlignmentToHingeDeg": 13.67
+            },
+            "Little": {
+              "angleDeg": 65.89,
+              "axisAlignmentToHingeDeg": 13.63
+            }
+          }
+        }
+      }
+    },
+    "shotManifest": {
+      "va": [
+        {
+          "id": "va1_poseheart_both",
+          "files": {
+            "base": "va1_poseheart_both__base.png",
+            "cand": "va1_poseheart_both__cand.png"
+          }
+        },
+        {
+          "id": "va2_poseheart_alt",
+          "files": {
+            "base": "va2_poseheart_alt__base.png",
+            "cand": "va2_poseheart_alt__cand.png"
+          }
+        },
+        {
+          "id": "va3_palmup_curl",
+          "files": {
+            "base": "va3_palmup_curl__base.png",
+            "cand": "va3_palmup_curl__cand.png"
+          }
+        },
+        {
+          "id": "va4_wave",
+          "files": {
+            "base": "va4_wave__base.png",
+            "cand": "va4_wave__cand.png"
+          }
+        },
+        {
+          "id": "va5_dance",
+          "files": {
+            "base": "va5_dance__base.png",
+            "cand": "va5_dance__cand.png"
+          }
+        }
+      ],
+      "curl": [
+        {
+          "id": "raw1_natural_profile",
+          "files": {
+            "base": "raw1_natural_profile__base.png",
+            "cand": "raw1_natural_profile__cand.png"
+          }
+        },
+        {
+          "id": "raw2_natural_q34",
+          "files": {
+            "base": "raw2_natural_q34__base.png",
+            "cand": "raw2_natural_q34__cand.png"
+          }
+        },
+        {
+          "id": "raw3_grip_profile",
+          "files": {
+            "base": "raw3_grip_profile__base.png",
+            "cand": "raw3_grip_profile__cand.png"
+          }
+        },
+        {
+          "id": "raw4_grip_q34",
+          "files": {
+            "base": "raw4_grip_q34__base.png",
+            "cand": "raw4_grip_q34__cand.png"
+          }
+        },
+        {
+          "id": "raw5_relaxed_profile",
+          "files": {
+            "base": "raw5_relaxed_profile__base.png",
+            "cand": "raw5_relaxed_profile__cand.png"
+          }
+        },
+        {
+          "id": "raw6_relaxed_palm",
+          "files": {
+            "base": "raw6_relaxed_palm__base.png",
+            "cand": "raw6_relaxed_palm__cand.png"
+          }
+        }
+      ],
+      "rest": [
+        {
+          "id": "rest_front",
+          "files": {
+            "base": "rest_front__base.png",
+            "cand": "rest_front__cand.png"
+          }
+        },
+        {
+          "id": "rest_q34",
+          "files": {
+            "base": "rest_q34__base.png",
+            "cand": "rest_q34__cand.png"
+          }
+        }
+      ],
+      "expr": [
+        {
+          "id": "expr_happy",
+          "files": {
+            "base": "expr_happy__base.png",
+            "cand": "expr_happy__cand.png"
+          }
+        },
+        {
+          "id": "expr_surprised",
+          "files": {
+            "base": "expr_surprised__base.png",
+            "cand": "expr_surprised__cand.png"
+          }
+        },
+        {
+          "id": "expr_blink",
+          "files": {
+            "base": "expr_blink__base.png",
+            "cand": "expr_blink__cand.png"
+          }
+        },
+        {
+          "id": "expr_aa",
+          "files": {
+            "base": "expr_aa__base.png",
+            "cand": "expr_aa__cand.png"
+          }
+        }
+      ]
+    }
+  },
+  "vaAdditionalCustomCurlRuns": [
+    {
+      "tag": "va_talk_soft",
+      "label": "VA aim+curl 自然说话手型 curl=[0.38,0.045]",
+      "settings": {
+        "mode": "aim",
+        "left": {
+          "from": {
+            "anchor": "shoulder",
+            "offset": [
+              0.32,
+              0.05,
+              1.35
+            ]
+          },
+          "bend": [
+            0.7,
+            -0.5,
+            0.1
+          ],
+          "fingers": [
+            0.92,
+            0.32,
+            0
+          ],
+          "palm": [
+            0,
+            1,
+            0
+          ],
+          "curl": [
+            0.38,
+            0.045
+          ]
+        }
+      },
+      "elapsed": 0.5,
+      "strength": 1,
+      "duration": 3,
+      "files": {
+        "base": "va_talk_soft__base.png",
+        "cand": "va_talk_soft__cand.png"
+      },
+      "axisAlignment": {
+        "left": {
+          "Index": {
+            "angleDeg": 21.77,
+            "axisAlignmentToHingeDeg": 3.16
+          },
+          "Middle": {
+            "angleDeg": 24.35,
+            "axisAlignmentToHingeDeg": 3.16
+          },
+          "Ring": {
+            "angleDeg": 26.93,
+            "axisAlignmentToHingeDeg": 3.19
+          },
+          "Little": {
+            "angleDeg": 29.51,
+            "axisAlignmentToHingeDeg": 3.18
+          }
+        },
+        "right": {
+          "Index": {
+            "angleDeg": 0,
+            "axisAlignmentToHingeDeg": 88.21
+          },
+          "Middle": {
+            "angleDeg": 0,
+            "axisAlignmentToHingeDeg": 89.99
+          },
+          "Ring": {
+            "angleDeg": 0,
+            "axisAlignmentToHingeDeg": 90
+          },
+          "Little": {
+            "angleDeg": 0,
+            "axisAlignmentToHingeDeg": 22.06
+          }
+        }
+      }
+    },
+    {
+      "tag": "va_half_grip",
+      "label": "VA aim+curl 半握抓握 curl=[0.62,0.08]",
+      "settings": {
+        "mode": "aim",
+        "left": {
+          "from": {
+            "anchor": "shoulder",
+            "offset": [
+              0.32,
+              0.05,
+              1.35
+            ]
+          },
+          "bend": [
+            0.7,
+            -0.5,
+            0.1
+          ],
+          "fingers": [
+            0.92,
+            0.32,
+            0
+          ],
+          "palm": [
+            0,
+            1,
+            0
+          ],
+          "curl": [
+            0.62,
+            0.08
+          ]
+        }
+      },
+      "elapsed": 0.5,
+      "strength": 1,
+      "duration": 3,
+      "files": {
+        "base": "va_half_grip__base.png",
+        "cand": "va_half_grip__cand.png"
+      },
+      "axisAlignment": {
+        "left": {
+          "Index": {
+            "angleDeg": 35.52,
+            "axisAlignmentToHingeDeg": 3.16
+          },
+          "Middle": {
+            "angleDeg": 40.11,
+            "axisAlignmentToHingeDeg": 3.16
+          },
+          "Ring": {
+            "angleDeg": 44.69,
+            "axisAlignmentToHingeDeg": 3.19
+          },
+          "Little": {
+            "angleDeg": 49.27,
+            "axisAlignmentToHingeDeg": 3.18
+          }
+        },
+        "right": {
+          "Index": {
+            "angleDeg": 0,
+            "axisAlignmentToHingeDeg": 88.21
+          },
+          "Middle": {
+            "angleDeg": 0,
+            "axisAlignmentToHingeDeg": 89.99
+          },
+          "Ring": {
+            "angleDeg": 0,
+            "axisAlignmentToHingeDeg": 90
+          },
+          "Little": {
+            "angleDeg": 0,
+            "axisAlignmentToHingeDeg": 22.06
+          }
+        }
+      }
+    },
+    {
+      "tag": "va_point_speak",
+      "label": "VA aim+curl 指向/强调 curl=[0.5,0.06]",
+      "settings": {
+        "mode": "aim",
+        "left": {
+          "from": {
+            "anchor": "shoulder",
+            "offset": [
+              0.32,
+              0.05,
+              1.35
+            ]
+          },
+          "bend": [
+            0.7,
+            -0.5,
+            0.1
+          ],
+          "fingers": [
+            0.92,
+            0.32,
+            0
+          ],
+          "palm": [
+            0,
+            1,
+            0
+          ],
+          "curl": [
+            0.5,
+            0.06
+          ]
+        }
+      },
+      "elapsed": 0.5,
+      "strength": 1,
+      "duration": 3,
+      "files": {
+        "base": "va_point_speak__base.png",
+        "cand": "va_point_speak__cand.png"
+      },
+      "axisAlignment": {
+        "left": {
+          "Index": {
+            "angleDeg": 28.65,
+            "axisAlignmentToHingeDeg": 3.16
+          },
+          "Middle": {
+            "angleDeg": 32.09,
+            "axisAlignmentToHingeDeg": 3.16
+          },
+          "Ring": {
+            "angleDeg": 35.52,
+            "axisAlignmentToHingeDeg": 3.19
+          },
+          "Little": {
+            "angleDeg": 38.96,
+            "axisAlignmentToHingeDeg": 3.18
+          }
+        },
+        "right": {
+          "Index": {
+            "angleDeg": 0,
+            "axisAlignmentToHingeDeg": 88.21
+          },
+          "Middle": {
+            "angleDeg": 0,
+            "axisAlignmentToHingeDeg": 89.99
+          },
+          "Ring": {
+            "angleDeg": 0,
+            "axisAlignmentToHingeDeg": 90
+          },
+          "Little": {
+            "angleDeg": 0,
+            "axisAlignmentToHingeDeg": 22.06
+          }
+        }
+      }
+    }
+  ],
+  "pixelRegressionChecks": {
+    "rest_front": {
+      "maxChannelPixelDiff": 0,
+      "identical": true
+    },
+    "rest_q34": {
+      "maxChannelPixelDiff": 0,
+      "identical": true
+    },
+    "expr_happy": {
+      "maxChannelPixelDiff": 0,
+      "identical": true
+    },
+    "expr_surprised": {
+      "maxChannelPixelDiff": 0,
+      "identical": true
+    },
+    "expr_blink": {
+      "maxChannelPixelDiff": 0,
+      "identical": true
+    },
+    "expr_aa": {
+      "maxChannelPixelDiff": 0,
+      "identical": true
+    }
+  },
+  "evidenceImages": [
+    "01-va-hand-gestures-ab.png",
+    "02-finger-bones-articulation-ab.png",
+    "03-regression-rest-expressions.png"
+  ],
+  "visualInspectionNotes": {
+    "01-va-hand-gestures-ab": "实跑未修改的 VA hand-gestures.js/hand-rig.js/limb-ik.js。①（aim+palm=[0,1,0]+curl=[0.85,0.1]）右侧指节按 48.7°–65.9° 屈曲且与掌铰链轴夹角约 3.2°（近纯掌侧屈曲），左侧原版手指不动；②（内置 pose-heart curl=[0.73,0.14]）右侧 Intermediate 转角 41.8°–65.9°，因 VA curl 固定绕模型前向 front 轴且该预设掌心朝前（与解剖铰链轴夹角约 80°），表现为向心侧弯而非纯掌屈；③ wave 与④ dance 模式下右侧手指平顺分离、手腕与袖口无崩坏。",
+    "02-finger-bones-articulation-ab": "展示全部 30 根指骨接入后由骨骼层级逐节驱动的全链路变形：右侧五指分节弯曲、拇指对掌外展、手掌饱满、指根关节平滑过渡，原版左侧因无指骨保持平直；四行分别为放松微屈侧面、自然弯曲 3/4、抓握侧面、放松掌面视角。模型指端本身为尖头造型，弯曲后指尖仍呈原有尖椭圆轮廓，无三角面撕裂、无跨指拉丝、无手臂袖口白三角新增（与 base 同机位袖口一致）。",
+    "03-regression-rest-expressions": "正面与 3/4 视角全身 Rest 对比，以及 happy/surprised/blink/aa 四表情：本 PR 与上游同机位渲染逐像素差为 0，身体/脸/头发/裙子外形与表情形变完全一致。"
+  }
+}
